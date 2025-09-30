@@ -1,0 +1,170 @@
+{
+  "total_chunks": 196,
+  "chunks_with_triples": 9,
+  "total_sampled_triples": 10,
+  "evaluated_triples": [
+    {
+      "chunk_id": 138,
+      "triple": {
+        "subject": "apple",
+        "predicate": "has_asset",
+        "object": "total net property , plant and equipment $ 43,715 million a of september 30 , 2023",
+        "source_chunk": 138
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "The triple accurately reflects the information in the source text. The subject 'apple' is implied as the company being discussed, the predicate 'has_asset' correctly describes the relationship, and the object 'total net property, plant and equipment $43,715 million as of September 30, 2023' matches the data provided in the table under Note 5. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 96,
+      "triple": {
+        "subject": "apple",
+        "predicate": "has_access_to",
+        "object": "debt market",
+        "source_chunk": 96
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "The source text explicitly states that the company believes it has continued access to debt markets, which aligns with the predicate 'has_access_to'. The subject 'apple' and object 'debt market' are correctly extracted, and the semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 48,
+      "triple": {
+        "subject": "apple",
+        "predicate": "depends_on",
+        "object": "performance of resellers",
+        "source_chunk": 48
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.9,
+        "reasoning": "The source text explicitly states that the Company depends on the performance of carriers, wholesalers, retailers, and other resellers. While the subject 'apple' is not explicitly mentioned in the provided text chunk, it is implied if the document is about Apple. The predicate 'depends_on' and the object 'performance of resellers' are correctly extracted and preserve the semantic meaning.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 94,
+      "triple": {
+        "subject": "apple total operating expense in 2022",
+        "predicate": "reported_metric",
+        "object": "13 % of total net sale",
+        "source_chunk": 94
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.9,
+        "reasoning": "The triple incorrectly states that 'total operating expense in 2022' is '13% of total net sales.' While the source text does mention that total operating expenses were 13% of total net sales in 2022, the triple's subject ('apple total operating expense in 2022') implies a dollar amount rather than a percentage. This misalignment in semantic meaning makes the triple inaccurate.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 145,
+      "triple": {
+        "subject": "apple depreciation defer tax liability",
+        "predicate": "reported_value_as_of_sep_30_2023",
+        "object": "$ 2,551 million",
+        "source_chunk": 145
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.9,
+        "reasoning": "The triple incorrectly associates the value of $2,551 million with 'depreciation deferred tax liability' as of September 30, 2023. The source text clearly states that $2,551 million is the deferred tax liability for depreciation as of September 28, 2024, not September 30, 2023. Additionally, the subject 'apple depreciation defer tax liability' is not explicitly mentioned in the source text.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 145,
+      "triple": {
+        "subject": "apple unrealized gain deferred tax liability",
+        "predicate": "reported_value_as_of_sep_30_2023",
+        "object": "$ 511 million",
+        "source_chunk": 145
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "The triple accurately reflects the information in the source text. The subject 'apple unrealized gain deferred tax liability' correctly refers to the deferred tax liability for unrealized gains, the predicate 'reported_value_as_of_sep_30_2023' matches the date and context, and the object '$ 511 million' is correctly extracted from the text.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 193,
+      "triple": {
+        "subject": "apple",
+        "predicate": "has_policy",
+        "object": "rule 10d-1 recovery policy",
+        "source_chunk": 193
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "The source text explicitly mentions 'Rule 10D-1 Recovery Policy' as part of the listed items under Apple Inc.'s 2024 Form 10-K. The subject 'apple' correctly refers to Apple Inc., and the predicate 'has_policy' appropriately captures the relationship between Apple and the mentioned policy. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 165,
+      "triple": {
+        "subject": "apple europe segment",
+        "predicate": "reported_operating_income",
+        "object": "$ 36,098 million ( 2023 )",
+        "source_chunk": 165
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The triple accurately reflects the information in the source text. The subject 'apple europe segment' correctly refers to the Europe reportable segment of Apple Inc., the predicate 'reported_operating_income' appropriately identifies the relationship, and the object '$ 36,098 million (2023)' matches the operating income for Europe in 2023 as stated in the table.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 109,
+      "triple": {
+        "subject": "apple net income",
+        "predicate": "reported_income",
+        "object": "$ 93,736 million",
+        "source_chunk": 109
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "The triple accurately reflects the information in the source text. The subject 'apple net income' correctly refers to Apple's net income, the predicate 'reported_income' appropriately describes the relationship, and the object '$ 93,736 million' matches the net income for 2024 as stated in the text. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 103,
+      "triple": {
+        "subject": "apple",
+        "predicate": "faces_risk_from",
+        "object": "interest rate risk",
+        "source_chunk": 103
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "The triple accurately reflects the information in the source text, which states that Apple Inc. is exposed to economic risk from interest rates. The subject (Apple), predicate (faces_risk_from), and object (interest rate risk) are correctly identified, and the semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    }
+  ],
+  "summary": {
+    "correct_rate": 0.8,
+    "partial_rate": 0.0,
+    "incorrect_rate": 0.2,
+    "error_rate": 0.0,
+    "avg_confidence": 0.9399999999999998,
+    "classification_counts": {
+      "CORRECT": 8,
+      "PARTIAL": 0,
+      "INCORRECT": 2,
+      "ERROR": 0
+    }
+  }
+}

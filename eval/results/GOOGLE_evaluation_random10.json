@@ -1,0 +1,170 @@
+{
+  "total_chunks": 349,
+  "chunks_with_triples": 10,
+  "total_sampled_triples": 10,
+  "evaluated_triples": [
+    {
+      "chunk_id": 149,
+      "triple": {
+        "subject": "google tac rate",
+        "predicate": "to",
+        "object": "20.7 %",
+        "source_chunk": 149
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The triple accurately reflects the information in the source text. The subject 'google tac rate' correctly refers to the TAC rate mentioned in the text. The predicate 'to' appropriately captures the relationship of the TAC rate changing to 20.7%. The object '20.7%' is correctly extracted as the TAC rate for 2024. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 166,
+      "triple": {
+        "subject": "technical infrastructure",
+        "predicate": "include",
+        "object": "server , network equipment , and data center",
+        "source_chunk": 166
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The source text explicitly mentions that technical infrastructure includes servers, network equipment, and data centers. The predicate 'include' accurately captures the relationship, and the subject and object entities are correctly extracted. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 313,
+      "triple": {
+        "subject": "google total operation",
+        "predicate": "report",
+        "object": "71,328",
+        "source_chunk": 313
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The subject 'google total operation' is not explicitly mentioned in the source text. The object '71,328' corresponds to the 'Total' for 'Domestic operations' and 'Foreign operations' in Table 96-2, but the relationship 'report' is vague and not clearly supported by the text. Additionally, the subject does not align with the context of the table, which refers to financial figures rather than 'google total operation.'",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 158,
+      "triple": {
+        "subject": "google provision for income tax",
+        "predicate": "reports_metric",
+        "object": "$ 11,922",
+        "source_chunk": 158
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The triple accurately reflects the provision for income taxes for the year 2023 as stated in the source text. The subject 'google provision for income tax' aligns with the context, the predicate 'reports_metric' correctly identifies the reporting relationship, and the object '$ 11,922' matches the provision for income taxes for 2023. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 36,
+      "triple": {
+        "subject": "google",
+        "predicate": "set_goal_date",
+        "object": "run on 24/7 cfe every hour of every day on every grid where we operate by 2030",
+        "source_chunk": 36
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The triple accurately reflects the information in TABLE 12-4, where the text explicitly states that the goal to run on 24/7 CFE every hour of every day on every grid where the company operates was set for 2030. The predicate 'set_goal_date' correctly captures the relationship, and the subject 'google' and object 'run on 24/7 cfe every hour of every day on every grid where we operate by 2030' are correctly extracted and semantically aligned with the source text.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 274,
+      "triple": {
+        "subject": "google asset not yet in service",
+        "predicate": "amount_for",
+        "object": "35,136",
+        "source_chunk": 274
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The subject 'google asset not yet in service' is not explicitly mentioned in the source text, and the predicate 'amount_for' does not accurately represent the relationship described. The object '35,136' is correct but lacks proper contextual linkage to the subject and predicate.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 72,
+      "triple": {
+        "subject": "google effort",
+        "predicate": "prevent",
+        "object": "security incident",
+        "source_chunk": 72
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.6,
+        "reasoning": "[gpt-4o fallback] The predicate 'prevent' is mentioned in the source text, but the subject 'google effort' is not explicitly stated. The object 'security incident' is accurate, but the subject is inferred rather than directly extracted. Additionally, the semantic meaning is partially preserved but lacks clarity due to the inferred subject.",
+        "classification": "PARTIAL"
+      }
+    },
+    {
+      "chunk_id": 345,
+      "triple": {
+        "subject": "subsidiary",
+        "predicate": "have at time",
+        "object": "alphabet inc",
+        "source_chunk": 345
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.3,
+        "reasoning": "[gpt-4o fallback] The source text mentions 'Subsidiaries of the Registrant' as part of a document description, but there is no explicit statement or relationship indicating that Alphabet Inc. has subsidiaries at the time. The predicate 'have at time' is not supported by the text, and the semantic meaning is not preserved.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 341,
+      "triple": {
+        "subject": "alphabet inc \u2019 s 0.800 % note due 2027",
+        "predicate": "date",
+        "object": "august 5 , 2020",
+        "source_chunk": 341
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The triple accurately reflects the information in the source text. The subject 'alphabet inc \u2019 s 0.800 % note due 2027' matches the description in the text under '4.14 Form of Global Note representing the Registrant\u2019s 0.800% notes due 2027'. The predicate 'date' correctly identifies the relationship, and the object 'august 5 , 2020' corresponds to the date provided in the source text for this entry.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 49,
+      "triple": {
+        "subject": "google ongoing investment in new business , product , service , and technology",
+        "predicate": "could_be",
+        "object": "harm our business , reputation , financial condition , and operating result",
+        "source_chunk": 49
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.9,
+        "reasoning": "[gpt-4o fallback] The triple captures the essence of the source text, which discusses how ongoing investments in new businesses, products, services, and technologies could harm the company's business, financial condition, and operating results. The predicate 'could_be' aligns with the conditional nature of the statement in the text. Both the subject and object entities are accurately extracted, though the subject could be slightly refined for clarity.",
+        "classification": "CORRECT"
+      }
+    }
+  ],
+  "summary": {
+    "correct_rate": 0.6,
+    "partial_rate": 0.1,
+    "incorrect_rate": 0.3,
+    "error_rate": 0.0,
+    "avg_confidence": 0.795,
+    "classification_counts": {
+      "CORRECT": 6,
+      "PARTIAL": 1,
+      "INCORRECT": 3,
+      "ERROR": 0
+    }
+  }
+}

@@ -1,0 +1,11 @@
+metric,value
+correct_rate,0.46
+partial_rate,0.24
+incorrect_rate,0.3
+error_rate,0.0
+avg_confidence,0.8180000000000001
+correct_count,23.0
+partial_count,12.0
+incorrect_count,15.0
+error_count,0.0
+total_triples,50.0

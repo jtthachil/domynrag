@@ -1,0 +1,1547 @@
+{
+  "company": "APPLE",
+  "timestamp": "2025-08-13T02:07:30.274490",
+  "data_availability": {
+    "has_triples": true,
+    "has_chunks": true,
+    "has_graph": true
+  },
+  "graph_structure": {
+    "nodes": 3541,
+    "edges": 3694,
+    "density": 0.000589383126155751,
+    "connected_components": 311,
+    "largest_component_size": 2518,
+    "largest_component_ratio": 0.7110985597288901,
+    "avg_degree": 2.0864162665913586,
+    "max_degree": 1750,
+    "min_degree": 1,
+    "degree_std": 29.498872700008476
+  },
+  "extraction_efficiency": {
+    "total_triples": 3694,
+    "total_chunks": 196,
+    "triples_per_chunk": 18.846938775510203,
+    "chunks_with_triples": 186,
+    "chunk_coverage_ratio": 0.9489795918367347,
+    "avg_triples_per_active_chunk": 19.86021505376344,
+    "max_triples_per_chunk": 138,
+    "min_triples_per_chunk": 2
+  },
+  "entity_relation": {
+    "unique_entities": 3541,
+    "unique_subjects": 844,
+    "unique_objects": 2848,
+    "unique_predicates": 607,
+    "avg_entity_frequency": 2.0864162665913586,
+    "max_entity_frequency": 1750,
+    "entities_appearing_once": 2709,
+    "entity_reuse_ratio": 0.2349618751765038,
+    "predicate_distribution": {
+      "reported_metric": 468,
+      "faces_risk_from": 418,
+      "has_liability": 145,
+      "in_year": 117,
+      "subject_to_regulation": 79,
+      "incurred_expense": 74,
+      "has_asset": 69,
+      "depends_on": 61,
+      "fiscal_year": 59,
+      "generated_revenue_from_products": 53
+    },
+    "top_entities": {
+      "apple": 1750,
+      "2023": 75,
+      "2022": 67,
+      "2024": 56,
+      "september 28 , 2024": 51,
+      "apple global operation": 45,
+      "apple finance lease liability": 22,
+      "apple manufacture outsource partner": 21,
+      "2021": 17,
+      "apple inc": 16
+    }
+  },
+  "financial_domain": {
+    "financial_concept_coverage": {
+      "revenue": 458,
+      "expense": 214,
+      "asset": 354,
+      "liability": 386,
+      "risk": 487,
+      "geography": 127,
+      "products": 447,
+      "metrics": 363
+    },
+    "total_financial_triples": 2836,
+    "financial_coverage_ratio": 0.7677314564158094,
+    "numerical_triples": 739,
+    "numerical_data_ratio": 0.20005414185165132,
+    "temporal_triples": 1129,
+    "temporal_coverage_ratio": 0.30563075257173794
+  },
+  "consistency": {
+    "potential_entity_duplicates": 4079,
+    "entity_consistency_score": -0.1519344817848065,
+    "predicate_variations": 551,
+    "predicate_consistency_score": 0.09225700164744643
+  },
+  "temporal_analysis": {
+    "temporal_entities": 21,
+    "temporal_patterns": {
+      "years": 1230,
+      "months": 307,
+      "quarters": 14,
+      "fiscal_years": 79,
+      "dates": 68
+    },
+    "time_coverage": {},
+    "temporal_consistency": 0.29,
+    "time_series_completeness": 0.0
+  },
+  "semantic_coherence": {
+    "predicate_diversity": 0.7477028553299561,
+    "semantic_clusters": 322,
+    "relationship_coherence": 0.35355450236966823,
+    "entity_context_richness": 0.043208133295679185,
+    "domain_specificity": 0.02673040032705431
+  },
+  "information_density": {
+    "avg_triple_complexity": 5.452625879805058,
+    "information_per_chunk": 18.846938775510203,
+    "entity_specificity": 0.0,
+    "numerical_precision": 0.17785598267460748,
+    "contextual_completeness": 0.8687060097455332
+  },
+  "cross_reference_quality": {
+    "entity_connectivity": 1.0,
+    "cross_reference_density": 0.0005569941779668995,
+    "hub_entities": [
+      {
+        "entity": "apple",
+        "degree": 1750
+      },
+      {
+        "entity": "2023",
+        "degree": 75
+      },
+      {
+        "entity": "2022",
+        "degree": 67
+      },
+      {
+        "entity": "2024",
+        "degree": 56
+      },
+      {
+        "entity": "september 28 , 2024",
+        "degree": 51
+      },
+      {
+        "entity": "apple global operation",
+        "degree": 45
+      },
+      {
+        "entity": "apple finance lease liability",
+        "degree": 22
+      },
+      {
+        "entity": "apple manufacture outsource partner",
+        "degree": 21
+      },
+      {
+        "entity": "2021",
+        "degree": 17
+      },
+      {
+        "entity": "apple inc",
+        "degree": 16
+      },
+      {
+        "entity": "malicious attack",
+        "degree": 15
+      },
+      {
+        "entity": "apple gross margin",
+        "degree": 15
+      },
+      {
+        "entity": "apple rest of asia pacific",
+        "degree": 15
+      },
+      {
+        "entity": "september 30 , 2023",
+        "degree": 15
+      },
+      {
+        "entity": "apple income before provision for income tax",
+        "degree": 15
+      },
+      {
+        "entity": "mac\u00ae line",
+        "degree": 14
+      },
+      {
+        "entity": "apple manufacturing/logistics disruption",
+        "degree": 14
+      },
+      {
+        "entity": "the nasdaq stock market llc",
+        "degree": 13
+      },
+      {
+        "entity": "apple change in eu",
+        "degree": 13
+      },
+      {
+        "entity": "apple total net sale",
+        "degree": 13
+      },
+      {
+        "entity": "apple intellectual property right",
+        "degree": 11
+      },
+      {
+        "entity": "apple investment and acquisition",
+        "degree": 11
+      },
+      {
+        "entity": "apple audit committee",
+        "degree": 11
+      },
+      {
+        "entity": "apple internal control over financial reporting",
+        "degree": 11
+      },
+      {
+        "entity": "apple cumulative total shareholder return",
+        "degree": 10
+      },
+      {
+        "entity": "some apple competitor",
+        "degree": 9
+      },
+      {
+        "entity": "investment in new business strategy and acquisition",
+        "degree": 9
+      },
+      {
+        "entity": "apple 's effective tax rate",
+        "degree": 9
+      },
+      {
+        "entity": "apple america segment",
+        "degree": 9
+      },
+      {
+        "entity": "apple europe segment",
+        "degree": 9
+      },
+      {
+        "entity": "apple great china segment",
+        "degree": 9
+      },
+      {
+        "entity": "apple japan segment",
+        "degree": 9
+      },
+      {
+        "entity": "asu 2023-09",
+        "degree": 9
+      },
+      {
+        "entity": "apple segment operate income",
+        "degree": 9
+      },
+      {
+        "entity": "apple outstanding commercial paper",
+        "degree": 9
+      },
+      {
+        "entity": "apple inc. 2022 employee stock plan",
+        "degree": 9
+      },
+      {
+        "entity": "apple product cost of sale",
+        "degree": 8
+      },
+      {
+        "entity": "it system failure and network disruption",
+        "degree": 8
+      },
+      {
+        "entity": "fluctuation in exchange rate",
+        "degree": 8
+      },
+      {
+        "entity": "other purchase obligation",
+        "degree": 8
+      },
+      {
+        "entity": "long-lived asset",
+        "degree": 8
+      },
+      {
+        "entity": "apple common stock",
+        "degree": 7
+      },
+      {
+        "entity": "highly competitive market",
+        "degree": 7
+      },
+      {
+        "entity": "apple operating expense",
+        "degree": 7
+      },
+      {
+        "entity": "apple service",
+        "degree": 7
+      },
+      {
+        "entity": "dma",
+        "degree": 7
+      },
+      {
+        "entity": "derivative instrument",
+        "degree": 7
+      },
+      {
+        "entity": "apple 's investment value",
+        "degree": 7
+      },
+      {
+        "entity": "apple share repurchase program",
+        "degree": 7
+      },
+      {
+        "entity": "apple information security team",
+        "degree": 7
+      },
+      {
+        "entity": "state aid decision",
+        "degree": 7
+      },
+      {
+        "entity": "apple service net sale",
+        "degree": 7
+      },
+      {
+        "entity": "the bank of new york mellon trust company , n.a .",
+        "degree": 7
+      },
+      {
+        "entity": "2014 employee stock plan",
+        "degree": 7
+      },
+      {
+        "entity": "apple officer 's certificate",
+        "degree": 7
+      },
+      {
+        "entity": "apple officer 's certificate date may 6 , 2014",
+        "degree": 7
+      },
+      {
+        "entity": "apple officer 's certificate date may 13 , 2015",
+        "degree": 7
+      },
+      {
+        "entity": "ipad\u00ae line",
+        "degree": 6
+      },
+      {
+        "entity": "applecare\u00ae",
+        "degree": 6
+      },
+      {
+        "entity": "adverse economic condition",
+        "degree": 6
+      },
+      {
+        "entity": "restriction on international trade",
+        "degree": 6
+      },
+      {
+        "entity": "restrictive measure",
+        "degree": 6
+      },
+      {
+        "entity": "disruption",
+        "degree": 6
+      },
+      {
+        "entity": "apple tv+",
+        "degree": 6
+      },
+      {
+        "entity": "apple success",
+        "degree": 6
+      },
+      {
+        "entity": "apple iphone net sale",
+        "degree": 6
+      },
+      {
+        "entity": "apple management",
+        "degree": 6
+      },
+      {
+        "entity": "s & p 500 index cumulative total shareholder return",
+        "degree": 6
+      },
+      {
+        "entity": "dow jones u.s. technology supersector index cumulative total shareholder return",
+        "degree": 6
+      },
+      {
+        "entity": "apple operate system update",
+        "degree": 6
+      },
+      {
+        "entity": "apple service cost of sale",
+        "degree": 6
+      },
+      {
+        "entity": "apple total cost of sale",
+        "degree": 6
+      },
+      {
+        "entity": "apple selling , general and administrative expense",
+        "degree": 6
+      },
+      {
+        "entity": "apple other income/ ( expense ) , net",
+        "degree": 6
+      },
+      {
+        "entity": "apple net income",
+        "degree": 6
+      },
+      {
+        "entity": "apple basic earnings per share",
+        "degree": 6
+      },
+      {
+        "entity": "apple dilute earnings per share",
+        "degree": 6
+      },
+      {
+        "entity": "apple basic share outstanding",
+        "degree": 6
+      },
+      {
+        "entity": "apple dilute share outstanding",
+        "degree": 6
+      },
+      {
+        "entity": "deem repatriation tax payable",
+        "degree": 6
+      },
+      {
+        "entity": "apple total deferred tax asset",
+        "degree": 6
+      },
+      {
+        "entity": "apple 2022 stock plan",
+        "degree": 6
+      },
+      {
+        "entity": "ernst & young llp",
+        "degree": 6
+      },
+      {
+        "entity": "apple internal control audit report",
+        "degree": 6
+      },
+      {
+        "entity": "apple unrecognized share-based compensation cost",
+        "degree": 6
+      },
+      {
+        "entity": "apple europe",
+        "degree": 6
+      },
+      {
+        "entity": "apple great china",
+        "degree": 6
+      },
+      {
+        "entity": "apple japan",
+        "degree": 6
+      },
+      {
+        "entity": "september 29 , 2024",
+        "degree": 6
+      },
+      {
+        "entity": "jeff williams ' rule 10b5-1 ( c ) trading plan",
+        "degree": 6
+      },
+      {
+        "entity": "apple officer 's certificate date may 3 , 2013",
+        "degree": 6
+      },
+      {
+        "entity": "iphone line",
+        "degree": 5
+      },
+      {
+        "entity": "smartwatches",
+        "degree": 5
+      },
+      {
+        "entity": "outsource partner",
+        "degree": 5
+      },
+      {
+        "entity": "taiwan",
+        "degree": 5
+      },
+      {
+        "entity": "apple business",
+        "degree": 5
+      },
+      {
+        "entity": "europe segment",
+        "degree": 5
+      },
+      {
+        "entity": "new product and service introduction",
+        "degree": 5
+      },
+      {
+        "entity": "apple university",
+        "degree": 5
+      },
+      {
+        "entity": "violation of supplier code of conduct",
+        "degree": 5
+      },
+      {
+        "entity": "failure of outsource partner",
+        "degree": 5
+      },
+      {
+        "entity": "developer perception of relative platform benefit",
+        "degree": 5
+      },
+      {
+        "entity": "loss of confidential information",
+        "degree": 5
+      },
+      {
+        "entity": "indemnification agreement",
+        "degree": 5
+      },
+      {
+        "entity": "apple compliance plan",
+        "degree": 5
+      },
+      {
+        "entity": "european commission",
+        "degree": 5
+      },
+      {
+        "entity": "apple derivative instrument",
+        "degree": 5
+      },
+      {
+        "entity": "apple head of corporate information security",
+        "degree": 5
+      },
+      {
+        "entity": "doj lawsuit against apple",
+        "degree": 5
+      },
+      {
+        "entity": "fourth quarter of 2024",
+        "degree": 5
+      },
+      {
+        "entity": "high service net sale",
+        "degree": 5
+      },
+      {
+        "entity": "apple financial asset fair value",
+        "degree": 5
+      },
+      {
+        "entity": "var model",
+        "degree": 5
+      },
+      {
+        "entity": "apple mac net sale",
+        "degree": 5
+      },
+      {
+        "entity": "apple ipad net sale",
+        "degree": 5
+      },
+      {
+        "entity": "apple wearable , home and accessory net sale",
+        "degree": 5
+      },
+      {
+        "entity": "apple 2024 effective tax rate",
+        "degree": 5
+      },
+      {
+        "entity": "apple undiscounted lease liability",
+        "degree": 5
+      },
+      {
+        "entity": "apple 's disclosure control and procedure",
+        "degree": 5
+      },
+      {
+        "entity": "apple u",
+        "degree": 5
+      },
+      {
+        "entity": "apple china",
+        "degree": 5
+      },
+      {
+        "entity": "apple other country",
+        "degree": 5
+      },
+      {
+        "entity": "apple agreement with the bank of new york mellon trust company , n.a ,",
+        "degree": 5
+      },
+      {
+        "entity": "officer 's certificate date may 10 , 2023",
+        "degree": 5
+      },
+      {
+        "entity": "apple officer 's certificate date february 9 , 2015",
+        "degree": 5
+      },
+      {
+        "entity": "2029",
+        "degree": 4
+      },
+      {
+        "entity": "wearable category",
+        "degree": 4
+      },
+      {
+        "entity": "apple wireless headphone",
+        "degree": 4
+      },
+      {
+        "entity": "home category",
+        "degree": 4
+      },
+      {
+        "entity": "business interruption",
+        "degree": 4
+      },
+      {
+        "entity": "china mainland",
+        "degree": 4
+      },
+      {
+        "entity": "india",
+        "degree": 4
+      },
+      {
+        "entity": "japan",
+        "degree": 4
+      },
+      {
+        "entity": "apple product",
+        "degree": 4
+      },
+      {
+        "entity": "expensive",
+        "degree": 4
+      },
+      {
+        "entity": "apple competition success",
+        "degree": 4
+      },
+      {
+        "entity": "apple news+",
+        "degree": 4
+      },
+      {
+        "entity": "apple card",
+        "degree": 4
+      },
+      {
+        "entity": "apple pay\u00ae",
+        "degree": 4
+      },
+      {
+        "entity": "through third-party cellular network carrier",
+        "degree": 4
+      },
+      {
+        "entity": "single source custom component for new product",
+        "degree": 4
+      },
+      {
+        "entity": "research and development",
+        "degree": 4
+      },
+      {
+        "entity": "apple 's reputation",
+        "degree": 4
+      },
+      {
+        "entity": "apple 's result of operation",
+        "degree": 4
+      },
+      {
+        "entity": "apple 's financial condition",
+        "degree": 4
+      },
+      {
+        "entity": "apple supply chain change",
+        "degree": 4
+      },
+      {
+        "entity": "apple 's business , result of operation and financial condition",
+        "degree": 4
+      },
+      {
+        "entity": "failure to obtain third-party intellectual property license",
+        "degree": 4
+      },
+      {
+        "entity": "wholesaler",
+        "degree": 4
+      },
+      {
+        "entity": "retailer",
+        "degree": 4
+      },
+      {
+        "entity": "confidential information",
+        "degree": 4
+      },
+      {
+        "entity": "third party",
+        "degree": 4
+      },
+      {
+        "entity": "significant investment failure",
+        "degree": 4
+      },
+      {
+        "entity": "complex and change law and regulation worldwide",
+        "degree": 4
+      },
+      {
+        "entity": "apple esg failure",
+        "degree": 4
+      },
+      {
+        "entity": "apple 's change to app store",
+        "degree": 4
+      },
+      {
+        "entity": "non-compliance with privacy law",
+        "degree": 4
+      },
+      {
+        "entity": "health data",
+        "degree": 4
+      },
+      {
+        "entity": "financial data",
+        "degree": 4
+      },
+      {
+        "entity": "failure to comply with sensitive data rule",
+        "degree": 4
+      },
+      {
+        "entity": "apple foreign exchange rate risk exposure",
+        "degree": 4
+      },
+      {
+        "entity": "apple usd value of foreign sale",
+        "degree": 4
+      },
+      {
+        "entity": "income tax in numerous foreign jurisdiction",
+        "degree": 4
+      },
+      {
+        "entity": "european commission investigation against apple",
+        "degree": 4
+      },
+      {
+        "entity": "epic game lawsuit against apple",
+        "degree": 4
+      },
+      {
+        "entity": "52 week",
+        "degree": 4
+      },
+      {
+        "entity": "apple liability of \u20ac14.2 billion",
+        "degree": 4
+      },
+      {
+        "entity": "asu 2023-07",
+        "degree": 4
+      },
+      {
+        "entity": "apple service revenue",
+        "degree": 4
+      },
+      {
+        "entity": "$ 29,749 million",
+        "degree": 4
+      },
+      {
+        "entity": "$ 16,741 million",
+        "degree": 4
+      },
+      {
+        "entity": "$ 19,300 million",
+        "degree": 4
+      },
+      {
+        "entity": "7 %",
+        "degree": 4
+      },
+      {
+        "entity": "$ 391,035",
+        "degree": 4
+      },
+      {
+        "entity": "apple mac",
+        "degree": 4
+      },
+      {
+        "entity": "apple ipad",
+        "degree": 4
+      },
+      {
+        "entity": "apple wearable , home and accessory",
+        "degree": 4
+      },
+      {
+        "entity": "one-time income tax charge",
+        "degree": 4
+      },
+      {
+        "entity": "$ 2.6 billion",
+        "degree": 4
+      },
+      {
+        "entity": "manufacture purchase obligation",
+        "degree": 4
+      },
+      {
+        "entity": "apple ssp estimation process",
+        "degree": 4
+      },
+      {
+        "entity": "undelivered service ( long-term arrangement )",
+        "degree": 4
+      },
+      {
+        "entity": "rsus exclude from dilute eps",
+        "degree": 4
+      },
+      {
+        "entity": "apple total cash and security fair value",
+        "degree": 4
+      },
+      {
+        "entity": "apple total non-current marketable security",
+        "degree": 4
+      },
+      {
+        "entity": "apple restrict cash and cash equivalent september 28 , 2024",
+        "degree": 4
+      },
+      {
+        "entity": "apple restrict marketable security september 28 , 2024",
+        "degree": 4
+      },
+      {
+        "entity": "apple non-designated foreign exchange contract notional amount",
+        "degree": 4
+      },
+      {
+        "entity": "apple income tax charge",
+        "degree": 4
+      },
+      {
+        "entity": "apple net defer tax asset",
+        "degree": 4
+      },
+      {
+        "entity": "apple valuation allowance",
+        "degree": 4
+      },
+      {
+        "entity": "apple other deferred tax liability",
+        "degree": 4
+      },
+      {
+        "entity": "apple 's gross unrecognized tax benefit",
+        "degree": 4
+      },
+      {
+        "entity": "operate lease rou asset",
+        "degree": 4
+      },
+      {
+        "entity": "apple 's additional lease",
+        "degree": 4
+      },
+      {
+        "entity": "rsus under apple 2022 stock plan",
+        "degree": 4
+      },
+      {
+        "entity": "apple 's uncertain tax position accounting",
+        "degree": 4
+      },
+      {
+        "entity": "internal control over financial reporting",
+        "degree": 4
+      },
+      {
+        "entity": "pcaob ( united state ) standard",
+        "degree": 4
+      },
+      {
+        "entity": "apple consolidate balance sheet",
+        "degree": 4
+      },
+      {
+        "entity": "apple consolidate statement",
+        "degree": 4
+      },
+      {
+        "entity": "apple financial statement audit",
+        "degree": 4
+      },
+      {
+        "entity": "apple unconditional purchase obligation",
+        "degree": 4
+      },
+      {
+        "entity": "officer 's certificate date august 5 , 2021",
+        "degree": 4
+      },
+      {
+        "entity": "officer 's certificate date august 8 , 2022",
+        "degree": 4
+      },
+      {
+        "entity": "apple indemnification agreement",
+        "degree": 4
+      },
+      {
+        "entity": "apple non-employee director stock plan",
+        "degree": 4
+      },
+      {
+        "entity": "form of restricted stock unit award agreement ( effective sept 26 , 2017 )",
+        "degree": 4
+      },
+      {
+        "entity": "form of restricted stock unit award agreement ( effective feb 13 , 2018 )",
+        "degree": 4
+      },
+      {
+        "entity": "form of restricted stock unit award agreement ( effective aug 21 , 2018 )",
+        "degree": 4
+      },
+      {
+        "entity": "form of restricted stock unit award agreement ( effective sept 29 , 2019 )",
+        "degree": 4
+      },
+      {
+        "entity": "form of restricted stock unit award agreement ( effective aug 18 , 2020 )",
+        "degree": 4
+      },
+      {
+        "entity": "form of performance award agreement ( effective aug 18 , 2020 )",
+        "degree": 4
+      },
+      {
+        "entity": "form of ceo restrict stock unit award agreement ( effective sept 27 , 2020 )",
+        "degree": 4
+      },
+      {
+        "entity": "form of ceo performance award agreement ( effective sept 27 , 2020 )",
+        "degree": 4
+      },
+      {
+        "entity": "ms. o \u2019 brien 's rule 10b5-1 ( c ) trading plan",
+        "degree": 4
+      },
+      {
+        "entity": "year end september 28 2024 , september 30 2023 , september 24 2022",
+        "degree": 4
+      },
+      {
+        "entity": "2025",
+        "degree": 3
+      },
+      {
+        "entity": "accessory",
+        "degree": 3
+      },
+      {
+        "entity": "related service",
+        "degree": 3
+      },
+      {
+        "entity": "apple vision pro\u2122",
+        "degree": 3
+      },
+      {
+        "entity": "apple tv\u00ae",
+        "degree": 3
+      },
+      {
+        "entity": "accessory category",
+        "degree": 3
+      },
+      {
+        "entity": "apple advertising service",
+        "degree": 3
+      },
+      {
+        "entity": "apple manufacturing",
+        "degree": 3
+      },
+      {
+        "entity": "south korea",
+        "degree": 3
+      },
+      {
+        "entity": "vietnam",
+        "degree": 3
+      },
+      {
+        "entity": "adapt apple business and supply chain to trade restriction",
+        "degree": 3
+      },
+      {
+        "entity": "time-consuming",
+        "degree": 3
+      },
+      {
+        "entity": "hardware",
+        "degree": 3
+      },
+      {
+        "entity": "significant number",
+        "degree": 3
+      },
+      {
+        "entity": "competitor imitate product",
+        "degree": 3
+      },
+      {
+        "entity": "competitor infringe on intellectual property",
+        "degree": 3
+      },
+      {
+        "entity": "app store\u00ae",
+        "degree": 3
+      },
+      {
+        "entity": "europe",
+        "degree": 3
+      },
+      {
+        "entity": "rest of asia pacific segment",
+        "degree": 3
+      },
+      {
+        "entity": "great china segment",
+        "degree": 3
+      },
+      {
+        "entity": "retail store",
+        "degree": 3
+      },
+      {
+        "entity": "online store",
+        "degree": 3
+      },
+      {
+        "entity": "direct sale force",
+        "degree": 3
+      },
+      {
+        "entity": "custom component",
+        "degree": 3
+      },
+      {
+        "entity": "apple new product",
+        "degree": 3
+      },
+      {
+        "entity": "u.s .",
+        "degree": 3
+      },
+      {
+        "entity": "apple high first quarter net sale",
+        "degree": 3
+      },
+      {
+        "entity": "seasonal holiday demand",
+        "degree": 3
+      },
+      {
+        "entity": "apple single-source component partner",
+        "degree": 3
+      },
+      {
+        "entity": "discontinuation of third-party software development",
+        "degree": 3
+      },
+      {
+        "entity": "apple market share",
+        "degree": 3
+      },
+      {
+        "entity": "u.s. storefront of the ipados app store",
+        "degree": 3
+      },
+      {
+        "entity": "alternative fee structure for io and ipados apps",
+        "degree": 3
+      },
+      {
+        "entity": "change to product and service",
+        "degree": 3
+      },
+      {
+        "entity": "through wholesaler",
+        "degree": 3
+      },
+      {
+        "entity": "through retailer",
+        "degree": 3
+      },
+      {
+        "entity": "through resellers",
+        "degree": 3
+      },
+      {
+        "entity": "some carrier",
+        "degree": 3
+      },
+      {
+        "entity": "program to enhance reseller sale",
+        "degree": 3
+      },
+      {
+        "entity": "resellers reduce ordering/marketing due to demand uncertainty",
+        "degree": 3
+      },
+      {
+        "entity": "increase attack sophistication",
+        "degree": 3
+      },
+      {
+        "entity": "government investigation",
+        "degree": 3
+      },
+      {
+        "entity": "defend against litigation for apple",
+        "degree": 3
+      },
+      {
+        "entity": "respond to government investigation for apple",
+        "degree": 3
+      },
+      {
+        "entity": "apple compliance plan change",
+        "degree": 3
+      },
+      {
+        "entity": "materially adverse impact on result of operation from antitrust matter",
+        "degree": 3
+      },
+      {
+        "entity": "other legal proceeding and claim",
+        "degree": 3
+      },
+      {
+        "entity": "monopolization or attempt monopolization in the market for 'performance smartphones ' and 'smartphones '",
+        "degree": 3
+      },
+      {
+        "entity": "investigation relate to app store term and condition",
+        "degree": 3
+      },
+      {
+        "entity": "apple licensing agreement with other company",
+        "degree": 3
+      },
+      {
+        "entity": "sensitive information",
+        "degree": 3
+      },
+      {
+        "entity": "weaken foreign currency relative to usd",
+        "degree": 3
+      },
+      {
+        "entity": "strengthen foreign currency relative to usd",
+        "degree": 3
+      },
+      {
+        "entity": "income tax in the u.s .",
+        "degree": 3
+      },
+      {
+        "entity": "ireland",
+        "degree": 3
+      },
+      {
+        "entity": "significant stock price decline",
+        "degree": 3
+      },
+      {
+        "entity": "cybersecurity incident",
+        "degree": 3
+      },
+      {
+        "entity": "against apple",
+        "degree": 3
+      },
+      {
+        "entity": "california district court",
+        "degree": 3
+      },
+      {
+        "entity": "epic motion",
+        "degree": 3
+      },
+      {
+        "entity": "apple share repurchase of 42,910",
+        "degree": 3
+      },
+      {
+        "entity": "apple share repurchase of 33,653",
+        "degree": 3
+      },
+      {
+        "entity": "five-year cumulative total shareholder return",
+        "degree": 3
+      },
+      {
+        "entity": "$ 100",
+        "degree": 3
+      },
+      {
+        "entity": "apple intelligence\u2122",
+        "degree": 3
+      },
+      {
+        "entity": "apple america segment revenue",
+        "degree": 3
+      },
+      {
+        "entity": "apple europe segment revenue",
+        "degree": 3
+      },
+      {
+        "entity": "apple great china segment revenue",
+        "degree": 3
+      },
+      {
+        "entity": "apple japan segment revenue",
+        "degree": 3
+      },
+      {
+        "entity": "apple rest of asia pacific segment revenue",
+        "degree": 3
+      },
+      {
+        "entity": "fund for state aid obligation",
+        "degree": 3
+      },
+      {
+        "entity": "general use",
+        "degree": 3
+      },
+      {
+        "entity": "new share repurchase program",
+        "degree": 3
+      },
+      {
+        "entity": "$ 95.0 billion",
+        "degree": 3
+      },
+      {
+        "entity": "apple adoption of asu 2023-07",
+        "degree": 3
+      },
+      {
+        "entity": "significant judgment",
+        "degree": 3
+      },
+      {
+        "entity": "apple investment portfolio",
+        "degree": 3
+      },
+      {
+        "entity": "apple term debt",
+        "degree": 3
+      },
+      {
+        "entity": "potential fair value decline from 100bps rate increase",
+        "degree": 3
+      },
+      {
+        "entity": "potential annual interest expense increase from 100bps rate increase",
+        "degree": 3
+      },
+      {
+        "entity": "maximum one-day loss in fair value",
+        "degree": 3
+      },
+      {
+        "entity": "apple product revenue",
+        "degree": 3
+      },
+      {
+        "entity": "apple research and development",
+        "degree": 3
+      },
+      {
+        "entity": "apple research and development expense",
+        "degree": 3
+      },
+      {
+        "entity": "$ 6.11",
+        "degree": 3
+      },
+      {
+        "entity": "8 %",
+        "degree": 3
+      },
+      {
+        "entity": "2 %",
+        "degree": 3
+      },
+      {
+        "entity": "$ 383,285",
+        "degree": 3
+      },
+      {
+        "entity": "$ 394,328",
+        "degree": 3
+      },
+      {
+        "entity": "apple iphone",
+        "degree": 3
+      },
+      {
+        "entity": "apple ipad net sale change 2024",
+        "degree": 3
+      },
+      {
+        "entity": "-3 % in 2023",
+        "degree": 3
+      },
+      {
+        "entity": "apple service net sale change 2024",
+        "degree": 3
+      },
+      {
+        "entity": "apple product gross margin increase 2024",
+        "degree": 3
+      },
+      {
+        "entity": "apple future gross margin",
+        "degree": 3
+      },
+      {
+        "entity": "7 % of total net sale",
+        "degree": 3
+      },
+      {
+        "entity": "apple effective tax rate increase ( 2024 v 2023 )",
+        "degree": 3
+      },
+      {
+        "entity": "apple fixed-rate note",
+        "degree": 3
+      },
+      {
+        "entity": "straight-line basis",
+        "degree": 3
+      },
+      {
+        "entity": "apple total cash equivalent",
+        "degree": 3
+      },
+      {
+        "entity": "apple weighted-average basic share outstanding",
+        "degree": 3
+      },
+      {
+        "entity": "apple effect of dilutive share-based award",
+        "degree": 3
+      },
+      {
+        "entity": "apple weighted-average dilute share",
+        "degree": 3
+      },
+      {
+        "entity": "escrow",
+        "degree": 3
+      },
+      {
+        "entity": "apple non-current marketable debt security exclude mbs/abs maturity distribution sep_28_2024",
+        "degree": 3
+      },
+      {
+        "entity": "apple non-current mbs/abs maturity distribution sep_28_2024",
+        "degree": 3
+      },
+      {
+        "entity": "vendor non-trade receivable concentration : 23 % ( second vendor )",
+        "degree": 3
+      },
+      {
+        "entity": "escrow total balance",
+        "degree": 3
+      },
+      {
+        "entity": "apple total escrow balance",
+        "degree": 3
+      },
+      {
+        "entity": "consolidated balance sheet",
+        "degree": 3
+      },
+      {
+        "entity": "ecj",
+        "degree": 3
+      },
+      {
+        "entity": "apple compute expected tax",
+        "degree": 3
+      },
+      {
+        "entity": "apple state tax net of federal effect",
+        "degree": 3
+      },
+      {
+        "entity": "apple impact of foreign subsidiary earnings on tax",
+        "degree": 3
+      },
+      {
+        "entity": "apple impact of research and development credit on tax",
+        "degree": 3
+      },
+      {
+        "entity": "apple impact of excess tax benefit from equity award on tax",
+        "degree": 3
+      },
+      {
+        "entity": "potential decrease in apple gross unrecognized tax benefit",
+        "degree": 3
+      },
+      {
+        "entity": "apple noncash rou asset activity",
+        "degree": 3
+      },
+      {
+        "entity": "apple total lease liability",
+        "degree": 3
+      },
+      {
+        "entity": "apple commercial paper proceeds",
+        "degree": 3
+      },
+      {
+        "entity": "apple commercial paper < 90d maturity",
+        "degree": 3
+      },
+      {
+        "entity": "apple commercial paper > 90d maturity",
+        "degree": 3
+      },
+      {
+        "entity": "march 4 , 2022",
+        "degree": 3
+      },
+      {
+        "entity": "apple 2014 employee stock plan",
+        "degree": 3
+      },
+      {
+        "entity": "ernst & young llp audit of apple inc. 's internal control",
+        "degree": 3
+      },
+      {
+        "entity": "coso criterion",
+        "degree": 3
+      },
+      {
+        "entity": "november 1 , 2024",
+        "degree": 3
+      },
+      {
+        "entity": "deirdre o'brien",
+        "degree": 3
+      },
+      {
+        "entity": "deirdre o'brien trading plan",
+        "degree": 3
+      },
+      {
+        "entity": "fiscal year 2023",
+        "degree": 3
+      },
+      {
+        "entity": "fiscal year 2024",
+        "degree": 3
+      },
+      {
+        "entity": "other corporate expense , net",
+        "degree": 3
+      },
+      {
+        "entity": "total operate income",
+        "degree": 3
+      },
+      {
+        "entity": "total",
+        "degree": 3
+      },
+      {
+        "entity": "apple inc. 2014 employee stock plan",
+        "degree": 3
+      },
+      {
+        "entity": "september 27 , 2020",
+        "degree": 3
+      },
+      {
+        "entity": "apple insider trading policy",
+        "degree": 3
+      }
+    ],
+    "isolated_entities": 0,
+    "relationship_diversity": 1.7677725118483412
+  },
+  "overall_quality": {
+    "graph_structure": 0.6,
+    "extraction_efficiency": 0.7795918367346939,
+    "financial_domain": 0.4587980508933406,
+    "consistency": -0.029838740068680036,
+    "overall": 0.47656962643793965
+  }
+}

@@ -1,0 +1,2045 @@
+{
+  "company": "GOOGLE",
+  "timestamp": "2025-08-10T11:03:18.068864",
+  "data_availability": {
+    "has_triples": true,
+    "has_chunks": true,
+    "has_graph": true
+  },
+  "graph_structure": {
+    "nodes": 4790,
+    "edges": 5823,
+    "density": 0.0005076874587770948,
+    "connected_components": 497,
+    "largest_component_size": 3307,
+    "largest_component_ratio": 0.6903966597077245,
+    "avg_degree": 2.4313152400835074,
+    "max_degree": 1418,
+    "min_degree": 1,
+    "degree_std": 20.81819252106733
+  },
+  "extraction_efficiency": {
+    "total_triples": 5823,
+    "total_chunks": 349,
+    "triples_per_chunk": 16.68481375358166,
+    "chunks_with_triples": 338,
+    "chunk_coverage_ratio": 0.9684813753581661,
+    "avg_triples_per_active_chunk": 17.227810650887573,
+    "max_triples_per_chunk": 129,
+    "min_triples_per_chunk": 1
+  },
+  "entity_relation": {
+    "unique_entities": 4790,
+    "unique_subjects": 1599,
+    "unique_objects": 3544,
+    "unique_predicates": 1039,
+    "avg_entity_frequency": 2.4313152400835074,
+    "max_entity_frequency": 1418,
+    "entities_appearing_once": 2912,
+    "entity_reuse_ratio": 0.39206680584551146,
+    "predicate_distribution": {
+      "reports_metric": 319,
+      "include": 231,
+      "report": 194,
+      "has_asset": 161,
+      "incurred_expense": 120,
+      "generated_revenue": 106,
+      "in_year": 99,
+      "be": 84,
+      "has_liability": 80,
+      "faces_risk_from": 79
+    },
+    "top_entities": {
+      "google": 1418,
+      "2023": 103,
+      "2024": 103,
+      "december 31 , 2024": 89,
+      "alphabet inc": 78,
+      "2022": 61,
+      "december 31 , 2023": 51,
+      "google service": 50,
+      "google cloud": 47,
+      "alphabet": 38
+    }
+  },
+  "financial_domain": {
+    "financial_concept_coverage": {
+      "revenue": 1025,
+      "expense": 500,
+      "asset": 715,
+      "liability": 331,
+      "risk": 209,
+      "geography": 180,
+      "products": 422,
+      "metrics": 591
+    },
+    "total_financial_triples": 3973,
+    "financial_coverage_ratio": 0.6822943499914134,
+    "numerical_triples": 270,
+    "numerical_data_ratio": 0.04636785162287481,
+    "temporal_triples": 935,
+    "temporal_coverage_ratio": 0.16057015284217757
+  },
+  "consistency": {
+    "potential_entity_duplicates": 8070,
+    "entity_consistency_score": -0.6847599164926932,
+    "predicate_variations": 931,
+    "predicate_consistency_score": 0.10394610202117416
+  },
+  "temporal_analysis": {
+    "temporal_entities": 17,
+    "temporal_patterns": {
+      "years": 933,
+      "months": 451,
+      "quarters": 4
+    },
+    "time_coverage": {},
+    "temporal_consistency": 0.3076923076923077,
+    "time_series_completeness": 0.0
+  },
+  "semantic_coherence": {
+    "predicate_diversity": 0.8271546944535002,
+    "semantic_clusters": 654,
+    "relationship_coherence": 0.38161350844277675,
+    "entity_context_richness": 0.11085594989561587,
+    "domain_specificity": 0.05026649911166963
+  },
+  "information_density": {
+    "avg_triple_complexity": 4.461045280210641,
+    "information_per_chunk": 16.68481375358166,
+    "entity_specificity": 0.0,
+    "numerical_precision": 0.042417997595741025,
+    "contextual_completeness": 0.6560192340717843
+  },
+  "cross_reference_quality": {
+    "entity_connectivity": 1.0,
+    "cross_reference_density": 0.00046435572822373474,
+    "hub_entities": [
+      {
+        "entity": "google",
+        "degree": 1418
+      },
+      {
+        "entity": "2023",
+        "degree": 103
+      },
+      {
+        "entity": "2024",
+        "degree": 103
+      },
+      {
+        "entity": "december 31 , 2024",
+        "degree": 89
+      },
+      {
+        "entity": "alphabet inc",
+        "degree": 78
+      },
+      {
+        "entity": "2022",
+        "degree": 61
+      },
+      {
+        "entity": "december 31 , 2023",
+        "degree": 51
+      },
+      {
+        "entity": "google service",
+        "degree": 50
+      },
+      {
+        "entity": "google cloud",
+        "degree": 47
+      },
+      {
+        "entity": "alphabet",
+        "degree": 38
+      },
+      {
+        "entity": "other bet",
+        "degree": 33
+      },
+      {
+        "entity": "total",
+        "degree": 33
+      },
+      {
+        "entity": "marketable and non-marketable equity security",
+        "degree": 32
+      },
+      {
+        "entity": "government bond",
+        "degree": 32
+      },
+      {
+        "entity": "corporate debt security",
+        "degree": 32
+      },
+      {
+        "entity": "mortgage-backed and asset-backed security",
+        "degree": 32
+      },
+      {
+        "entity": "alphabet inc operating lease",
+        "degree": 29
+      },
+      {
+        "entity": "0",
+        "degree": 28
+      },
+      {
+        "entity": "google total revenue",
+        "degree": 25
+      },
+      {
+        "entity": "google advertising",
+        "degree": 23
+      },
+      {
+        "entity": "google debt security",
+        "degree": 21
+      },
+      {
+        "entity": "february 4 , 2025",
+        "degree": 20
+      },
+      {
+        "entity": "december 31 , 2022",
+        "degree": 20
+      },
+      {
+        "entity": "level 2",
+        "degree": 20
+      },
+      {
+        "entity": "google operation",
+        "degree": 19
+      },
+      {
+        "entity": "alphabet inc class c",
+        "degree": 19
+      },
+      {
+        "entity": "sundar pichai",
+        "degree": 18
+      },
+      {
+        "entity": "alphabet inc class a",
+        "degree": 18
+      },
+      {
+        "entity": "alphabet inc class b",
+        "degree": 18
+      },
+      {
+        "entity": "google provision for income tax",
+        "degree": 17
+      },
+      {
+        "entity": "google international operation",
+        "degree": 16
+      },
+      {
+        "entity": "other google non-marketable equity security",
+        "degree": 16
+      },
+      {
+        "entity": "google subscription , platform , and device revenue",
+        "degree": 15
+      },
+      {
+        "entity": "google total income",
+        "degree": 15
+      },
+      {
+        "entity": "fair market value",
+        "degree": 15
+      },
+      {
+        "entity": "alphabet inc regulation and legal settlement",
+        "degree": 14
+      },
+      {
+        "entity": "revenue",
+        "degree": 14
+      },
+      {
+        "entity": "google r & d expense",
+        "degree": 14
+      },
+      {
+        "entity": "other comprehensive income",
+        "degree": 14
+      },
+      {
+        "entity": "alphabet inc consolidate",
+        "degree": 14
+      },
+      {
+        "entity": "google search",
+        "degree": 13
+      },
+      {
+        "entity": "gemini for google workspace",
+        "degree": 13
+      },
+      {
+        "entity": "harm our business , reputation , financial condition , and operating result",
+        "degree": 13
+      },
+      {
+        "entity": "alphabet-level activity",
+        "degree": 13
+      },
+      {
+        "entity": "google operating lease",
+        "degree": 13
+      },
+      {
+        "entity": "foreign currency forward contract",
+        "degree": 13
+      },
+      {
+        "entity": "cash flow hedge",
+        "degree": 13
+      },
+      {
+        "entity": "balance",
+        "degree": 13
+      },
+      {
+        "entity": "youtube",
+        "degree": 12
+      },
+      {
+        "entity": "google investment",
+        "degree": 12
+      },
+      {
+        "entity": "technical infrastructure",
+        "degree": 12
+      },
+      {
+        "entity": "oi & e",
+        "degree": 12
+      },
+      {
+        "entity": "claim , lawsuit , regulatory and government inquiry and investigation , other proceeding",
+        "degree": 12
+      },
+      {
+        "entity": "year end december 31 , 2024",
+        "degree": 12
+      },
+      {
+        "entity": "google acquisition",
+        "degree": 12
+      },
+      {
+        "entity": "google cloud revenue growth",
+        "degree": 12
+      },
+      {
+        "entity": "hedging gain",
+        "degree": 12
+      },
+      {
+        "entity": "google income before income tax",
+        "degree": 12
+      },
+      {
+        "entity": "alphabet inc cash flow hedge",
+        "degree": 12
+      },
+      {
+        "entity": "alphabet inc foreign exchange contract",
+        "degree": 12
+      },
+      {
+        "entity": "google service total cost",
+        "degree": 12
+      },
+      {
+        "entity": "google cloud employee compensation",
+        "degree": 12
+      },
+      {
+        "entity": "total google cloud cost and expense",
+        "degree": 12
+      },
+      {
+        "entity": "google workspace",
+        "degree": 11
+      },
+      {
+        "entity": "google share repurchase",
+        "degree": 11
+      },
+      {
+        "entity": "google general and administrative expense",
+        "degree": 11
+      },
+      {
+        "entity": "google other income ( expense )",
+        "degree": 11
+      },
+      {
+        "entity": "amount",
+        "degree": 11
+      },
+      {
+        "entity": "aoci",
+        "degree": 11
+      },
+      {
+        "entity": "allowance for credit loss",
+        "degree": 11
+      },
+      {
+        "entity": "google government bond",
+        "degree": 11
+      },
+      {
+        "entity": "google total",
+        "degree": 11
+      },
+      {
+        "entity": "google cloud platform service",
+        "degree": 10
+      },
+      {
+        "entity": "ai-optimized infrastructure",
+        "degree": 10
+      },
+      {
+        "entity": "google data platform",
+        "degree": 10
+      },
+      {
+        "entity": "evolve law",
+        "degree": 10
+      },
+      {
+        "entity": "google investor relation website",
+        "degree": 10
+      },
+      {
+        "entity": "claim",
+        "degree": 10
+      },
+      {
+        "entity": "investment",
+        "degree": 10
+      },
+      {
+        "entity": "google tac rate",
+        "degree": 10
+      },
+      {
+        "entity": "google foreign exchange contract",
+        "degree": 10
+      },
+      {
+        "entity": "google property and equipment , net",
+        "degree": 10
+      },
+      {
+        "entity": "privacy investigation and lawsuit",
+        "degree": 10
+      },
+      {
+        "entity": "google alphabet rsus",
+        "degree": 10
+      },
+      {
+        "entity": "google class c stock",
+        "degree": 9
+      },
+      {
+        "entity": "customer",
+        "degree": 9
+      },
+      {
+        "entity": "device",
+        "degree": 9
+      },
+      {
+        "entity": "consumer subscription product",
+        "degree": 9
+      },
+      {
+        "entity": "access google product",
+        "degree": 9
+      },
+      {
+        "entity": "october 2 , 2015",
+        "degree": 9
+      },
+      {
+        "entity": "google class a share",
+        "degree": 9
+      },
+      {
+        "entity": "google class c share",
+        "degree": 9
+      },
+      {
+        "entity": "advertising revenue",
+        "degree": 9
+      },
+      {
+        "entity": "change in foreign currency exchange rate",
+        "degree": 9
+      },
+      {
+        "entity": "google search & other",
+        "degree": 9
+      },
+      {
+        "entity": "google sale and marketing expense",
+        "degree": 9
+      },
+      {
+        "entity": "google cost of revenue",
+        "degree": 9
+      },
+      {
+        "entity": "google other income",
+        "degree": 9
+      },
+      {
+        "entity": "google apac revenue",
+        "degree": 9
+      },
+      {
+        "entity": "( 188 )",
+        "degree": 9
+      },
+      {
+        "entity": "class c share repurchase",
+        "degree": 9
+      },
+      {
+        "entity": "general court",
+        "degree": 9
+      },
+      {
+        "entity": "ec",
+        "degree": 9
+      },
+      {
+        "entity": "google financial instrument",
+        "degree": 9
+      },
+      {
+        "entity": "alphabet inc available-for-sale investment",
+        "degree": 9
+      },
+      {
+        "entity": "other cost and expense",
+        "degree": 9
+      },
+      {
+        "entity": "google unrealized gain ( loss ) on non-marketable equity security",
+        "degree": 9
+      },
+      {
+        "entity": "alphabet inc financing cash flow",
+        "degree": 9
+      },
+      {
+        "entity": "current",
+        "degree": 9
+      },
+      {
+        "entity": "defer",
+        "degree": 9
+      },
+      {
+        "entity": "google service employee compensation",
+        "degree": 9
+      },
+      {
+        "entity": "gemini",
+        "degree": 8
+      },
+      {
+        "entity": "data and analytics",
+        "degree": 8
+      },
+      {
+        "entity": "property and equipment",
+        "degree": 8
+      },
+      {
+        "entity": "highly competitive market",
+        "degree": 8
+      },
+      {
+        "entity": "decline in google revenue growth rate",
+        "degree": 8
+      },
+      {
+        "entity": "google product and service",
+        "degree": 8
+      },
+      {
+        "entity": "google financial statement",
+        "degree": 8
+      },
+      {
+        "entity": "fair value of google debt and equity investment",
+        "degree": 8
+      },
+      {
+        "entity": "google ai-related effort",
+        "degree": 8
+      },
+      {
+        "entity": "security and/or privacy issue",
+        "degree": 8
+      },
+      {
+        "entity": "statutory safe harbor",
+        "degree": 8
+      },
+      {
+        "entity": "september 2024",
+        "degree": 8
+      },
+      {
+        "entity": "divestiture",
+        "degree": 8
+      },
+      {
+        "entity": "google resolution of one or more proceeding",
+        "degree": 8
+      },
+      {
+        "entity": "harm our business",
+        "degree": 8
+      },
+      {
+        "entity": "google board of director",
+        "degree": 8
+      },
+      {
+        "entity": "distribution partner",
+        "degree": 8
+      },
+      {
+        "entity": "google service revenue",
+        "degree": 8
+      },
+      {
+        "entity": "youtube ad",
+        "degree": 8
+      },
+      {
+        "entity": "google network",
+        "degree": 8
+      },
+      {
+        "entity": "technical infrastructure operation cost",
+        "degree": 8
+      },
+      {
+        "entity": "14 %",
+        "degree": 8
+      },
+      {
+        "entity": "google operate cash flow",
+        "degree": 8
+      },
+      {
+        "entity": "hedge gain ( loss )",
+        "degree": 8
+      },
+      {
+        "entity": "google service operate income",
+        "degree": 8
+      },
+      {
+        "entity": "google cloud operate income",
+        "degree": 8
+      },
+      {
+        "entity": "google finance lease expense",
+        "degree": 8
+      },
+      {
+        "entity": "debt security",
+        "degree": 8
+      },
+      {
+        "entity": "alphabet inc other comprehensive income ( loss )",
+        "degree": 8
+      },
+      {
+        "entity": "google other contract not designate a hedging instrument",
+        "degree": 8
+      },
+      {
+        "entity": "advertiser",
+        "degree": 7
+      },
+      {
+        "entity": "google supplier code of conduct",
+        "degree": 7
+      },
+      {
+        "entity": "new and evolving product",
+        "degree": 7
+      },
+      {
+        "entity": "contract manufacturer",
+        "degree": 7
+      },
+      {
+        "entity": "international revenue",
+        "degree": 7
+      },
+      {
+        "entity": "implementation of ai system",
+        "degree": 7
+      },
+      {
+        "entity": "partner who share user or other customer information",
+        "degree": 7
+      },
+      {
+        "entity": "adverse result in lawsuit",
+        "degree": 7
+      },
+      {
+        "entity": "several other jurisdiction",
+        "degree": 7
+      },
+      {
+        "entity": "google class a stock listing",
+        "degree": 7
+      },
+      {
+        "entity": "$ 3.3 billion",
+        "degree": 7
+      },
+      {
+        "entity": "google effective tax rate",
+        "degree": 7
+      },
+      {
+        "entity": "decision to declare a dividend",
+        "degree": 7
+      },
+      {
+        "entity": "other cost of revenue",
+        "degree": 7
+      },
+      {
+        "entity": "10 %",
+        "degree": 7
+      },
+      {
+        "entity": "google income from operation",
+        "degree": 7
+      },
+      {
+        "entity": "change in cost-per-click and cost-per-impression drive by",
+        "degree": 7
+      },
+      {
+        "entity": "google united state",
+        "degree": 7
+      },
+      {
+        "entity": "other bet operate income",
+        "degree": 7
+      },
+      {
+        "entity": "$ 6.0 billion",
+        "degree": 7
+      },
+      {
+        "entity": "1,424",
+        "degree": 7
+      },
+      {
+        "entity": "7,425",
+        "degree": 7
+      },
+      {
+        "entity": "class a share repurchase",
+        "degree": 7
+      },
+      {
+        "entity": "total share repurchase",
+        "degree": 7
+      },
+      {
+        "entity": "european commission",
+        "degree": 7
+      },
+      {
+        "entity": "european court of justice",
+        "degree": 7
+      },
+      {
+        "entity": "time deposit",
+        "degree": 7
+      },
+      {
+        "entity": "derivative",
+        "degree": 7
+      },
+      {
+        "entity": "level 1",
+        "degree": 7
+      },
+      {
+        "entity": "account receivable",
+        "degree": 7
+      },
+      {
+        "entity": "google corporate and other asset",
+        "degree": 7
+      },
+      {
+        "entity": "59,972",
+        "degree": 7
+      },
+      {
+        "entity": "google dilute net income per share",
+        "degree": 7
+      },
+      {
+        "entity": "alphabet inc derivative",
+        "degree": 7
+      },
+      {
+        "entity": "year end december 31 , 2023",
+        "degree": 7
+      },
+      {
+        "entity": "other comprehensive",
+        "degree": 7
+      },
+      {
+        "entity": "google undistributed earnings",
+        "degree": 7
+      },
+      {
+        "entity": "google share use in per share computation",
+        "degree": 7
+      },
+      {
+        "entity": "google service other cost",
+        "degree": 7
+      },
+      {
+        "entity": "google cloud other cost",
+        "degree": 7
+      },
+      {
+        "entity": "gmail",
+        "degree": 6
+      },
+      {
+        "entity": "search",
+        "degree": 6
+      },
+      {
+        "entity": "google ai",
+        "degree": 6
+      },
+      {
+        "entity": "ai in google workspace",
+        "degree": 6
+      },
+      {
+        "entity": "technology",
+        "degree": 6
+      },
+      {
+        "entity": "google compliance with law and regulation",
+        "degree": 6
+      },
+      {
+        "entity": "quality issue",
+        "degree": 6
+      },
+      {
+        "entity": "material and product not consume",
+        "degree": 6
+      },
+      {
+        "entity": "incident",
+        "degree": 6
+      },
+      {
+        "entity": "google incident",
+        "degree": 6
+      },
+      {
+        "entity": "measure",
+        "degree": 6
+      },
+      {
+        "entity": "government-initiated restriction or blockage",
+        "degree": 6
+      },
+      {
+        "entity": "the digital market act in the european union ( eu )",
+        "degree": 6
+      },
+      {
+        "entity": "private individual and collective action",
+        "degree": 6
+      },
+      {
+        "entity": "adverse outcome of review or audit",
+        "degree": 6
+      },
+      {
+        "entity": "alphabet share repurchase program",
+        "degree": 6
+      },
+      {
+        "entity": "alphabet board of director",
+        "degree": 6
+      },
+      {
+        "entity": "acquisition",
+        "degree": 6
+      },
+      {
+        "entity": "joint venture",
+        "degree": 6
+      },
+      {
+        "entity": "google subscription , platform , and device",
+        "degree": 6
+      },
+      {
+        "entity": "employee compensation expense",
+        "degree": 6
+      },
+      {
+        "entity": "$ 73,795",
+        "degree": 6
+      },
+      {
+        "entity": "$ 5.80",
+        "degree": 6
+      },
+      {
+        "entity": "constant currency revenue",
+        "degree": 6
+      },
+      {
+        "entity": "payment of dividend",
+        "degree": 6
+      },
+      {
+        "entity": "236",
+        "degree": 6
+      },
+      {
+        "entity": "google network revenue",
+        "degree": 6
+      },
+      {
+        "entity": "16",
+        "degree": 6
+      },
+      {
+        "entity": "google emea",
+        "degree": 6
+      },
+      {
+        "entity": "google service operate income increase",
+        "degree": 6
+      },
+      {
+        "entity": "google interest income",
+        "degree": 6
+      },
+      {
+        "entity": "google foreign currency gain and loss",
+        "degree": 6
+      },
+      {
+        "entity": "257",
+        "degree": 6
+      },
+      {
+        "entity": "google income ( loss ) and impairment from equity method investment",
+        "degree": 6
+      },
+      {
+        "entity": "299",
+        "degree": 6
+      },
+      {
+        "entity": "google other",
+        "degree": 6
+      },
+      {
+        "entity": "google network property",
+        "degree": 6
+      },
+      {
+        "entity": "google cash from operating activity",
+        "degree": 6
+      },
+      {
+        "entity": "google financing activity",
+        "degree": 6
+      },
+      {
+        "entity": "$ 10.0 billion",
+        "degree": 6
+      },
+      {
+        "entity": "cash",
+        "degree": 6
+      },
+      {
+        "entity": "2025",
+        "degree": 6
+      },
+      {
+        "entity": "provision for income tax",
+        "degree": 6
+      },
+      {
+        "entity": "net investment hedge",
+        "degree": 6
+      },
+      {
+        "entity": "google advertising and promotional cost",
+        "degree": 6
+      },
+      {
+        "entity": "marketable security",
+        "degree": 6
+      },
+      {
+        "entity": "google credit risk",
+        "degree": 6
+      },
+      {
+        "entity": "marketable debt security",
+        "degree": 6
+      },
+      {
+        "entity": "google convertible note",
+        "degree": 6
+      },
+      {
+        "entity": "valuation allowance",
+        "degree": 6
+      },
+      {
+        "entity": "google time deposit",
+        "degree": 6
+      },
+      {
+        "entity": "google sale and marketing",
+        "degree": 6
+      },
+      {
+        "entity": "google general and administrative",
+        "degree": 6
+      },
+      {
+        "entity": "google total cost and expense",
+        "degree": 6
+      },
+      {
+        "entity": "( 3,514 )",
+        "degree": 6
+      },
+      {
+        "entity": "100,118",
+        "degree": 6
+      },
+      {
+        "entity": "google basic net income per share",
+        "degree": 6
+      },
+      {
+        "entity": "alphabet inc foreign currency translation adjustment",
+        "degree": 6
+      },
+      {
+        "entity": "available-for-sale investment",
+        "degree": 6
+      },
+      {
+        "entity": "income tax",
+        "degree": 6
+      },
+      {
+        "entity": "other",
+        "degree": 6
+      },
+      {
+        "entity": "cash flow hedge amount",
+        "degree": 6
+      },
+      {
+        "entity": "google derivative",
+        "degree": 6
+      },
+      {
+        "entity": "84",
+        "degree": 6
+      },
+      {
+        "entity": "google foreign exchange contract in net investment hedging relationship",
+        "degree": 6
+      },
+      {
+        "entity": "alphabet inc consolidate statement of income",
+        "degree": 6
+      },
+      {
+        "entity": "google total operate lease liability",
+        "degree": 6
+      },
+      {
+        "entity": "google accumulate depreciation",
+        "degree": 6
+      },
+      {
+        "entity": "2020 note issuance",
+        "degree": 6
+      },
+      {
+        "entity": "long-term debt",
+        "degree": 6
+      },
+      {
+        "entity": "google technical infrastructure",
+        "degree": 6
+      },
+      {
+        "entity": "google office space",
+        "degree": 6
+      },
+      {
+        "entity": "google property and equipment in service",
+        "degree": 6
+      },
+      {
+        "entity": "john l. hennessy",
+        "degree": 6
+      },
+      {
+        "entity": "larry page",
+        "degree": 6
+      },
+      {
+        "entity": "google domestic operation",
+        "degree": 6
+      },
+      {
+        "entity": "google foreign operation",
+        "degree": 6
+      },
+      {
+        "entity": "google end gross unrecognized tax benefit",
+        "degree": 6
+      },
+      {
+        "entity": "google increase relate to current year tax position",
+        "degree": 6
+      },
+      {
+        "entity": "anat ashkenazi",
+        "degree": 6
+      },
+      {
+        "entity": "google methodology",
+        "degree": 5
+      },
+      {
+        "entity": "invest in acquisition and strategic investment",
+        "degree": 5
+      },
+      {
+        "entity": "content provider",
+        "degree": 5
+      },
+      {
+        "entity": "2030",
+        "degree": 5
+      },
+      {
+        "entity": "android",
+        "degree": 5
+      },
+      {
+        "entity": "data center",
+        "degree": 5
+      },
+      {
+        "entity": "google play",
+        "degree": 5
+      },
+      {
+        "entity": "third party",
+        "degree": 5
+      },
+      {
+        "entity": "revenue from other bet",
+        "degree": 5
+      },
+      {
+        "entity": "google competitor",
+        "degree": 5
+      },
+      {
+        "entity": "financial condition",
+        "degree": 5
+      },
+      {
+        "entity": "operating result",
+        "degree": 5
+      },
+      {
+        "entity": "financial market risk",
+        "degree": 5
+      },
+      {
+        "entity": "new field of google business",
+        "degree": 5
+      },
+      {
+        "entity": "fail to maintain brand",
+        "degree": 5
+      },
+      {
+        "entity": "fluctuation in foreign currency exchange rate",
+        "degree": 5
+      },
+      {
+        "entity": "harm our reputation and brand",
+        "degree": 5
+      },
+      {
+        "entity": "google effort",
+        "degree": 5
+      },
+      {
+        "entity": "litigation",
+        "degree": 5
+      },
+      {
+        "entity": "change business practice",
+        "degree": 5
+      },
+      {
+        "entity": "violation of our content guideline",
+        "degree": 5
+      },
+      {
+        "entity": "company that have significant market power",
+        "degree": 5
+      },
+      {
+        "entity": "alphabet inc new or change law and regulation",
+        "degree": 5
+      },
+      {
+        "entity": "eu ai act",
+        "degree": 5
+      },
+      {
+        "entity": "google antitrust law violation",
+        "degree": 5
+      },
+      {
+        "entity": "remedy",
+        "degree": 5
+      },
+      {
+        "entity": "loss of revenue",
+        "degree": 5
+      },
+      {
+        "entity": "google cybersecurity risk",
+        "degree": 5
+      },
+      {
+        "entity": "google incident management team",
+        "degree": 5
+      },
+      {
+        "entity": "audit and compliance committee",
+        "degree": 5
+      },
+      {
+        "entity": "$ 3.5 billion",
+        "degree": 5
+      },
+      {
+        "entity": "$ 519 million",
+        "degree": 5
+      },
+      {
+        "entity": "google revenue from international market",
+        "degree": 5
+      },
+      {
+        "entity": "google report advertising revenue",
+        "degree": 5
+      },
+      {
+        "entity": "google distribution partner",
+        "degree": 5
+      },
+      {
+        "entity": "inventory",
+        "degree": 5
+      },
+      {
+        "entity": "$ 307,394",
+        "degree": 5
+      },
+      {
+        "entity": "$ 350,018",
+        "degree": 5
+      },
+      {
+        "entity": "google class a share repurchase",
+        "degree": 5
+      },
+      {
+        "entity": "google class c share repurchase",
+        "degree": 5
+      },
+      {
+        "entity": "google office space charge",
+        "degree": 5
+      },
+      {
+        "entity": "211",
+        "degree": 5
+      },
+      {
+        "entity": "overall growth",
+        "degree": 5
+      },
+      {
+        "entity": "google network revenue decrease",
+        "degree": 5
+      },
+      {
+        "entity": "united state",
+        "degree": 5
+      },
+      {
+        "entity": "emea",
+        "degree": 5
+      },
+      {
+        "entity": "apac",
+        "degree": 5
+      },
+      {
+        "entity": "google united state revenue",
+        "degree": 5
+      },
+      {
+        "entity": "google emea revenue",
+        "degree": 5
+      },
+      {
+        "entity": "google other america revenue",
+        "degree": 5
+      },
+      {
+        "entity": "google apac",
+        "degree": 5
+      },
+      {
+        "entity": "google other america",
+        "degree": 5
+      },
+      {
+        "entity": "$ 4.0 billion",
+        "degree": 5
+      },
+      {
+        "entity": "google revenue , exclude hedge effect",
+        "degree": 5
+      },
+      {
+        "entity": "15",
+        "degree": 5
+      },
+      {
+        "entity": "$ 3.9 billion",
+        "degree": 5
+      },
+      {
+        "entity": "google cloud operate income increase",
+        "degree": 5
+      },
+      {
+        "entity": "( 1,215 )",
+        "degree": 5
+      },
+      {
+        "entity": "( 1,043 )",
+        "degree": 5
+      },
+      {
+        "entity": "392",
+        "degree": 5
+      },
+      {
+        "entity": "3,714",
+        "degree": 5
+      },
+      {
+        "entity": "85,717",
+        "degree": 5
+      },
+      {
+        "entity": "119,815",
+        "degree": 5
+      },
+      {
+        "entity": "11,922",
+        "degree": 5
+      },
+      {
+        "entity": "19,697",
+        "degree": 5
+      },
+      {
+        "entity": "google search and other property",
+        "degree": 5
+      },
+      {
+        "entity": "google net cash use in financing activity",
+        "degree": 5
+      },
+      {
+        "entity": "april 2025",
+        "degree": 5
+      },
+      {
+        "entity": "52,868",
+        "degree": 5
+      },
+      {
+        "entity": "$ 62,184",
+        "degree": 5
+      },
+      {
+        "entity": "$ 3.0 billion",
+        "degree": 5
+      },
+      {
+        "entity": "google material purchase commitment",
+        "degree": 5
+      },
+      {
+        "entity": "unobservable input",
+        "degree": 5
+      },
+      {
+        "entity": "adverse 10 % foreign currency exchange rate change",
+        "degree": 5
+      },
+      {
+        "entity": "google net investment hedge",
+        "degree": 5
+      },
+      {
+        "entity": "alphabet inc. equity method investment",
+        "degree": 5
+      },
+      {
+        "entity": "$ 1.7 billion",
+        "degree": 5
+      },
+      {
+        "entity": "ernst & young llp",
+        "degree": 5
+      },
+      {
+        "entity": "cost of revenue",
+        "degree": 5
+      },
+      {
+        "entity": "google financial asset",
+        "degree": 5
+      },
+      {
+        "entity": "non-marketable security",
+        "degree": 5
+      },
+      {
+        "entity": "other non-current asset",
+        "degree": 5
+      },
+      {
+        "entity": "equity security",
+        "degree": 5
+      },
+      {
+        "entity": "credit loss",
+        "degree": 5
+      },
+      {
+        "entity": "google valuation allowance",
+        "degree": 5
+      },
+      {
+        "entity": "2,628",
+        "degree": 5
+      },
+      {
+        "entity": "alphabet inc net income",
+        "degree": 5
+      },
+      {
+        "entity": "( 1,836 )",
+        "degree": 5
+      },
+      {
+        "entity": "( 4,720 )",
+        "degree": 5
+      },
+      {
+        "entity": "1,007",
+        "degree": 5
+      },
+      {
+        "entity": "( 1,706 )",
+        "degree": 5
+      },
+      {
+        "entity": "( 214 )",
+        "degree": 5
+      },
+      {
+        "entity": "december 31 , 2021",
+        "degree": 5
+      },
+      {
+        "entity": "google mortgage-backed and asset-backed security",
+        "degree": 5
+      },
+      {
+        "entity": "debt",
+        "degree": 5
+      },
+      {
+        "entity": "ec decision",
+        "degree": 5
+      },
+      {
+        "entity": "2014 note issuance",
+        "degree": 5
+      },
+      {
+        "entity": "$ 1,000",
+        "degree": 5
+      },
+      {
+        "entity": "2016 note issuance",
+        "degree": 5
+      },
+      {
+        "entity": "amount exclude from hedge effectiveness assessment",
+        "degree": 5
+      },
+      {
+        "entity": "887",
+        "degree": 5
+      },
+      {
+        "entity": "4,072",
+        "degree": 5
+      },
+      {
+        "entity": "trading plan",
+        "degree": 5
+      },
+      {
+        "entity": "allowance for credit loss and sale credit 2022",
+        "degree": 5
+      },
+      {
+        "entity": "allowance for credit loss and sale credit 2023",
+        "degree": 5
+      },
+      {
+        "entity": "allowance for credit loss and sale credit 2024",
+        "degree": 5
+      },
+      {
+        "entity": "google rsus",
+        "degree": 5
+      },
+      {
+        "entity": "certain cost",
+        "degree": 5
+      },
+      {
+        "entity": "xbrl taxonomy extension",
+        "degree": 5
+      },
+      {
+        "entity": "google ghg emission",
+        "degree": 4
+      },
+      {
+        "entity": "industry-leading benefit and program",
+        "degree": 4
+      },
+      {
+        "entity": "research and development",
+        "degree": 4
+      },
+      {
+        "entity": "chrome",
+        "degree": 4
+      },
+      {
+        "entity": "vertex ai platform",
+        "degree": 4
+      },
+      {
+        "entity": "gemini for google cloud",
+        "degree": 4
+      },
+      {
+        "entity": "demand gen",
+        "degree": 4
+      },
+      {
+        "entity": "developer platform",
+        "degree": 4
+      },
+      {
+        "entity": "terminate their contract with u at any time",
+        "degree": 4
+      },
+      {
+        "entity": "competitive advantage",
+        "degree": 4
+      },
+      {
+        "entity": "google device",
+        "degree": 4
+      },
+      {
+        "entity": "google inability to protect intellectual property right",
+        "degree": 4
+      },
+      {
+        "entity": "affect our ability to compete effectively",
+        "degree": 4
+      },
+      {
+        "entity": "google brand",
+        "degree": 4
+      },
+      {
+        "entity": "violation of law or unethical business practice",
+        "degree": 4
+      },
+      {
+        "entity": "cybersecurity",
+        "degree": 4
+      },
+      {
+        "entity": "ai technology",
+        "degree": 4
+      },
+      {
+        "entity": "breach of security",
+        "degree": 4
+      },
+      {
+        "entity": "alteration to our business model and operation",
+        "degree": 4
+      },
+      {
+        "entity": "california jury verdict",
+        "degree": 4
+      },
+      {
+        "entity": "other regulatory agency",
+        "degree": 4
+      },
+      {
+        "entity": "data protection authority",
+        "degree": 4
+      },
+      {
+        "entity": "google failure to comply with privacy law",
+        "degree": 4
+      },
+      {
+        "entity": "eu general data protection regulation",
+        "degree": 4
+      },
+      {
+        "entity": "united kingdom general data protection regulation",
+        "degree": 4
+      },
+      {
+        "entity": "law impose obligation",
+        "degree": 4
+      },
+      {
+        "entity": "law govern",
+        "degree": 4
+      },
+      {
+        "entity": "google agreement",
+        "degree": 4
+      },
+      {
+        "entity": "google class a stockholder",
+        "degree": 4
+      },
+      {
+        "entity": "google class c share in december",
+        "degree": 4
+      },
+      {
+        "entity": "increase",
+        "degree": 4
+      },
+      {
+        "entity": "google cash pay for income tax",
+        "degree": 4
+      },
+      {
+        "entity": "google share repurchase or dividend",
+        "degree": 4
+      },
+      {
+        "entity": "future cash dividend",
+        "degree": 4
+      },
+      {
+        "entity": "operating difficulty",
+        "degree": 4
+      },
+      {
+        "entity": "dilution",
+        "degree": 4
+      },
+      {
+        "entity": "harm financial condition",
+        "degree": 4
+      },
+      {
+        "entity": "harm operating result",
+        "degree": 4
+      },
+      {
+        "entity": "important element of our overall corporate strategy",
+        "degree": 4
+      },
+      {
+        "entity": "google network partner",
+        "degree": 4
+      },
+      {
+        "entity": "tac",
+        "degree": 4
+      },
+      {
+        "entity": "google employee",
+        "degree": 4
+      },
+      {
+        "entity": "fluctuation in google revenue",
+        "degree": 4
+      },
+      {
+        "entity": "amount pay to google network partner",
+        "degree": 4
+      },
+      {
+        "entity": "content acquisition cost",
+        "degree": 4
+      },
+      {
+        "entity": "15 %",
+        "degree": 4
+      },
+      {
+        "entity": "$ 84,293",
+        "degree": 4
+      },
+      {
+        "entity": "$ 112,390",
+        "degree": 4
+      },
+      {
+        "entity": "5 %",
+        "degree": 4
+      },
+      {
+        "entity": "$ 1,424",
+        "degree": 4
+      },
+      {
+        "entity": "$ 7,425",
+        "degree": 4
+      },
+      {
+        "entity": "$ 62.0 billion",
+        "degree": 4
+      },
+      {
+        "entity": "google employee severance and related charge",
+        "degree": 4
+      },
+      {
+        "entity": "307,394",
+        "degree": 4
+      },
+      {
+        "entity": "350,018",
+        "degree": 4
+      },
+      {
+        "entity": "$ 4.6 billion",
+        "degree": 4
+      },
+      {
+        "entity": "youtube ad revenue increase",
+        "degree": 4
+      },
+      {
+        "entity": "google subscription",
+        "degree": 4
+      },
+      {
+        "entity": "other america",
+        "degree": 4
+      },
+      {
+        "entity": "google other americas revenue growth",
+        "degree": 4
+      },
+      {
+        "entity": "2023 to 2024",
+        "degree": 4
+      },
+      {
+        "entity": "increase in other cost of revenue",
+        "degree": 4
+      },
+      {
+        "entity": "133,332",
+        "degree": 4
+      },
+      {
+        "entity": "146,306",
+        "degree": 4
+      },
+      {
+        "entity": "16,425",
+        "degree": 4
+      },
+      {
+        "entity": "14,188",
+        "degree": 4
+      },
+      {
+        "entity": "google general and administrative expense decrease",
+        "degree": 4
+      },
+      {
+        "entity": "84,293",
+        "degree": 4
+      },
+      {
+        "entity": "112,390",
+        "degree": 4
+      },
+      {
+        "entity": "total income from operation",
+        "degree": 4
+      },
+      {
+        "entity": "45,427",
+        "degree": 4
+      },
+      {
+        "entity": "49,326",
+        "degree": 4
+      },
+      {
+        "entity": "27,917",
+        "degree": 4
+      },
+      {
+        "entity": "27,808",
+        "degree": 4
+      },
+      {
+        "entity": "other bet operate loss increase",
+        "degree": 4
+      },
+      {
+        "entity": "( 308 )",
+        "degree": 4
+      },
+      {
+        "entity": "( 268 )",
+        "degree": 4
+      },
+      {
+        "entity": "( 1,238 )",
+        "degree": 4
+      },
+      {
+        "entity": "( 409 )",
+        "degree": 4
+      },
+      {
+        "entity": "google interest expense",
+        "degree": 4
+      },
+      {
+        "entity": "google gain ( loss ) on debt security",
+        "degree": 4
+      },
+      {
+        "entity": "google gain ( loss ) on equity security",
+        "degree": 4
+      },
+      {
+        "entity": "google performance fee",
+        "degree": 4
+      },
+      {
+        "entity": "( 628 )",
+        "degree": 4
+      },
+      {
+        "entity": "919",
+        "degree": 4
+      },
+      {
+        "entity": "cash use in financing activity",
+        "degree": 4
+      },
+      {
+        "entity": "net payment relate to stock-based award activity",
+        "degree": 4
+      },
+      {
+        "entity": "asset not yet in service",
+        "degree": 4
+      },
+      {
+        "entity": "$ 2.9 billion",
+        "degree": 4
+      },
+      {
+        "entity": "$ 2.5 billion",
+        "degree": 4
+      },
+      {
+        "entity": "$ 4.5 billion",
+        "degree": 4
+      },
+      {
+        "entity": "$ 2.3 billion",
+        "degree": 4
+      },
+      {
+        "entity": "april 2028",
+        "degree": 4
+      },
+      {
+        "entity": "$ 44.7 billion",
+        "degree": 4
+      },
+      {
+        "entity": "78",
+        "degree": 4
+      },
+      {
+        "entity": "$ 9,316",
+        "degree": 4
+      },
+      {
+        "entity": "450",
+        "degree": 4
+      },
+      {
+        "entity": "50,192",
+        "degree": 4
+      },
+      {
+        "entity": "528",
+        "degree": 4
+      },
+      {
+        "entity": "$ 62,047",
+        "degree": 4
+      },
+      {
+        "entity": "commitment to purchase license",
+        "degree": 4
+      },
+      {
+        "entity": "effective tax rate",
+        "degree": 4
+      },
+      {
+        "entity": "foreign operation",
+        "degree": 4
+      },
+      {
+        "entity": "google interest rate",
+        "degree": 4
+      },
+      {
+        "entity": "the carry value of alphabet inc. non-marketable equity security",
+        "degree": 4
+      },
+      {
+        "entity": "consolidated statement of income",
+        "degree": 4
+      },
+      {
+        "entity": "test relevant control",
+        "degree": 4
+      },
+      {
+        "entity": "our audit procedure",
+        "degree": 4
+      },
+      {
+        "entity": "alphabet inc. \u2019 s internal control over financial reporting",
+        "degree": 4
+      }
+    ],
+    "isolated_entities": 0,
+    "relationship_diversity": 1.9080675422138837
+  },
+  "overall_quality": {
+    "graph_structure": 0.6,
+    "extraction_efficiency": 0.7873925501432664,
+    "financial_domain": 0.33499914133608105,
+    "consistency": -0.2904069072357595,
+    "overall": 0.38926649848948897
+  }
+}

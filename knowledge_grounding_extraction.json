@@ -1,0 +1,272 @@
+{
+  "extraction_guidance": {
+    "entity_normalization": {
+      "company_aliases": {
+        "Apple Inc.": ["Apple", "AAPL", "Apple Inc", "Apple Computer", "Apple Corporation", "Cupertino company"],
+        "Microsoft Corporation": ["Microsoft", "MSFT", "Microsoft Corp", "MS", "Redmond company", "Windows maker"],
+        "Amazon.com Inc.": ["Amazon", "AMZN", "Amazon.com", "Amazon Inc", "e-commerce giant", "Seattle retailer"],
+        "Alphabet Inc.": ["Google", "Alphabet", "GOOGL", "GOOG", "Google Inc", "search giant", "Mountain View company"],
+        "Meta Platforms Inc.": ["Meta", "Facebook", "META", "FB", "Meta Platforms", "social media company", "Menlo Park company"],
+        "Tesla Inc.": ["Tesla", "TSLA", "Tesla Motors", "EV maker", "electric vehicle company", "Elon Musk company"],
+        "NVIDIA Corporation": ["NVIDIA", "NVDA", "Nvidia Corp", "chip maker", "graphics company", "AI chip company"],
+        "Netflix Inc.": ["Netflix", "NFLX", "streaming service", "video platform", "entertainment company"],
+        "Intel Corporation": ["Intel", "INTC", "Intel Corp", "chip manufacturer", "processor maker", "semiconductor company"],
+        "Advanced Micro Devices Inc.": ["AMD", "Advanced Micro Devices", "chip company", "processor company"],
+        "International Business Machines Corporation": ["IBM", "Big Blue", "International Business Machines", "tech services company"],
+        "Oracle Corporation": ["Oracle", "ORCL", "database company", "enterprise software company"],
+        "Salesforce Inc.": ["Salesforce", "CRM", "cloud software company", "customer relationship management"],
+        "Adobe Inc.": ["Adobe", "ADBE", "creative software company", "Photoshop maker"],
+        "PayPal Holdings Inc.": ["PayPal", "PYPL", "payment processor", "digital payments company"],
+        "Uber Technologies Inc.": ["Uber", "rideshare company", "ride-hailing service", "transportation company"],
+        "Airbnb Inc.": ["Airbnb", "ABNB", "home-sharing platform", "vacation rental company"],
+        "Zoom Video Communications Inc.": ["Zoom", "ZM", "video conferencing", "remote meeting platform"],
+        "Spotify Technology S.A.": ["Spotify", "SPOT", "music streaming", "audio platform"],
+        "JPMorgan Chase & Co.": ["JPMorgan", "JPM", "JP Morgan", "Chase", "investment bank", "largest US bank"],
+        "Bank of America Corporation": ["Bank of America", "BAC", "BofA", "commercial bank", "Charlotte bank"],
+        "Wells Fargo & Company": ["Wells Fargo", "WFC", "San Francisco bank", "commercial bank"],
+        "The Goldman Sachs Group Inc.": ["Goldman Sachs", "GS", "Goldman", "investment bank", "Wall Street bank"],
+        "Berkshire Hathaway Inc.": ["Berkshire Hathaway", "BRK.A", "BRK.B", "Warren Buffett company", "conglomerate"],
+        "Johnson & Johnson": ["J&J", "JNJ", "Johnson and Johnson", "pharmaceutical company", "healthcare company"],
+        "Pfizer Inc.": ["Pfizer", "PFE", "pharmaceutical company", "drug maker", "vaccine company"],
+        "Exxon Mobil Corporation": ["Exxon Mobil", "XOM", "Exxon", "oil company", "energy giant"],
+        "Chevron Corporation": ["Chevron", "CVX", "oil company", "energy company"],
+        "Walmart Inc.": ["Walmart", "WMT", "retail giant", "Arkansas retailer", "discount retailer"],
+        "The Home Depot Inc.": ["Home Depot", "HD", "home improvement retailer", "hardware store"],
+        "The Coca-Cola Company": ["Coca-Cola", "KO", "Coke", "beverage company", "soft drink company"],
+        "PepsiCo Inc.": ["Pepsi", "PEP", "PepsiCo", "beverage company", "snack company"],
+        "McDonald's Corporation": ["McDonald's", "MCD", "McDonalds", "fast food chain", "restaurant company"],
+        "The Walt Disney Company": ["Disney", "DIS", "Walt Disney", "entertainment company", "media company"],
+        "Verizon Communications Inc.": ["Verizon", "VZ", "telecom company", "wireless carrier"],
+        "AT&T Inc.": ["AT&T", "T", "telecom giant", "telecommunications company"],
+        "The Boeing Company": ["Boeing", "BA", "aerospace company", "aircraft manufacturer"],
+        "Ford Motor Company": ["Ford", "F", "automaker", "car manufacturer", "Detroit automaker"],
+        "General Motors Company": ["GM", "General Motors", "automaker", "car company", "Detroit automaker"]
+      },
+      "financial_metrics": {
+        "revenue": ["revenue", "revenues", "net revenue", "total revenue", "net sales", "sales", "total sales", "gross revenue", "top line", "income from operations", "operating revenue"],
+        "profit": ["profit", "net profit", "net income", "earnings", "net earnings", "bottom line", "profit after tax", "PAT", "net profit after tax", "income after taxes"],
+        "expenses": ["expenses", "costs", "cost", "expenditure", "expenditures", "operating expenses", "opex", "SG&A", "selling general administrative", "COGS", "cost of goods sold", "cost of revenue", "cost of sales"],
+        "assets": ["assets", "total assets", "current assets", "non-current assets", "fixed assets", "intangible assets", "goodwill", "property plant equipment", "PPE"],
+        "liabilities": ["liabilities", "total liabilities", "current liabilities", "long-term liabilities", "debt", "obligations", "accounts payable", "accrued liabilities"],
+        "equity": ["equity", "shareholders equity", "stockholders equity", "owners equity", "book value", "net worth", "retained earnings"],
+        "cash_flow": ["cash flow", "operating cash flow", "free cash flow", "FCF", "cash from operations", "cash generated", "cash flow from operations"],
+        "margins": ["margin", "profit margin", "gross margin", "operating margin", "net margin", "EBITDA margin", "profit margin percentage", "margin percentage"],
+        "ratios": ["ratio", "P/E ratio", "price-to-earnings", "debt-to-equity", "D/E ratio", "return on equity", "ROE", "return on assets", "ROA", "current ratio", "quick ratio"],
+        "growth": ["growth", "growth rate", "YoY growth", "year-over-year growth", "QoQ growth", "quarter-over-quarter growth", "annual growth", "revenue growth", "sales growth", "earnings growth"]
+      },
+      "temporal_entities": {
+        "years": ["2024", "2023", "2022", "2021", "2020", "2019", "2018", "2017", "2016", "2015"],
+        "fiscal_years": ["FY2024", "FY24", "fiscal 2024", "fiscal year 2024", "FY2023", "FY23", "fiscal 2023", "fiscal year 2023"],
+        "quarters": ["Q1", "Q2", "Q3", "Q4", "first quarter", "second quarter", "third quarter", "fourth quarter", "1Q", "2Q", "3Q", "4Q"],
+        "periods": ["annual", "yearly", "quarterly", "monthly", "year-end", "quarter-end", "full year", "twelve months", "trailing twelve months", "TTM"]
+      },
+      "business_segments": {
+        "technology_segments": ["cloud computing", "software", "hardware", "artificial intelligence", "AI", "machine learning", "ML", "data analytics", "cybersecurity", "enterprise software"],
+        "financial_segments": ["investment banking", "commercial banking", "retail banking", "asset management", "wealth management", "trading", "capital markets", "credit cards", "payments"],
+        "healthcare_segments": ["pharmaceuticals", "biotechnology", "medical devices", "healthcare services", "diagnostics", "vaccines", "therapeutics"],
+        "energy_segments": ["oil exploration", "refining", "renewable energy", "natural gas", "upstream", "downstream", "midstream", "petrochemicals"],
+        "consumer_segments": ["retail", "e-commerce", "consumer goods", "food and beverage", "apparel", "luxury goods", "personal care", "home improvement"],
+        "automotive_segments": ["electric vehicles", "EV", "autonomous driving", "traditional automotive", "auto parts", "dealerships", "mobility services"],
+        "telecommunications_segments": ["wireless", "broadband", "5G", "fiber optic", "satellite", "network infrastructure", "telecommunications equipment"]
+      }
+    },
+    "relationship_patterns": {
+      "financial_relationships": {
+        "revenue_related": [
+          "{company} reported {revenue_amount} in {period}",
+          "{company} generated {revenue_amount} from {segment}",
+          "{segment} contributed {percentage} to {company} total revenue",
+          "{company} revenue increased by {percentage} year-over-year"
+        ],
+        "profit_related": [
+          "{company} earned {profit_amount} in {period}",
+          "{company} net income was {profit_amount}",
+          "{company} profit margin improved to {percentage}",
+          "{company} EBITDA reached {amount}"
+        ],
+        "expense_related": [
+          "{company} spent {amount} on {expense_category}",
+          "{company} operating expenses totaled {amount}",
+          "{company} R&D expenses were {amount}",
+          "{company} cost of revenue was {amount}"
+        ],
+        "comparison_related": [
+          "{company1} outperformed {company2} in {metric}",
+          "{company1} revenue was {amount} compared to {company2} {amount}",
+          "{company1} grew faster than {company2} in {period}",
+          "{company1} market share exceeded {company2}"
+        ],
+        "temporal_related": [
+          "{metric} increased from {period1} to {period2}",
+          "{company} showed {trend} growth over {time_period}",
+          "{metric} peaked in {period}",
+          "{company} performance declined in {period}"
+        ]
+      },
+      "business_relationships": [
+        "acquired", "merged with", "partnered with", "invested in", "divested", "spun off",
+        "competed with", "collaborated with", "supplied to", "purchased from",
+        "licensed from", "licensed to", "joint venture with", "subsidiary of",
+        "parent company of", "majority shareholder in", "strategic alliance with"
+      ],
+      "market_relationships": [
+        "market leader in", "competitor in", "operates in", "serves", "targets",
+        "dominates", "disrupted by", "threatened by", "opportunity in",
+        "expansion into", "exit from", "presence in", "footprint in"
+      ]
+    },
+    "extraction_rules": {
+      "prioritize_entities": [
+        "company_names", "financial_metrics", "numerical_values", 
+        "temporal_references", "business_segments", "geographic_locations"
+      ],
+      "relationship_importance": {
+        "high": ["revenue_related", "profit_related", "acquisition", "merger", "partnership"],
+        "medium": ["expense_related", "investment", "expansion", "competition"],
+        "low": ["general_business", "industry_trends", "market_conditions"]
+      },
+      "numerical_extraction": {
+        "currency_patterns": ["\\$[\\d,]+(?:\\.\\d+)?\\s*(?:million|billion|trillion)?", "USD\\s+[\\d,]+", "[\\d,]+\\s*dollars"],
+        "percentage_patterns": ["\\d+(?:\\.\\d+)?%", "\\d+(?:\\.\\d+)?\\s*percent"],
+        "ratio_patterns": ["\\d+(?:\\.\\d+)?:\\d+(?:\\.\\d+)?", "\\d+(?:\\.\\d+)?x", "\\d+(?:\\.\\d+)?\\s*times"]
+      },
+      "temporal_extraction": {
+        "year_patterns": ["\\b(19|20)\\d{2}\\b", "FY\\d{2,4}", "fiscal\\s+(year\\s+)?\\d{4}"],
+        "quarter_patterns": ["Q[1-4]\\s+\\d{4}", "[1-4]Q\\d{2,4}", "(first|second|third|fourth)\\s+quarter"],
+        "period_patterns": ["\\d{4}\\s*-\\s*\\d{4}", "twelve\\s+months\\s+ended", "year\\s+ended", "quarter\\s+ended"]
+      }
+    }
+  },
+  "embedding_enhancement": {
+    "semantic_clusters": {
+      "financial_performance": [
+        "revenue growth", "profit margins", "earnings per share", "return on investment",
+        "financial results", "quarterly performance", "annual results", "profitability"
+      ],
+      "business_operations": [
+        "business model", "operations", "strategy", "market position", "competitive advantage",
+        "business segments", "product lines", "service offerings", "value proposition"
+      ],
+      "market_dynamics": [
+        "market trends", "industry analysis", "competitive landscape", "market share",
+        "customer demand", "market conditions", "economic environment", "industry outlook"
+      ],
+      "corporate_actions": [
+        "mergers and acquisitions", "strategic initiatives", "investments", "partnerships",
+        "divestitures", "restructuring", "expansion", "innovation"
+      ],
+      "risk_factors": [
+        "business risks", "market risks", "operational risks", "financial risks",
+        "regulatory risks", "competitive risks", "technology risks", "economic risks"
+      ],
+      "governance": [
+        "corporate governance", "management team", "board of directors", "executive compensation",
+        "shareholder rights", "regulatory compliance", "internal controls", "audit"
+      ]
+    },
+    "contextual_embeddings": {
+      "positive_sentiment": [
+        "strong performance", "exceeded expectations", "record results", "significant growth",
+        "improved margins", "successful launch", "market leadership", "competitive advantage"
+      ],
+      "negative_sentiment": [
+        "declined performance", "missed expectations", "challenging conditions", "decreased margins",
+        "market pressures", "competitive threats", "operational issues", "regulatory challenges"
+      ],
+      "neutral_factual": [
+        "reported results", "financial statements", "business segments", "geographic regions",
+        "product categories", "service lines", "operational metrics", "key statistics"
+      ]
+    },
+    "domain_specific_vectors": {
+      "technology_domain": [
+        "artificial intelligence", "machine learning", "cloud computing", "software as a service",
+        "digital transformation", "cybersecurity", "data analytics", "mobile technology"
+      ],
+      "financial_domain": [
+        "investment banking", "asset management", "commercial banking", "capital markets",
+        "risk management", "regulatory capital", "credit risk", "market risk"
+      ],
+      "healthcare_domain": [
+        "pharmaceutical development", "clinical trials", "regulatory approval", "drug discovery",
+        "medical devices", "healthcare services", "biotechnology", "precision medicine"
+      ],
+      "energy_domain": [
+        "oil and gas exploration", "renewable energy", "energy transition", "carbon emissions",
+        "upstream operations", "downstream operations", "energy storage", "grid infrastructure"
+      ]
+    }
+  },
+  "canonicalization_rules": {
+    "entity_standardization": {
+      "company_names": {
+        "primary_form": "full_legal_name",
+        "secondary_forms": ["common_name", "ticker_symbol"],
+        "disambiguation": "include_industry_context"
+      },
+      "financial_metrics": {
+        "standardize_units": true,
+        "normalize_periods": true,
+        "consistent_terminology": true
+      },
+      "temporal_references": {
+        "fiscal_vs_calendar": "specify_type",
+        "quarter_notation": "Q1_format",
+        "year_format": "four_digit"
+      }
+    },
+    "relationship_standardization": {
+      "financial_relationships": [
+        "generated_revenue", "reported_profit", "incurred_expenses", "held_assets",
+        "owed_liabilities", "returned_to_shareholders", "invested_in", "acquired"
+      ],
+      "business_relationships": [
+        "operates_in", "competes_with", "partners_with", "supplies_to",
+        "acquired_by", "merged_with", "spun_off_from", "joint_venture_with"
+      ],
+      "temporal_relationships": [
+        "increased_from", "decreased_from", "remained_stable_from",
+        "peaked_in", "bottomed_in", "trended_over"
+      ]
+    }
+  },
+  "quality_indicators": {
+    "high_confidence_patterns": [
+      "SEC filing references", "audited financial statements", "official press releases",
+      "earnings call transcripts", "annual reports", "quarterly reports"
+    ],
+    "medium_confidence_patterns": [
+      "analyst reports", "industry publications", "news articles",
+      "company presentations", "investor relations materials"
+    ],
+    "low_confidence_patterns": [
+      "social media posts", "blog articles", "opinion pieces",
+      "unverified sources", "speculative content"
+    ],
+    "validation_checks": {
+      "numerical_consistency": "cross_reference_multiple_sources",
+      "temporal_consistency": "verify_reporting_periods",
+      "entity_consistency": "confirm_company_identities",
+      "relationship_consistency": "validate_business_connections"
+    }
+  },
+  "preprocessing_instructions": {
+    "text_normalization": {
+      "currency_standardization": "convert_to_usd_billions",
+      "percentage_standardization": "decimal_format",
+      "date_standardization": "iso_format",
+      "company_name_standardization": "legal_entity_name"
+    },
+    "noise_reduction": {
+      "remove_boilerplate": ["disclaimers", "legal_notices", "standard_headers"],
+      "filter_irrelevant": ["marketing_content", "biographical_information", "historical_background"],
+      "focus_on_material": ["financial_metrics", "business_operations", "strategic_initiatives"]
+    },
+    "context_preservation": {
+      "maintain_numerical_context": true,
+      "preserve_temporal_relationships": true,
+      "retain_comparative_statements": true,
+      "keep_causal_relationships": true
+    }
+  }
+}

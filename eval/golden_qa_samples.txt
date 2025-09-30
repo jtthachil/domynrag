@@ -1,0 +1,106 @@
+# Golden QA Dataset Samples for Financial RAG Evaluation
+# Format: QUESTION | EXPECTED_ANSWER | REASONING_CHAIN | REQUIRED_ENTITIES | DIFFICULTY
+
+## BASIC FINANCIAL CONCEPTS
+
+Q: What is Apple's primary business segment?
+A: Apple's primary business segment is iPhone sales, which consistently represents the largest portion of their total revenue, typically accounting for 50-60% of net sales according to their 10-K filings.
+R: Find Apple entity -> Locate business segments -> Identify largest revenue contributor -> Verify with recent filings
+E: Apple, iPhone, business segments, revenue
+D: basic
+
+Q: What does EBITDA stand for?
+A: EBITDA stands for Earnings Before Interest, Taxes, Depreciation, and Amortization. It's a financial metric used to evaluate a company's operating performance by excluding non-operating expenses.
+R: Define financial acronym -> Explain each component -> Provide business context
+E: EBITDA, earnings, financial metrics
+D: basic
+
+Q: How often do public companies file 10-K reports?
+A: Public companies must file 10-K reports annually with the SEC, typically within 60-90 days after their fiscal year ends, depending on their filing status (large accelerated, accelerated, or non-accelerated filer).
+R: Identify SEC filing requirements -> Specify frequency -> Note timing requirements
+E: 10-K, SEC, annual filing, public companies
+D: basic
+
+## INTERMEDIATE MULTI-HOP REASONING
+
+Q: How did Microsoft's cloud revenue compare to their traditional software revenue in 2023?
+A: In fiscal year 2023, Microsoft's Intelligent Cloud segment (which includes Azure) generated $87.9 billion, representing approximately 42% of total revenue, while their More Personal Computing segment (traditional software) generated $59.7 billion or about 29% of total revenue, showing cloud has become their dominant revenue driver.
+R: Find Microsoft entity -> Locate 2023 revenue by segment -> Compare cloud vs traditional software -> Calculate percentages -> Analyze business shift
+E: Microsoft, cloud, Azure, revenue, 2023, segments
+D: intermediate
+
+Q: What was the trend in Tesla's automotive gross margin from 2021 to 2023?
+A: Tesla's automotive gross margin showed volatility: approximately 19.3% in 2021, peaked around 19.3% in 2022, then declined to approximately 18.7% in 2023, reflecting pricing pressures and increased competition in the EV market.
+R: Find Tesla entity -> Locate automotive gross margin for each year -> Calculate trend -> Identify market factors -> Provide business context
+E: Tesla, automotive, gross margin, 2021, 2022, 2023, trend
+D: intermediate
+
+Q: Which company had higher R&D spending as a percentage of revenue in 2022: Amazon or Google?
+A: In 2022, Amazon spent approximately $73.2 billion on R&D (about 14.4% of revenue), while Alphabet (Google) spent about $39.5 billion on R&D (approximately 14.1% of revenue), making Amazon's R&D intensity slightly higher.
+R: Find Amazon 2022 R&D and revenue -> Calculate Amazon R&D percentage -> Find Google 2022 R&D and revenue -> Calculate Google R&D percentage -> Compare ratios
+E: Amazon, Google, Alphabet, R&D, revenue, 2022, percentage
+D: intermediate
+
+## ADVANCED TEMPORAL ANALYSIS
+
+Q: How did the COVID-19 pandemic impact airline industry revenues between 2019 and 2021?
+A: The airline industry experienced severe revenue decline during COVID-19, with most major carriers seeing 60-70% revenue drops in 2020 compared to 2019. Recovery began in 2021 but remained 20-40% below pre-pandemic levels, with domestic travel recovering faster than international routes.
+R: Identify pre-pandemic baseline (2019) -> Analyze 2020 pandemic impact -> Track 2021 recovery patterns -> Compare domestic vs international -> Provide industry context
+E: airlines, COVID-19, revenue, 2019, 2020, 2021, pandemic impact
+D: advanced
+
+Q: What was the pattern of interest rate changes and their impact on bank net interest margins from 2020-2023?
+A: Interest rates were near zero in 2020-2021, causing compressed net interest margins for banks (typically 2.5-3.0%). As Fed rates increased dramatically in 2022-2023 (from 0.25% to over 5%), bank margins initially improved but then faced pressure from higher deposit costs, resulting in mixed margin performance across the sector.
+R: Track Fed interest rate changes 2020-2023 -> Analyze bank margin trends -> Connect rate changes to margin impacts -> Account for deposit cost lag -> Provide sector context
+E: interest rates, banks, net interest margin, Federal Reserve, 2020, 2021, 2022, 2023
+D: advanced
+
+## CROSS-COMPANY COMPARISONS
+
+Q: Compare the debt-to-equity ratios of Apple, Microsoft, and Google in 2023.
+A: In 2023, Apple had a debt-to-equity ratio of approximately 1.73, Microsoft had about 0.47, and Alphabet (Google) had roughly 0.06. Apple's higher ratio reflects their significant share buyback program funded by debt, while Google maintains a more conservative balance sheet structure.
+R: Find Apple 2023 debt and equity -> Calculate Apple D/E ratio -> Find Microsoft 2023 debt and equity -> Calculate Microsoft D/E ratio -> Find Google 2023 debt and equity -> Calculate Google D/E ratio -> Compare and explain differences
+E: Apple, Microsoft, Google, Alphabet, debt-to-equity, 2023, financial ratios
+D: advanced
+
+Q: Which technology company showed the strongest revenue growth resilience during economic uncertainty in 2022?
+A: Microsoft demonstrated the strongest revenue growth resilience in 2022, maintaining double-digit growth rates across most quarters despite economic headwinds, primarily due to their diversified cloud services and enterprise software portfolio, while companies more dependent on consumer spending or advertising saw greater volatility.
+R: Identify tech companies -> Analyze 2022 quarterly revenue growth -> Compare growth stability -> Identify business model factors -> Rank resilience performance
+E: Microsoft, technology companies, revenue growth, 2022, economic uncertainty, resilience
+D: advanced
+
+## REGULATORY AND COMPLIANCE
+
+Q: What are the key disclosure requirements for executive compensation in 10-K filings?
+A: 10-K filings must include detailed executive compensation disclosure in the proxy statement or Form DEF 14A, covering the CEO and four other highest-paid executives, including base salary, bonuses, stock awards, option awards, and total compensation, along with compensation discussion and analysis explaining the rationale.
+R: Identify SEC disclosure requirements -> Specify executive compensation rules -> List required components -> Reference relevant forms
+E: executive compensation, 10-K, SEC disclosure, proxy statement, DEF 14A
+D: intermediate
+
+Q: How do companies typically account for stock-based compensation under GAAP?
+A: Under GAAP, stock-based compensation is measured at fair value on the grant date and recognized as expense over the vesting period. Companies typically use Black-Scholes or similar models for options and market price for restricted stock, with the expense flowing through the income statement and a corresponding credit to additional paid-in capital.
+R: Identify GAAP requirements -> Explain fair value measurement -> Describe expense recognition -> Detail accounting treatment
+E: stock-based compensation, GAAP, fair value, expense recognition, accounting
+D: intermediate
+
+## NUMERICAL PRECISION TESTS
+
+Q: What was Amazon's exact net income for fiscal year 2022?
+A: Amazon reported a net loss of $2.7 billion for fiscal year 2022, compared to net income of $33.4 billion in 2021, primarily due to a $16.2 billion loss from their investment in Rivian Automotive.
+R: Find Amazon 2022 financial statements -> Locate net income line item -> Verify exact amount -> Identify major contributing factors
+E: Amazon, net income, 2022, $2.7 billion loss, Rivian
+D: basic
+
+Q: Calculate Microsoft's return on equity for 2023 using their reported figures.
+A: Microsoft's return on equity for fiscal 2023 was approximately 36.0%, calculated as net income of $72.4 billion divided by average shareholders' equity of approximately $201 billion, indicating highly efficient use of shareholder capital.
+R: Find Microsoft 2023 net income -> Find shareholders' equity -> Calculate ROE formula -> Interpret result
+E: Microsoft, return on equity, ROE, 2023, $72.4 billion, calculation
+D: intermediate
+
+# EVALUATION CRITERIA NOTES:
+# - Factual accuracy must be verified against actual SEC filings
+# - Numerical precision is critical for financial metrics
+# - Temporal consistency must align with fiscal year reporting
+# - Entity recognition should handle both company names and ticker symbols
+# - Reasoning chains should be logical and verifiable
+# - Difficulty levels: basic (single fact), intermediate (2-3 steps), advanced (complex analysis)

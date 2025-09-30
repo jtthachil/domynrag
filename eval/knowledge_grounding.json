@@ -1,0 +1,330 @@
+{
+  "company_mappings": {
+    "ticker_to_name": {
+      "AAPL": "Apple Inc.",
+      "MSFT": "Microsoft Corporation", 
+      "GOOGL": "Alphabet Inc.",
+      "GOOG": "Alphabet Inc.",
+      "AMZN": "Amazon.com Inc.",
+      "TSLA": "Tesla Inc.",
+      "META": "Meta Platforms Inc.",
+      "NVDA": "NVIDIA Corporation",
+      "NFLX": "Netflix Inc.",
+      "AMD": "Advanced Micro Devices Inc.",
+      "INTC": "Intel Corporation",
+      "IBM": "International Business Machines Corporation",
+      "ORCL": "Oracle Corporation",
+      "CRM": "Salesforce Inc.",
+      "ADBE": "Adobe Inc.",
+      "NOW": "ServiceNow Inc.",
+      "SNOW": "Snowflake Inc.",
+      "PLTR": "Palantir Technologies Inc.",
+      "ZM": "Zoom Video Communications Inc.",
+      "UBER": "Uber Technologies Inc.",
+      "LYFT": "Lyft Inc.",
+      "ABNB": "Airbnb Inc.",
+      "SPOT": "Spotify Technology S.A.",
+      "SQ": "Block Inc.",
+      "PYPL": "PayPal Holdings Inc.",
+      "V": "Visa Inc.",
+      "MA": "Mastercard Incorporated",
+      "JPM": "JPMorgan Chase & Co.",
+      "BAC": "Bank of America Corporation",
+      "WFC": "Wells Fargo & Company",
+      "GS": "The Goldman Sachs Group Inc.",
+      "MS": "Morgan Stanley",
+      "C": "Citigroup Inc.",
+      "BRK.A": "Berkshire Hathaway Inc.",
+      "BRK.B": "Berkshire Hathaway Inc.",
+      "JNJ": "Johnson & Johnson",
+      "PFE": "Pfizer Inc.",
+      "MRNA": "Moderna Inc.",
+      "BNTX": "BioNTech SE",
+      "XOM": "Exxon Mobil Corporation",
+      "CVX": "Chevron Corporation",
+      "COP": "ConocoPhillips",
+      "WMT": "Walmart Inc.",
+      "HD": "The Home Depot Inc.",
+      "PG": "The Procter & Gamble Company",
+      "KO": "The Coca-Cola Company",
+      "PEP": "PepsiCo Inc.",
+      "MCD": "McDonald's Corporation",
+      "NKE": "NIKE Inc.",
+      "DIS": "The Walt Disney Company",
+      "CMCSA": "Comcast Corporation",
+      "VZ": "Verizon Communications Inc.",
+      "T": "AT&T Inc.",
+      "TMUS": "T-Mobile US Inc.",
+      "BA": "The Boeing Company",
+      "LMT": "Lockheed Martin Corporation",
+      "RTX": "Raytheon Technologies Corporation",
+      "CAT": "Caterpillar Inc.",
+      "DE": "Deere & Company",
+      "MMM": "3M Company",
+      "GE": "General Electric Company",
+      "F": "Ford Motor Company",
+      "GM": "General Motors Company",
+      "RIVN": "Rivian Automotive Inc.",
+      "LCID": "Lucid Group Inc."
+    },
+    "name_to_ticker": {
+      "Apple Inc.": "AAPL",
+      "Apple": "AAPL",
+      "Microsoft Corporation": "MSFT", 
+      "Microsoft": "MSFT",
+      "Alphabet Inc.": "GOOGL",
+      "Google": "GOOGL",
+      "Amazon.com Inc.": "AMZN",
+      "Amazon": "AMZN",
+      "Tesla Inc.": "TSLA",
+      "Tesla": "TSLA",
+      "Meta Platforms Inc.": "META",
+      "Meta": "META",
+      "Facebook": "META",
+      "NVIDIA Corporation": "NVDA",
+      "NVIDIA": "NVDA",
+      "Netflix Inc.": "NFLX",
+      "Netflix": "NFLX",
+      "Advanced Micro Devices Inc.": "AMD",
+      "AMD": "AMD",
+      "Intel Corporation": "INTC",
+      "Intel": "INTC",
+      "International Business Machines Corporation": "IBM",
+      "IBM": "IBM",
+      "Oracle Corporation": "ORCL",
+      "Oracle": "ORCL",
+      "Salesforce Inc.": "CRM",
+      "Salesforce": "CRM",
+      "Adobe Inc.": "ADBE",
+      "Adobe": "ADBE",
+      "ServiceNow Inc.": "NOW",
+      "ServiceNow": "NOW",
+      "Snowflake Inc.": "SNOW",
+      "Snowflake": "SNOW",
+      "Palantir Technologies Inc.": "PLTR",
+      "Palantir": "PLTR",
+      "Zoom Video Communications Inc.": "ZM",
+      "Zoom": "ZM",
+      "Uber Technologies Inc.": "UBER",
+      "Uber": "UBER",
+      "Lyft Inc.": "LYFT",
+      "Lyft": "LYFT",
+      "Airbnb Inc.": "ABNB",
+      "Airbnb": "ABNB",
+      "Spotify Technology S.A.": "SPOT",
+      "Spotify": "SPOT",
+      "Block Inc.": "SQ",
+      "Square": "SQ",
+      "PayPal Holdings Inc.": "PYPL",
+      "PayPal": "PYPL",
+      "Visa Inc.": "V",
+      "Visa": "V",
+      "Mastercard Incorporated": "MA",
+      "Mastercard": "MA",
+      "JPMorgan Chase & Co.": "JPM",
+      "JPMorgan": "JPM",
+      "Bank of America Corporation": "BAC",
+      "Bank of America": "BAC",
+      "Wells Fargo & Company": "WFC",
+      "Wells Fargo": "WFC",
+      "The Goldman Sachs Group Inc.": "GS",
+      "Goldman Sachs": "GS",
+      "Morgan Stanley": "MS",
+      "Citigroup Inc.": "C",
+      "Citigroup": "C",
+      "Berkshire Hathaway Inc.": "BRK.A",
+      "Berkshire Hathaway": "BRK.A",
+      "Johnson & Johnson": "JNJ",
+      "Pfizer Inc.": "PFE",
+      "Pfizer": "PFE",
+      "Moderna Inc.": "MRNA",
+      "Moderna": "MRNA",
+      "BioNTech SE": "BNTX",
+      "BioNTech": "BNTX",
+      "Exxon Mobil Corporation": "XOM",
+      "Exxon Mobil": "XOM",
+      "Exxon": "XOM",
+      "Chevron Corporation": "CVX",
+      "Chevron": "CVX",
+      "ConocoPhillips": "COP",
+      "Walmart Inc.": "WMT",
+      "Walmart": "WMT",
+      "The Home Depot Inc.": "HD",
+      "Home Depot": "HD",
+      "The Procter & Gamble Company": "PG",
+      "Procter & Gamble": "PG",
+      "P&G": "PG",
+      "The Coca-Cola Company": "KO",
+      "Coca-Cola": "KO",
+      "Coke": "KO",
+      "PepsiCo Inc.": "PEP",
+      "Pepsi": "PEP",
+      "McDonald's Corporation": "MCD",
+      "McDonald's": "MCD",
+      "McDonalds": "MCD",
+      "NIKE Inc.": "NKE",
+      "Nike": "NKE",
+      "The Walt Disney Company": "DIS",
+      "Disney": "DIS",
+      "Walt Disney": "DIS",
+      "Comcast Corporation": "CMCSA",
+      "Comcast": "CMCSA",
+      "Verizon Communications Inc.": "VZ",
+      "Verizon": "VZ",
+      "AT&T Inc.": "T",
+      "AT&T": "T",
+      "T-Mobile US Inc.": "TMUS",
+      "T-Mobile": "TMUS",
+      "The Boeing Company": "BA",
+      "Boeing": "BA",
+      "Lockheed Martin Corporation": "LMT",
+      "Lockheed Martin": "LMT",
+      "Raytheon Technologies Corporation": "RTX",
+      "Raytheon": "RTX",
+      "Caterpillar Inc.": "CAT",
+      "Caterpillar": "CAT",
+      "Deere & Company": "DE",
+      "John Deere": "DE",
+      "3M Company": "MMM",
+      "3M": "MMM",
+      "General Electric Company": "GE",
+      "General Electric": "GE",
+      "GE": "GE",
+      "Ford Motor Company": "F",
+      "Ford": "F",
+      "General Motors Company": "GM",
+      "General Motors": "GM",
+      "GM": "GM",
+      "Rivian Automotive Inc.": "RIVN",
+      "Rivian": "RIVN",
+      "Lucid Group Inc.": "LCID",
+      "Lucid": "LCID"
+    }
+  },
+  "financial_term_mappings": {
+    "revenue_synonyms": [
+      "revenue", "revenues", "net revenue", "total revenue", "net sales", 
+      "sales", "total sales", "gross revenue", "top line", "income"
+    ],
+    "profit_synonyms": [
+      "profit", "net profit", "net income", "earnings", "net earnings", 
+      "bottom line", "profit after tax", "PAT", "net profit after tax"
+    ],
+    "expense_synonyms": [
+      "expense", "expenses", "costs", "cost", "expenditure", "expenditures",
+      "operating expense", "opex", "operating expenses", "SG&A", "COGS",
+      "cost of goods sold", "cost of revenue", "cost of sales"
+    ],
+    "margin_synonyms": [
+      "margin", "profit margin", "gross margin", "operating margin", 
+      "net margin", "EBITDA margin", "profit margin percentage"
+    ],
+    "growth_synonyms": [
+      "growth", "growth rate", "YoY growth", "year-over-year growth",
+      "QoQ growth", "quarter-over-quarter growth", "annual growth",
+      "revenue growth", "sales growth"
+    ],
+    "financial_ratios": [
+      "P/E ratio", "price-to-earnings", "debt-to-equity", "D/E ratio",
+      "return on equity", "ROE", "return on assets", "ROA", 
+      "current ratio", "quick ratio", "debt ratio", "asset turnover"
+    ]
+  },
+  "temporal_mappings": {
+    "fiscal_year_patterns": [
+      "FY", "fiscal year", "fiscal", "annual", "yearly", "full year"
+    ],
+    "quarter_patterns": [
+      "Q1", "Q2", "Q3", "Q4", "first quarter", "second quarter", 
+      "third quarter", "fourth quarter", "quarterly", "quarter"
+    ],
+    "period_synonyms": {
+      "2024": ["2024", "twenty twenty-four", "fiscal 2024", "FY2024", "FY24"],
+      "2023": ["2023", "twenty twenty-three", "fiscal 2023", "FY2023", "FY23"],
+      "2022": ["2022", "twenty twenty-two", "fiscal 2022", "FY2022", "FY22"],
+      "2021": ["2021", "twenty twenty-one", "fiscal 2021", "FY2021", "FY21"],
+      "2020": ["2020", "twenty twenty", "fiscal 2020", "FY2020", "FY20"]
+    }
+  },
+  "business_segment_mappings": {
+    "Apple": {
+      "iPhone": ["iPhone", "iPhone sales", "iPhone revenue", "smartphone"],
+      "Mac": ["Mac", "MacBook", "iMac", "Mac computers", "computers"],
+      "iPad": ["iPad", "tablet", "iPad sales"],
+      "Services": ["Services", "App Store", "iCloud", "Apple Music", "software services"],
+      "Wearables": ["Wearables", "Apple Watch", "AirPods", "accessories"]
+    },
+    "Microsoft": {
+      "Productivity": ["Office", "Microsoft 365", "Teams", "productivity software"],
+      "Cloud": ["Azure", "cloud services", "cloud computing", "intelligent cloud"],
+      "Gaming": ["Xbox", "gaming", "video games", "game pass"],
+      "Windows": ["Windows", "operating system", "OS", "personal computing"]
+    },
+    "Amazon": {
+      "AWS": ["AWS", "Amazon Web Services", "cloud services", "cloud computing"],
+      "Retail": ["retail", "e-commerce", "online sales", "marketplace"],
+      "Advertising": ["advertising", "ads", "advertising services"],
+      "Prime": ["Prime", "Prime membership", "subscription services"]
+    },
+    "Google": {
+      "Search": ["Search", "Google Search", "search advertising", "search ads"],
+      "YouTube": ["YouTube", "video platform", "YouTube ads"],
+      "Cloud": ["Google Cloud", "GCP", "cloud services", "cloud computing"],
+      "Other": ["Android", "Play Store", "hardware", "Pixel"]
+    }
+  },
+  "industry_classifications": {
+    "Technology": [
+      "AAPL", "MSFT", "GOOGL", "GOOG", "META", "NVDA", "AMD", "INTC", 
+      "ORCL", "CRM", "ADBE", "NOW", "SNOW", "PLTR"
+    ],
+    "E-commerce": ["AMZN", "UBER", "LYFT", "ABNB", "SQ"],
+    "Streaming": ["NFLX", "SPOT", "DIS"],
+    "Automotive": ["TSLA", "F", "GM", "RIVN", "LCID"],
+    "Financial": ["JPM", "BAC", "WFC", "GS", "MS", "C", "BRK.A", "BRK.B", "V", "MA", "PYPL"],
+    "Healthcare": ["JNJ", "PFE", "MRNA", "BNTX"],
+    "Energy": ["XOM", "CVX", "COP"],
+    "Consumer": ["WMT", "HD", "PG", "KO", "PEP", "MCD", "NKE"],
+    "Telecommunications": ["VZ", "T", "TMUS", "CMCSA"],
+    "Industrial": ["BA", "LMT", "RTX", "CAT", "DE", "MMM", "GE"]
+  },
+  "sec_filing_types": {
+    "10-K": {
+      "description": "Annual report providing comprehensive business overview",
+      "frequency": "Annual",
+      "key_sections": ["Business", "Risk Factors", "Financial Statements", "MD&A"]
+    },
+    "10-Q": {
+      "description": "Quarterly report with unaudited financial statements",
+      "frequency": "Quarterly",
+      "key_sections": ["Financial Statements", "MD&A", "Controls and Procedures"]
+    },
+    "8-K": {
+      "description": "Current report for material events",
+      "frequency": "As needed",
+      "triggers": ["Acquisitions", "Executive changes", "Material agreements"]
+    },
+    "DEF 14A": {
+      "description": "Proxy statement for shareholder meetings",
+      "frequency": "Annual",
+      "key_sections": ["Executive compensation", "Board composition", "Shareholder proposals"]
+    }
+  },
+  "validation_rules": {
+    "revenue_validation": {
+      "Apple": {
+        "2023": {"min": 380000000000, "max": 400000000000},
+        "2022": {"min": 390000000000, "max": 410000000000}
+      },
+      "Microsoft": {
+        "2023": {"min": 200000000000, "max": 220000000000},
+        "2022": {"min": 190000000000, "max": 210000000000}
+      }
+    },
+    "common_errors": {
+      "unit_confusion": ["million vs billion", "quarterly vs annual"],
+      "fiscal_year_mismatch": ["calendar year vs fiscal year"],
+      "segment_attribution": ["incorrect business segment allocation"]
+    }
+  }
+}

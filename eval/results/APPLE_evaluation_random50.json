@@ -1,0 +1,770 @@
+{
+  "total_chunks": 196,
+  "chunks_with_triples": 45,
+  "total_sampled_triples": 50,
+  "evaluated_triples": [
+    {
+      "chunk_id": 125,
+      "triple": {
+        "subject": "apple service net sale",
+        "predicate": "calculation_includes",
+        "object": "amortization of deferred value from bundle service",
+        "source_chunk": 125
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 35,
+      "triple": {
+        "subject": "apple supply chain change",
+        "predicate": "involve",
+        "object": "significant risk",
+        "source_chunk": 35
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 47,
+      "triple": {
+        "subject": "apple",
+        "predicate": "faces_risk_from",
+        "object": "distributor restrict content distribution",
+        "source_chunk": 47
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 143,
+      "triple": {
+        "subject": "apple effective tax rate of 14.7 %",
+        "predicate": "in_year",
+        "object": "2023",
+        "source_chunk": 143
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 167,
+      "triple": {
+        "subject": "apple expense ( 7,207 )",
+        "predicate": "description",
+        "object": "other corporate expense , net",
+        "source_chunk": 167
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 167,
+      "triple": {
+        "subject": "apple china asset $ 4,797",
+        "predicate": "description",
+        "object": "long-lived asset",
+        "source_chunk": 167
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 167,
+      "triple": {
+        "subject": "apple japan",
+        "predicate": "reported_net_sales",
+        "object": "$ 25,977",
+        "source_chunk": 167
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 184,
+      "triple": {
+        "subject": "apple",
+        "predicate": "has_liability",
+        "object": "1.625 % note due 2026",
+        "source_chunk": 184
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 76,
+      "triple": {
+        "subject": "apple",
+        "predicate": "subject_to",
+        "object": "examination of it tax return and other tax matter by the u.s. internal revenue service",
+        "source_chunk": 76
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 79,
+      "triple": {
+        "subject": "apple enterprise risk management program",
+        "predicate": "manage",
+        "object": "apple business risk",
+        "source_chunk": 79
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 12,
+      "triple": {
+        "subject": "apple competition success",
+        "predicate": "depends_on",
+        "object": "timely introduction of innovative new product",
+        "source_chunk": 12
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 12,
+      "triple": {
+        "subject": "apple",
+        "predicate": "faces_risk_from",
+        "object": "price sensitivity of consumer and business",
+        "source_chunk": 12
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 8,
+      "triple": {
+        "subject": "apple",
+        "predicate": "develops_product",
+        "object": "smartphones",
+        "source_chunk": 8
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 69,
+      "triple": {
+        "subject": "apple profit margin",
+        "predicate": "varies_across",
+        "object": "product , service , geographic segment and distribution channel",
+        "source_chunk": 69
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 69,
+      "triple": {
+        "subject": "apple gross margin",
+        "predicate": "faces_risk_from",
+        "object": "volatility",
+        "source_chunk": 69
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 91,
+      "triple": {
+        "subject": "apple wearable , home and accessory net sale",
+        "predicate": "change_vs_prior_year",
+        "object": "-7 % in 2024",
+        "source_chunk": 91
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 50,
+      "triple": {
+        "subject": "apple",
+        "predicate": "faces_risk_from",
+        "object": "insufficient disaster recovery planning",
+        "source_chunk": 50
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 164,
+      "triple": {
+        "subject": "apple",
+        "predicate": "manages_business_on",
+        "object": "geographic basis",
+        "source_chunk": 164
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 113,
+      "triple": {
+        "subject": "apple",
+        "predicate": "reported_metric",
+        "object": "total asset : $ 364,980 million ( a of 2024-09-28 )",
+        "source_chunk": 113
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 93,
+      "triple": {
+        "subject": "apple",
+        "predicate": "incurred_expense_sg & a_2023",
+        "object": "$ 24,932 million",
+        "source_chunk": 93
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 133,
+      "triple": {
+        "subject": "apple",
+        "predicate": "has_asset",
+        "object": "$ 602 in level 2 municipal security",
+        "source_chunk": 133
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 160,
+      "triple": {
+        "subject": "apple unrecognized rsu compensation cost",
+        "predicate": "expected_recognition_period",
+        "object": "2.4 year",
+        "source_chunk": 160
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 124,
+      "triple": {
+        "subject": "apple",
+        "predicate": "bases_revenue_allocation_on",
+        "object": "estimate ssps",
+        "source_chunk": 124
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 85,
+      "triple": {
+        "subject": "apple share repurchase program utilization ( may 2024 )",
+        "predicate": "status_date",
+        "object": "september 28 , 2024",
+        "source_chunk": 85
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 49,
+      "triple": {
+        "subject": "apple",
+        "predicate": "distributes_service",
+        "object": "through wholesaler",
+        "source_chunk": 49
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 118,
+      "triple": {
+        "subject": "apple_debt_issuance_fy2024",
+        "predicate": "received_debt_proceeds",
+        "object": "0",
+        "source_chunk": 118
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 9,
+      "triple": {
+        "subject": "apple tv\u00ae",
+        "predicate": "based_on_os",
+        "object": "tvos\u00ae operating system",
+        "source_chunk": 9
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 9,
+      "triple": {
+        "subject": "ipad\u00ae line",
+        "predicate": "includes_product",
+        "object": "ipad mini\u00ae",
+        "source_chunk": 9
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 109,
+      "triple": {
+        "subject": "apple selling , general and administrative expense",
+        "predicate": "incurred_expense",
+        "object": "$ 25,094 million",
+        "source_chunk": 109
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 103,
+      "triple": {
+        "subject": "apple",
+        "predicate": "faces_risk_from",
+        "object": "tax position uncertainty",
+        "source_chunk": 103
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 151,
+      "triple": {
+        "subject": "apple 's additional lease",
+        "predicate": "purpose",
+        "object": "corporate facility and retail space",
+        "source_chunk": 151
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 68,
+      "triple": {
+        "subject": "apple",
+        "predicate": "faces_risk_from",
+        "object": "improper handling of financial data",
+        "source_chunk": 68
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 10,
+      "triple": {
+        "subject": "apple",
+        "predicate": "offers_service",
+        "object": "apple music\u00ae",
+        "source_chunk": 10
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 144,
+      "triple": {
+        "subject": "apple",
+        "predicate": "reported_metric",
+        "object": "$ 1,162",
+        "source_chunk": 144
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 159,
+      "triple": {
+        "subject": "apple employee tax payment fy2024",
+        "predicate": "amount",
+        "object": "$ 5.6 billion",
+        "source_chunk": 159
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 146,
+      "triple": {
+        "subject": "apple",
+        "predicate": "reported_metric",
+        "object": "potential tax rate impact from unrecognized benefit of $ 10.8 billion a of september 28 , 2024",
+        "source_chunk": 146
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 59,
+      "triple": {
+        "subject": "apple global operation",
+        "predicate": "subject_to_regulation",
+        "object": "intellectual property ownership law",
+        "source_chunk": 59
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 106,
+      "triple": {
+        "subject": "maximum one-day loss in fair value $ 538 million",
+        "predicate": "effective_date",
+        "object": "september 28 , 2024",
+        "source_chunk": 106
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 53,
+      "triple": {
+        "subject": "apple",
+        "predicate": "faces_risk_from",
+        "object": "hack",
+        "source_chunk": 53
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 100,
+      "triple": {
+        "subject": "fasb",
+        "predicate": "issued_standard",
+        "object": "asu 2023-09",
+        "source_chunk": 100
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 67,
+      "triple": {
+        "subject": "apple",
+        "predicate": "faces_risk_from",
+        "object": "inquiry for noncompliance with public statement or data protection law",
+        "source_chunk": 67
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 57,
+      "triple": {
+        "subject": "patent claim against apple",
+        "predicate": "related_to",
+        "object": "cellular-enabled product",
+        "source_chunk": 57
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 16,
+      "triple": {
+        "subject": "apple intellectual property right",
+        "predicate": "relates_to",
+        "object": "hardware",
+        "source_chunk": 16
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 156,
+      "triple": {
+        "subject": "apple",
+        "predicate": "incurred_expense",
+        "object": "$ 95.0 billion",
+        "source_chunk": 156
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 64,
+      "triple": {
+        "subject": "dma",
+        "predicate": "provides_for",
+        "object": "significant fine for noncompliance",
+        "source_chunk": 64
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 88,
+      "triple": {
+        "subject": "apple america segment",
+        "predicate": "generated_revenue_from_products",
+        "object": "$ 169,658 million",
+        "source_chunk": 88
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 142,
+      "triple": {
+        "subject": "apple",
+        "predicate": "reported_metric",
+        "object": "foreign pretax earnings 2024",
+        "source_chunk": 142
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 102,
+      "triple": {
+        "subject": "apple",
+        "predicate": "subject_to_regulation",
+        "object": "income tax in the u.s .",
+        "source_chunk": 102
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 62,
+      "triple": {
+        "subject": "apple",
+        "predicate": "faces_risk_from",
+        "object": "perceived failure to achieve announced environmental , social and governance goal",
+        "source_chunk": 62
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 182,
+      "triple": {
+        "subject": "apple",
+        "predicate": "filed_statement",
+        "object": "consolidated balance sheet",
+        "source_chunk": 182
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "LLM evaluation failed: 4 validation errors for TripleEvaluation\nis_valid\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nconfidence\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nreasoning\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclassification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+        "classification": "INCORRECT"
+      }
+    }
+  ],
+  "summary": {
+    "correct_rate": 0.0,
+    "partial_rate": 0.0,
+    "incorrect_rate": 1.0,
+    "error_rate": 0.0,
+    "avg_confidence": 0.0,
+    "classification_counts": {
+      "CORRECT": 0,
+      "PARTIAL": 0,
+      "INCORRECT": 50,
+      "ERROR": 0
+    }
+  }
+}

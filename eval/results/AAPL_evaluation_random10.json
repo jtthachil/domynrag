@@ -1,0 +1,170 @@
+{
+  "total_chunks": 1549,
+  "chunks_with_triples": 9,
+  "total_sampled_triples": 10,
+  "evaluated_triples": [
+    {
+      "chunk_id": 41,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "incurred_expense",
+        "object": "regulatory fine",
+        "source_chunk": 41
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.2,
+        "reasoning": "The text does not state that Apple incurred a regulatory fine, so the triple is not supported by the source.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 122,
+      "triple": {
+        "subject": "apple inc.",
+        "predicate": "has_liability",
+        "object": "other current liability $42,684",
+        "source_chunk": 122
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The source text states Other current liabilities at $42,684 for Apple Inc., matching the triple's details and preserving the correct semantic meaning.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 64,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "has_asset",
+        "object": "non-marketable security",
+        "source_chunk": 64
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.9,
+        "reasoning": "[gpt-4o fallback] The source text explicitly mentions that the Company (assumed to be Apple, represented as 'aapl') holds non-marketable securities as part of its investments. The predicate 'has_asset' is appropriate to describe this relationship, and the subject and object entities are correctly extracted. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 185,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "common_stock_repurchased_2018",
+        "object": "1,622,198",
+        "source_chunk": 185
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The text explicitly indicates that 1,622,198 shares (in thousands) were repurchased in 2018, matching the triple's subject, predicate, and object.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 89,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reported_income",
+        "object": "$803 million",
+        "source_chunk": 89
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.8,
+        "reasoning": "[gpt-4o fallback] The object '$803 million' corresponds to 'Total other income/(expense), net' for 2020, not 'reported_income'. The predicate 'reported_income' does not accurately describe the relationship in the source text. Additionally, the subject 'aapl' is implied but not explicitly stated in the provided text.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 139,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "has_asset",
+        "object": "money market fund of $ 2,929",
+        "source_chunk": 139
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.0,
+        "reasoning": "No mention of any money market fund or $2,929 in the source text. The triple is not supported by the provided content.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 0,
+      "triple": {
+        "subject": "apple inc .",
+        "predicate": "headquartered_in",
+        "object": "cupertino , california",
+        "source_chunk": 0
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "Apple Inc.\u2019s address in Cupertino, California is clearly stated, so the triple is accurate.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 0,
+      "triple": {
+        "subject": "apple inc .",
+        "predicate": "has_asset",
+        "object": "1.625 % note due 2026",
+        "source_chunk": 0
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The triple accurately reflects information from the source text. Apple Inc. is correctly identified as the subject, and '1.625% Notes due 2026' is listed as an asset registered on The Nasdaq Stock Market LLC, which aligns with the predicate 'has_asset'. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 154,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "subject_to_regulation",
+        "object": "net investment hedge",
+        "source_chunk": 154
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.1,
+        "reasoning": "The text does not state that Apple (aapl) is subject to regulation regarding net investment hedges. It describes accounting treatment for net investment hedges but does not mention Apple specifically being subject to any such regulation.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 19,
+      "triple": {
+        "subject": "apple inc .",
+        "predicate": "faces_risk_from",
+        "object": "factor affect business , reputation , result of operation , financial condition and stock price",
+        "source_chunk": 19
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The predicate 'faces_risk_from' is a reasonable interpretation of the relationship described in the text, but the subject 'apple inc.' is not explicitly mentioned in the source text. The object is partially accurate but overly generalized, as the text specifically attributes the risks to factors like the COVID-19 pandemic and related measures, rather than a generic 'factor affect business, reputation, result of operation, financial condition and stock price.'",
+        "classification": "INCORRECT"
+      }
+    }
+  ],
+  "summary": {
+    "correct_rate": 0.5,
+    "partial_rate": 0.0,
+    "incorrect_rate": 0.5,
+    "error_rate": 0.0,
+    "avg_confidence": 0.665,
+    "classification_counts": {
+      "CORRECT": 5,
+      "PARTIAL": 0,
+      "INCORRECT": 5,
+      "ERROR": 0
+    }
+  }
+}

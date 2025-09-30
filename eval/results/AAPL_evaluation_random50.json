@@ -1,0 +1,770 @@
+{
+  "total_chunks": 486,
+  "chunks_with_triples": 45,
+  "total_sampled_triples": 50,
+  "evaluated_triples": [
+    {
+      "chunk_id": 146,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "has_asset",
+        "object": "non-u.s. government security worth $19,450",
+        "source_chunk": 146
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The object entity 'non-u.s. government security worth $19,450' is partially accurate but misrepresents the data. The source text specifies 'Non-U.S. government securities' with a total of $19,450, but this includes adjustments (e.g., $275 unrealized gains and $(186) unrealized losses). The predicate 'has_asset' is overly generic and does not capture the nuanced financial context. Additionally, the subject 'aapl' is not explicitly mentioned in the source text, making the triple unsupported.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 50,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "has_risk_of",
+        "object": "inadequate business continuity and disaster recovery planning",
+        "source_chunk": 50
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.9,
+        "reasoning": "[gpt-4o fallback] The source text explicitly mentions that the Company's business continuity and disaster recovery planning may be ineffective or inadequate, which aligns with the object 'inadequate business continuity and disaster recovery planning.' The predicate 'has_risk_of' accurately captures the relationship described in the text. The subject 'aapl' is assumed to represent the Company, which is consistent with the context.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 50,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "uses_security_measures",
+        "object": "encryption and other security measure to protect system and data",
+        "source_chunk": 50
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "The source text explicitly states that the Company uses encryption and other security measures to protect its systems and data. Interpreting 'the Company' as 'aapl' is reasonable contextually, so the triple is accurate.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 31,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "subject_to_risk_from",
+        "object": "global or regional economic condition",
+        "source_chunk": 31
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.9,
+        "reasoning": "[gpt-4o fallback] The triple is largely accurate as the source text explicitly mentions that the company (implicitly referring to 'aapl') is subject to risks from global or regional economic conditions, which could materially adversely affect its business, results of operations, financial condition, and growth. The predicate 'subject_to_risk_from' captures the relationship appropriately, and the object 'global or regional economic condition' aligns with the text. However, the subject 'aapl' is implied rather than explicitly stated in the provided text, which slightly reduces confidence.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 61,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "faces_risk_from",
+        "object": "decline in demand for a single product",
+        "source_chunk": 61
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The source text explicitly states that the Company generates a significant portion of its net sales from a single product and that a decline in demand for that product could significantly impact quarterly net sales. This aligns with the triple's subject, predicate, and object. The semantic meaning is preserved, and the relationship is correctly identified.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 168,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reports_metric",
+        "object": "total other non-current liability of $54,490",
+        "source_chunk": 168
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The text explicitly states 'Total other non-current liabilities $54,490' which matches the triple's subject, predicate, and object, preserving the correct meaning.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 36,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "faces_risk_from",
+        "object": "significant warranty expense",
+        "source_chunk": 36
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "The text states the Company can be exposed to significant warranty expenses, which aligns with the triple\u2019s meaning that Apple faces risk from significant warranty expenses.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 36,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "faces_risk_from",
+        "object": "difficulty in licensing content in the future",
+        "source_chunk": 36
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.9,
+        "reasoning": "[gpt-4o fallback] The source text explicitly mentions that the Company (Apple, inferred from 'aapl') relies on third-party digital content, which may not be available on commercially reasonable terms or at all in the future. This aligns with the object 'difficulty in licensing content in the future.' The predicate 'faces_risk_from' accurately captures the relationship described in the text. Both the subject and object entities are correctly extracted, and the semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 107,
+      "triple": {
+        "subject": "apple inc.",
+        "predicate": "faces_risk_from",
+        "object": "unanticipated change in technological requirement",
+        "source_chunk": 107
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The source text explicitly states Apple faces potential write-downs or impairments if there is an unanticipated change in technological requirements, so the triple accurately reflects this risk.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 144,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reported_income",
+        "object": "unrealized gain $1,202",
+        "source_chunk": 144
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.3,
+        "reasoning": "The source text refers to $1,202 as 'unrealized gains,' not reported income. The predicate is incorrect and does not reflect the meaning in the text.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 68,
+      "triple": {
+        "subject": "certain matter",
+        "predicate": "did_not_have_material_impact_on",
+        "object": "apple inc financial condition or operating result",
+        "source_chunk": 68
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The triple accurately reflects the statement in the source text that certain matters settled during the fourth quarter of 2020 did not individually or in aggregate have a material impact on Apple Inc.'s financial condition or operating results. The predicate 'did_not_have_material_impact_on' correctly captures the relationship, and the subject 'certain matter' and object 'apple inc financial condition or operating result' are appropriately extracted.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 166,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "has_trade_receivables",
+        "object": "considerable trade receivables outstanding with third-party cellular network carriers, wholesalers, retailers, resellers, small and mid-sized business and education, enterprise and government customer",
+        "source_chunk": 166
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The triple accurately captures Apple's (the Company's) considerable trade receivables with those specific customer segments, as stated in the text.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 171,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reported_income",
+        "object": "$10,481",
+        "source_chunk": 171
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The object '$10,481' corresponds to the 'Provision for income taxes' for 2019, not 'reported_income'. The predicate 'reported_income' is not explicitly supported by the source text, as the text does not directly define 'reported_income' or equate it to the provision for income taxes.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 95,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "generated_revenue",
+        "object": "$57.5 billion",
+        "source_chunk": 95
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.95,
+        "reasoning": "The $57.5 billion figure refers to proceeds from sales and maturities of marketable securities, not revenue. The predicate 'generated_revenue' is not supported by the text.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 21,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "faces_risk_from",
+        "object": "material adverse effect on demand for product and service",
+        "source_chunk": 21
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.9,
+        "reasoning": "[gpt-4o fallback] The triple accurately captures a key idea from the source text. The predicate 'faces_risk_from' aligns with the text's discussion of potential adverse effects on the company. The subject 'aapl' (assumed to refer to the Company) and the object 'material adverse effect on demand for product and service' are correctly extracted and semantically consistent with the source text. However, the object could be slightly more specific to reflect the broader context of risks mentioned.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 211,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reported_metric",
+        "object": "$10.5 billion for non-cash activity involving rou asset in 2020",
+        "source_chunk": 211
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The triple precisely reflects the statement that Apple reported $10.5 billion for non-cash activities involving ROU assets in 2020.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 104,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "faces_risk_from",
+        "object": "difference between estimated and actual result",
+        "source_chunk": 104
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.85,
+        "reasoning": "[gpt-4o fallback] The triple captures the semantic meaning that Apple (aapl) faces risk from differences between estimated and actual results, as the text explicitly mentions that actual results may differ from estimates and such differences may be material. The predicate 'faces_risk_from' aligns with the context of potential material differences, and the subject and object entities are correctly extracted.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 184,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reported_income",
+        "object": "$9,569 in 2022",
+        "source_chunk": 184
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 1.0,
+        "reasoning": "The figure $9,569 in 2022 refers to term debt amounts due, not reported income, so the predicate and object are misrepresented.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 192,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reported_income",
+        "object": "(638)",
+        "source_chunk": 192
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The object value (638) appears in the table under 'Other comprehensive income/(loss)' for a specific period, but the predicate 'reported_income' does not accurately describe this financial metric. Additionally, the subject 'aapl' is not explicitly mentioned in the source text, making the triple incomplete and semantically incorrect.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 192,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reported_income",
+        "object": "(877)",
+        "source_chunk": 192
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The object '(877)' is extracted correctly as it matches the balance for September 26, 2020, under the column corresponding to 'Other comprehensive income/(loss)' in the table. However, the predicate 'reported_income' is incorrect because the table does not explicitly mention 'reported income'; it refers to 'Other comprehensive income/(loss)' and balances. The semantic meaning is not preserved.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 230,
+      "triple": {
+        "subject": "apple inc.",
+        "predicate": "paid_fees_to",
+        "object": "auditor",
+        "source_chunk": 230
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The source text mentions 'Fees Paid to Auditors' under a specific subheading in the 2021 Proxy Statement, but it does not explicitly state that 'Apple Inc. paid fees to auditors.' The predicate 'paid_fees_to' implies a direct action that is not explicitly supported by the text. Additionally, while the subject 'apple inc.' and object 'auditor' are reasonable, the semantic meaning is not fully preserved due to the lack of explicit confirmation of the action.",
+        "classification": "PARTIAL"
+      }
+    },
+    {
+      "chunk_id": 201,
+      "triple": {
+        "subject": "aapl unconditional purchase obligation",
+        "predicate": "payment_due_in",
+        "object": "2024",
+        "source_chunk": 201
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The triple accurately reflects information from the source text. The subject 'aapl unconditional purchase obligation' correctly refers to the Company's unconditional purchase obligations. The predicate 'payment_due_in' appropriately captures the relationship of payments scheduled for specific years. The object '2024' is correctly extracted as one of the years listed for future payments. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 59,
+      "triple": {
+        "subject": "apple inc.",
+        "predicate": "expects_fluctuation_in",
+        "object": "quarterly net sale and operating result",
+        "source_chunk": 59
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The triple is accurately extracted from the source text. The subject 'apple inc.' is correctly identified as the company being discussed. The predicate 'expects_fluctuation_in' aligns with the statement that the company expects its quarterly net sales and operating results to fluctuate. The object 'quarterly net sale and operating result' is also correctly extracted and matches the text. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 24,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "subject_to_regulation",
+        "object": "intellectual property protection in every country",
+        "source_chunk": 24
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.6,
+        "reasoning": "[gpt-4o fallback] The predicate 'subject_to_regulation' is not explicitly supported by the source text. While the text discusses the availability of intellectual property protection in different countries, it does not frame this as a regulatory issue. Additionally, the object 'intellectual property protection in every country' is not accurately extracted, as the text states that such protection 'may not be consistently available,' which implies variability rather than a definitive regulatory framework.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 212,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "has_asset",
+        "object": "total long-lived asset of $36,766",
+        "source_chunk": 212
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The total long-lived assets of $36,766 is explicitly given in the text and attributed to Apple. The relationship is correctly identified and the meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 177,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "appealed",
+        "object": "state aid decision to general court",
+        "source_chunk": 177
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The source text explicitly states that 'The Company and Ireland appealed the State Aid Decision to the General Court.' Thus, the triple correctly captures that Apple (the Company) appealed the State Aid Decision to the General Court.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 229,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reports_metric",
+        "object": "executive compensation",
+        "source_chunk": 229
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.9,
+        "reasoning": "[gpt-4o fallback] The triple is supported by the source text, which explicitly mentions 'Executive Compensation' as a topic reported in the Company's 2021 Proxy Statement. The subject 'aapl' (Apple Inc.) is implied as the company in question, and the predicate 'reports_metric' aligns with the act of reporting on executive compensation. However, the confidence is slightly reduced due to the lack of explicit mention of 'aapl' in the provided text chunk.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 46,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "may_modify",
+        "object": "product and service offering",
+        "source_chunk": 46
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The source text mentions that legislative and regulatory proposals could require the Company to modify its product and service offerings. However, the triple does not capture the conditional nature ('if enacted') of this statement, and the predicate 'may_modify' oversimplifies the context. Additionally, the subject 'aapl' is not explicitly mentioned in the source text, making the extraction potentially inaccurate.",
+        "classification": "PARTIAL"
+      }
+    },
+    {
+      "chunk_id": 46,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "faces_risk_from",
+        "object": "legislative proposal to further regulate technology company",
+        "source_chunk": 46
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "The source text explicitly states that legislative proposals to further regulate technology companies could materially impact Apple, indicating it faces risk from such proposals.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 118,
+      "triple": {
+        "subject": "apple inc.",
+        "predicate": "incurred_expense",
+        "object": "$151,286 million for product",
+        "source_chunk": 118
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "The source text shows Apple Inc. incurred $151,286 million in product costs (cost of sales) for 2020. The triple accurately captures this expense figure for products.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 92,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reported_income",
+        "object": "$2,005",
+        "source_chunk": 92
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The object '$2,005' is extracted from the 'Total other income/(expense), net' row in Table 27-1, but the predicate 'reported_income' does not align with the context of the data. 'Reported income' typically refers to net income or profit, which is not explicitly mentioned in the provided text. Additionally, the subject 'aapl' is not directly referenced in the source text.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 232,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "has_liability",
+        "object": "1.625% note due 2026",
+        "source_chunk": 232
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The source text mentions '1.625% Notes due 2026' as part of an Officer's Certificate of the Registrant, but there is no explicit indication that this represents a liability. The predicate 'has_liability' is not directly supported by the text. Additionally, the subject 'aapl' is not explicitly mentioned in the provided text, so its extraction is not substantiated.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 232,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "has_liability",
+        "object": "floating rate note due 2017",
+        "source_chunk": 232
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The source text mentions 'Floating Rate Notes due 2017' as part of an Officer's Certificate of the Registrant, but there is no explicit indication that these notes represent a liability for the subject entity ('aapl'). The predicate 'has_liability' is not directly supported by the text, and the subject 'aapl' is not explicitly mentioned in the provided chunk.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 126,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "incurred_expense",
+        "object": "cash used in financing activity (86,820) (90,976) (87,876)",
+        "source_chunk": 126
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The predicate 'incurred_expense' does not accurately describe the relationship in the source text. The source text refers to 'Cash used in financing activities,' which is a broader category and not explicitly labeled as an 'expense.' Additionally, the object is not fully aligned with the source text, as it omits the context of 'Cash used in financing activities' being a net cash flow rather than an expense.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 151,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "protects_securities",
+        "object": "marketable security",
+        "source_chunk": 151
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The source text mentions that the Company may use instruments to protect marketable securities from fluctuations in foreign currency exchange rates. However, the predicate 'protects_securities' is overly simplified and does not fully capture the nuanced relationship described in the text. Additionally, while the object 'marketable security' is accurate, the subject 'aapl' is not explicitly mentioned in this context, as the text refers to 'the Company' without directly linking it to Apple Inc. in this specific excerpt.",
+        "classification": "PARTIAL"
+      }
+    },
+    {
+      "chunk_id": 39,
+      "triple": {
+        "subject": "apple inc.",
+        "predicate": "faces_risk_from",
+        "object": "minority market share in tablet market",
+        "source_chunk": 39
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.9,
+        "reasoning": "[gpt-4o fallback] The triple accurately reflects the information in the source text. The subject 'apple inc.' is correctly identified as 'The Company' refers to Apple Inc. in the document. The predicate 'faces_risk_from' is appropriate as the text discusses the risk posed by the company's minority market share in the tablet market. The object 'minority market share in tablet market' is also correctly extracted. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 42,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "faces_risk_from",
+        "object": "increased number of patent claim",
+        "source_chunk": 42
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.9,
+        "reasoning": "[gpt-4o fallback] The triple accurately reflects the information in the source text. The subject 'aapl' (Apple Inc.) is implied as 'the Company,' the predicate 'faces_risk_from' aligns with the text's description of the increasing number of patent claims, and the object 'increased number of patent claim' is supported by the statement that the number of such claims has generally increased over time. However, the object could be more precise by explicitly mentioning 'patent claims relating to its cellular-enabled products.'",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 239,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "subject_to_regulation",
+        "object": "non-employee director stock plan",
+        "source_chunk": 239
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.7,
+        "reasoning": "[gpt-4o fallback] The source text mentions a 'Non-Employee Director Stock Plan' but does not establish a clear regulatory relationship ('subject_to_regulation') between 'aapl' and this plan. The predicate is not explicitly supported by the text, and the semantic meaning is not preserved.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 64,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "faces_risk_from",
+        "object": "liquidity issue",
+        "source_chunk": 64
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "The text explicitly states the Company (Apple) is exposed to liquidity-related risks, so the triple is accurate.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 233,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "has_liability",
+        "object": "3.200% note due 2025",
+        "source_chunk": 233
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The text explicitly mentions that Apple (the Registrant) issued 3.200% Notes due 2025, which constitutes a liability. The triple accurately captures that fact.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 16,
+      "triple": {
+        "subject": "apple inc.",
+        "predicate": "experiences_seasonality_in",
+        "object": "net sale",
+        "source_chunk": 16
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The text explicitly states that Apple Inc. experiences higher net sales in its first quarter relative to other quarters due to seasonality, which matches the triple.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 207,
+      "triple": {
+        "subject": "cost excluded from segment operating income",
+        "predicate": "include",
+        "object": "income tax",
+        "source_chunk": 207
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The source text explicitly states that 'Costs excluded from segment operating income include various corporate expenses such as research and development, corporate marketing expenses, certain share-based compensation expenses, income taxes, various nonrecurring charges and other separately managed.' This aligns with the triple, where 'cost excluded from segment operating income' is the subject, 'include' is the predicate, and 'income tax' is the object. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 187,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reported_income",
+        "object": "8",
+        "source_chunk": 187
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.2,
+        "reasoning": "There is no indication in the text that Apple reported an income of 8. The referenced number 8 corresponds to 'Other income/(expense), net' from interest rate contracts, not overall reported income.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 37,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "faces_risk_from",
+        "object": "legislation forcing licensing of digital right management",
+        "source_chunk": 37
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The text explicitly states that certain countries may adopt legislation forcing the Company (Apple) to license its DRM, which would pose a risk. The triple accurately captures this relationship and entities.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 172,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "incurred_expense",
+        "object": "interest expense of $2,873",
+        "source_chunk": 172
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The table shows Interest expense of (2,873) which aligns with the triple's object. The relationship and subject appear correctly identified.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 125,
+      "triple": {
+        "subject": "apple inc.",
+        "predicate": "made_payments_for_acquisition_of_business",
+        "object": "$1,524 million",
+        "source_chunk": 125
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The triple accurately reflects the information in the source text. The subject 'Apple Inc.' is correct, the predicate 'made_payments_for_acquisition_of_business' aligns with the context of 'Payments made in connection with business acquisitions, net,' and the object '$1,524 million' matches the 2020 value provided in the source text. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 128,
+      "triple": {
+        "subject": "apple inc.",
+        "predicate": "operates_in",
+        "object": "u.s. generally accepted accounting principle",
+        "source_chunk": 128
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.2,
+        "reasoning": "The source text states Apple\u2019s financial statements are prepared in conformity with US GAAP, not that Apple 'operates in' US GAAP. The predicate is incorrect for the given context.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 202,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "awarded_damages",
+        "object": "$503 million",
+        "source_chunk": 202
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 0.95,
+        "reasoning": "[gpt-4o fallback] The triple accurately reflects the information in the source text. The subject 'aapl' correctly refers to the Company, the predicate 'awarded_damages' aligns with the jury's verdict, and the object '$503 million' matches the awarded amount. The semantic meaning is preserved.",
+        "classification": "CORRECT"
+      }
+    },
+    {
+      "chunk_id": 94,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "operates_in",
+        "object": "investment grade security",
+        "source_chunk": 94
+      },
+      "evaluation": {
+        "is_valid": false,
+        "confidence": 0.4,
+        "reasoning": "The text indicates Apple invests in investment grade securities, not that it operates in them. The triple misrepresents the relationship.",
+        "classification": "INCORRECT"
+      }
+    },
+    {
+      "chunk_id": 206,
+      "triple": {
+        "subject": "aapl",
+        "predicate": "reports_segment_information_based_on",
+        "object": "management approach",
+        "source_chunk": 206
+      },
+      "evaluation": {
+        "is_valid": true,
+        "confidence": 1.0,
+        "reasoning": "The source text explicitly states that the Company (Apple) reports segment information based on the management approach, matching the triple exactly.",
+        "classification": "CORRECT"
+      }
+    }
+  ],
+  "summary": {
+    "correct_rate": 0.62,
+    "partial_rate": 0.06,
+    "incorrect_rate": 0.32,
+    "error_rate": 0.0,
+    "avg_confidence": 0.8320000000000001,
+    "classification_counts": {
+      "CORRECT": 31,
+      "PARTIAL": 3,
+      "INCORRECT": 16,
+      "ERROR": 0
+    }
+  }
+}

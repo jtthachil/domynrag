@@ -1,0 +1,3028 @@
+{
+  "company": "AAPL",
+  "timestamp": "2025-08-18T22:27:50.733083",
+  "data_availability": {
+    "has_triples": true,
+    "has_chunks": true,
+    "has_graph": true
+  },
+  "graph_structure": {
+    "nodes": 7246,
+    "edges": 9605,
+    "density": 0.00036592378994183887,
+    "connected_components": 71,
+    "largest_component_size": 7027,
+    "largest_component_ratio": 0.9697764283742755,
+    "avg_degree": 2.6511178581286226,
+    "max_degree": 5903,
+    "min_degree": 1,
+    "degree_std": 72.78737863155388,
+    "avg_clustering": 0.09453002806929454,
+    "diameter": 13,
+    "avg_shortest_path": 2.550646684207889
+  },
+  "extraction_efficiency": {
+    "total_triples": 9605,
+    "total_chunks": 1549,
+    "triples_per_chunk": 6.2007746933505485,
+    "chunks_with_triples": 1161,
+    "chunk_coverage_ratio": 0.6249193027759845,
+    "avg_triples_per_active_chunk": 39.6900826446281,
+    "max_triples_per_chunk": 94,
+    "min_triples_per_chunk": 4
+  },
+  "entity_relation": {
+    "unique_entities": 7246,
+    "unique_subjects": 333,
+    "unique_objects": 7067,
+    "unique_predicates": 1464,
+    "avg_entity_frequency": 2.6511178581286226,
+    "max_entity_frequency": 5903,
+    "entities_appearing_once": 5528,
+    "entity_reuse_ratio": 0.2370963290091085,
+    "predicate_distribution": {
+      "faces_risk_from": 1145,
+      "has_asset": 1001,
+      "has_liability": 785,
+      "reported_income": 586,
+      "incurred_expense": 559,
+      "reports_metric": 358,
+      "generated_revenue": 356,
+      "subject_to_regulation": 284,
+      "dependent_on": 162,
+      "develops_product": 109
+    },
+    "top_entities": {
+      "aapl": 5903,
+      "apple inc .": 1737,
+      "apple inc.": 729,
+      "apple": 91,
+      "aapl total net sale": 30,
+      "uncertainty about global or regional economic condition": 28,
+      "iphone": 27,
+      "covid-19 pandemic": 25,
+      "aapl unconditional purchase obligation": 24,
+      "aapl internal control over financial reporting": 23
+    }
+  },
+  "financial_domain": {
+    "financial_concept_coverage": {
+      "revenue": 1577,
+      "expense": 856,
+      "asset": 1444,
+      "liability": 1136,
+      "risk": 1386,
+      "geography": 300,
+      "products": 983,
+      "metrics": 623
+    },
+    "total_financial_triples": 8305,
+    "financial_coverage_ratio": 1.0,
+    "numerical_triples": 2129,
+    "numerical_data_ratio": 0.22165538781884436,
+    "temporal_triples": 1413,
+    "temporal_coverage_ratio": 0.32364393545028636
+  },
+  "consistency": {
+    "potential_entity_duplicates": 0,
+    "entity_consistency_score": 1.0,
+    "predicate_variations": 1417,
+    "predicate_consistency_score": 0.75
+  },
+  "temporal_analysis": {
+    "temporal_entities": 120,
+    "temporal_patterns": {
+      "years": 1425,
+      "months": 517,
+      "quarters": 30
+    },
+    "time_coverage": {},
+    "temporal_consistency": 0.65,
+    "time_series_completeness": 0.0
+  },
+  "semantic_coherence": {
+    "predicate_diversity": 0.6556935127325112,
+    "semantic_clusters": 498,
+    "relationship_coherence": 1.0,
+    "entity_context_richness": 0.053546784432790505,
+    "domain_specificity": 0.47255563047875926
+  },
+  "information_density": {
+    "avg_triple_complexity": 4.996564289432637,
+    "information_per_chunk": 6.2007746933505485,
+    "entity_specificity": 0.07493789677063208,
+    "numerical_precision": 0.22061426340447685,
+    "contextual_completeness": 0.8131181676210307
+  },
+  "cross_reference_quality": {
+    "entity_connectivity": 1.0,
+    "cross_reference_density": 0.0003210071685632415,
+    "hub_entities": [
+      {
+        "entity": "aapl",
+        "degree": 5903
+      },
+      {
+        "entity": "apple inc .",
+        "degree": 1737
+      },
+      {
+        "entity": "apple inc.",
+        "degree": 729
+      },
+      {
+        "entity": "apple",
+        "degree": 91
+      },
+      {
+        "entity": "aapl total net sale",
+        "degree": 30
+      },
+      {
+        "entity": "uncertainty about global or regional economic condition",
+        "degree": 28
+      },
+      {
+        "entity": "iphone",
+        "degree": 27
+      },
+      {
+        "entity": "covid-19 pandemic",
+        "degree": 25
+      },
+      {
+        "entity": "aapl unconditional purchase obligation",
+        "degree": 24
+      },
+      {
+        "entity": "aapl internal control over financial reporting",
+        "degree": 23
+      },
+      {
+        "entity": "adverse macroeconomic condition",
+        "degree": 22
+      },
+      {
+        "entity": "mac",
+        "degree": 22
+      },
+      {
+        "entity": "2014 employee stock plan",
+        "degree": 22
+      },
+      {
+        "entity": "luca maestro",
+        "degree": 21
+      },
+      {
+        "entity": "internal control over financial reporting",
+        "degree": 19
+      },
+      {
+        "entity": "aapl investment",
+        "degree": 19
+      },
+      {
+        "entity": "disruption in manufacturing or logistics",
+        "degree": 18
+      },
+      {
+        "entity": "malicious attack",
+        "degree": 17
+      },
+      {
+        "entity": "september 26, 2020",
+        "degree": 16
+      },
+      {
+        "entity": "aapl retail store",
+        "degree": 15
+      },
+      {
+        "entity": "timothy d. cook",
+        "degree": 15
+      },
+      {
+        "entity": "aapl lease liability",
+        "degree": 15
+      },
+      {
+        "entity": "2022 employee stock plan",
+        "degree": 15
+      },
+      {
+        "entity": "november 1 , 2024",
+        "degree": 15
+      },
+      {
+        "entity": "ipad",
+        "degree": 14
+      },
+      {
+        "entity": "outsource partner",
+        "degree": 14
+      },
+      {
+        "entity": "aapl gross margin",
+        "degree": 13
+      },
+      {
+        "entity": "europe",
+        "degree": 13
+      },
+      {
+        "entity": "japan",
+        "degree": 13
+      },
+      {
+        "entity": "rest of asia pacific",
+        "degree": 13
+      },
+      {
+        "entity": "interest rate swap",
+        "degree": 13
+      },
+      {
+        "entity": "great china",
+        "degree": 13
+      },
+      {
+        "entity": "october 28 , 2021",
+        "degree": 13
+      },
+      {
+        "entity": "new product and service introduction",
+        "degree": 12
+      },
+      {
+        "entity": "america",
+        "degree": 12
+      },
+      {
+        "entity": "aapl term debt",
+        "degree": 12
+      },
+      {
+        "entity": "non-employee director stock plan",
+        "degree": 12
+      },
+      {
+        "entity": "september 25 , 2021",
+        "degree": 12
+      },
+      {
+        "entity": "october 27 , 2022",
+        "degree": 12
+      },
+      {
+        "entity": "service",
+        "degree": 11
+      },
+      {
+        "entity": "aapl revenue",
+        "degree": 11
+      },
+      {
+        "entity": "wearable , home and accessory",
+        "degree": 11
+      },
+      {
+        "entity": "adverse economic condition",
+        "degree": 11
+      },
+      {
+        "entity": "information security team",
+        "degree": 11
+      },
+      {
+        "entity": "aapl lease cost",
+        "degree": 11
+      },
+      {
+        "entity": "applecare",
+        "degree": 10
+      },
+      {
+        "entity": "aapl non-marketable equity security",
+        "degree": 10
+      },
+      {
+        "entity": "ernst & young llp",
+        "degree": 10
+      },
+      {
+        "entity": "aapl employee stock purchase plan",
+        "degree": 10
+      },
+      {
+        "entity": "september 24 , 2022",
+        "degree": 10
+      },
+      {
+        "entity": "september 28 , 2024",
+        "degree": 10
+      },
+      {
+        "entity": "audit committee",
+        "degree": 10
+      },
+      {
+        "entity": "u.s. security and exchange commission",
+        "degree": 9
+      },
+      {
+        "entity": "aapl hardware product",
+        "degree": 9
+      },
+      {
+        "entity": "global or regional economic condition",
+        "degree": 9
+      },
+      {
+        "entity": "rapid technological change",
+        "degree": 9
+      },
+      {
+        "entity": "aapl restricted cash",
+        "degree": 9
+      },
+      {
+        "entity": "app store",
+        "degree": 8
+      },
+      {
+        "entity": "quality problem",
+        "degree": 8
+      },
+      {
+        "entity": "aapl deferred revenue",
+        "degree": 8
+      },
+      {
+        "entity": "apple inc non-employee director stock plan",
+        "degree": 8
+      },
+      {
+        "entity": "effective internal control over financial reporting",
+        "degree": 8
+      },
+      {
+        "entity": "epic game",
+        "degree": 8
+      },
+      {
+        "entity": "director",
+        "degree": 8
+      },
+      {
+        "entity": "september 30 , 2023",
+        "degree": 8
+      },
+      {
+        "entity": "customer",
+        "degree": 7
+      },
+      {
+        "entity": "apple music",
+        "degree": 7
+      },
+      {
+        "entity": "aapl financial condition",
+        "degree": 7
+      },
+      {
+        "entity": "aapl operating result",
+        "degree": 7
+      },
+      {
+        "entity": "supplier",
+        "degree": 7
+      },
+      {
+        "entity": "cellular network carrier",
+        "degree": 7
+      },
+      {
+        "entity": "asia",
+        "degree": 7
+      },
+      {
+        "entity": "manufacturing process equipment",
+        "degree": 7
+      },
+      {
+        "entity": "foreign currency forward and option contract",
+        "degree": 7
+      },
+      {
+        "entity": "total marketable security",
+        "degree": 7
+      },
+      {
+        "entity": "rsus granted under the 2014 plan",
+        "degree": 7
+      },
+      {
+        "entity": "cost excluded from segment operating income",
+        "degree": 7
+      },
+      {
+        "entity": "chris kondo",
+        "degree": 7
+      },
+      {
+        "entity": "employee stock purchase plan",
+        "degree": 7
+      },
+      {
+        "entity": "gross unrecognized tax benefit",
+        "degree": 7
+      },
+      {
+        "entity": "andrea jung",
+        "degree": 7
+      },
+      {
+        "entity": "arthur d. levinson",
+        "degree": 7
+      },
+      {
+        "entity": "ronald d. sugar",
+        "degree": 7
+      },
+      {
+        "entity": "$ 100",
+        "degree": 7
+      },
+      {
+        "entity": "apple inc. unconditional purchase obligation",
+        "degree": 7
+      },
+      {
+        "entity": "apple inc. stock performance",
+        "degree": 7
+      },
+      {
+        "entity": "aapl reportable segment",
+        "degree": 7
+      },
+      {
+        "entity": "head of corporate information security",
+        "degree": 7
+      },
+      {
+        "entity": "total share withhold",
+        "degree": 7
+      },
+      {
+        "entity": "homepod mini",
+        "degree": 6
+      },
+      {
+        "entity": "cloud service",
+        "degree": 6
+      },
+      {
+        "entity": "apple arcade",
+        "degree": 6
+      },
+      {
+        "entity": "apple news+",
+        "degree": 6
+      },
+      {
+        "entity": "small and mid-sized business market",
+        "degree": 6
+      },
+      {
+        "entity": "aapl business",
+        "degree": 6
+      },
+      {
+        "entity": "contract manufacturer",
+        "degree": 6
+      },
+      {
+        "entity": "logistics provider",
+        "degree": 6
+      },
+      {
+        "entity": "distributor",
+        "degree": 6
+      },
+      {
+        "entity": "supply shortage",
+        "degree": 6
+      },
+      {
+        "entity": "information technology system failure",
+        "degree": 6
+      },
+      {
+        "entity": "availability of third-party software application and service",
+        "degree": 6
+      },
+      {
+        "entity": "third-party software application and service",
+        "degree": 6
+      },
+      {
+        "entity": "aapl product",
+        "degree": 6
+      },
+      {
+        "entity": "investment in new business strategy and acquisition",
+        "degree": 6
+      },
+      {
+        "entity": "cost of sale",
+        "degree": 6
+      },
+      {
+        "entity": "aapl accelerated share repurchase arrangement",
+        "degree": 6
+      },
+      {
+        "entity": "dow jones u.s. technology supersector index",
+        "degree": 6
+      },
+      {
+        "entity": "stock price",
+        "degree": 6
+      },
+      {
+        "entity": "asu 2016-13",
+        "degree": 6
+      },
+      {
+        "entity": "weakness in foreign currency relative to the u.s. dollar",
+        "degree": 6
+      },
+      {
+        "entity": "state aid decision",
+        "degree": 6
+      },
+      {
+        "entity": "aapl cash, cash equivalent and restricted cash",
+        "degree": 6
+      },
+      {
+        "entity": "ders",
+        "degree": 6
+      },
+      {
+        "entity": "u.s. federal jurisdiction",
+        "degree": 6
+      },
+      {
+        "entity": "many state jurisdiction",
+        "degree": 6
+      },
+      {
+        "entity": "foreign jurisdiction",
+        "degree": 6
+      },
+      {
+        "entity": "susan l. wagner",
+        "degree": 6
+      },
+      {
+        "entity": "true",
+        "degree": 6
+      },
+      {
+        "entity": "aapl cost excluded from segment operating income",
+        "degree": 6
+      },
+      {
+        "entity": "aapl internal control system",
+        "degree": 6
+      },
+      {
+        "entity": "2021 compare to 2020",
+        "degree": 6
+      },
+      {
+        "entity": "aapl service net sale",
+        "degree": 6
+      },
+      {
+        "entity": "monica lozano",
+        "degree": 6
+      },
+      {
+        "entity": "new and change law and regulation",
+        "degree": 6
+      },
+      {
+        "entity": "maximum one-day loss in fair value",
+        "degree": 6
+      },
+      {
+        "entity": "two vendor",
+        "degree": 6
+      },
+      {
+        "entity": "restriction on international trade",
+        "degree": 6
+      },
+      {
+        "entity": "trading plan",
+        "degree": 6
+      },
+      {
+        "entity": "jeff williams trading plan",
+        "degree": 6
+      },
+      {
+        "entity": "the nasdaq stock market llc",
+        "degree": 5
+      },
+      {
+        "entity": "yes",
+        "degree": 5
+      },
+      {
+        "entity": "2021 proxy statement",
+        "degree": 5
+      },
+      {
+        "entity": "iphone 12",
+        "degree": 5
+      },
+      {
+        "entity": "apple tv+",
+        "degree": 5
+      },
+      {
+        "entity": "apple fitness+",
+        "degree": 5
+      },
+      {
+        "entity": "consumer market",
+        "degree": 5
+      },
+      {
+        "entity": "education market",
+        "degree": 5
+      },
+      {
+        "entity": "enterprise market",
+        "degree": 5
+      },
+      {
+        "entity": "government market",
+        "degree": 5
+      },
+      {
+        "entity": "net sale",
+        "degree": 5
+      },
+      {
+        "entity": "aapl stock price",
+        "degree": 5
+      },
+      {
+        "entity": "u.s.",
+        "degree": 5
+      },
+      {
+        "entity": "financial instability",
+        "degree": 5
+      },
+      {
+        "entity": "insolvency",
+        "degree": 5
+      },
+      {
+        "entity": "highly competitive global market",
+        "degree": 5
+      },
+      {
+        "entity": "timely introduction of innovative new product",
+        "degree": 5
+      },
+      {
+        "entity": "design and manufacturing defect",
+        "degree": 5
+      },
+      {
+        "entity": "government investigation",
+        "degree": 5
+      },
+      {
+        "entity": "various claim and legal proceeding",
+        "degree": 5
+      },
+      {
+        "entity": "agreement to settle litigation",
+        "degree": 5
+      },
+      {
+        "entity": "minority market share in global smartphone market",
+        "degree": 5
+      },
+      {
+        "entity": "minority market share in personal computer market",
+        "degree": 5
+      },
+      {
+        "entity": "minority market share in tablet market",
+        "degree": 5
+      },
+      {
+        "entity": "financial condition",
+        "degree": 5
+      },
+      {
+        "entity": "certain type of claim",
+        "degree": 5
+      },
+      {
+        "entity": "tariff",
+        "degree": 5
+      },
+      {
+        "entity": "aapl result of operation",
+        "degree": 5
+      },
+      {
+        "entity": "2020",
+        "degree": 5
+      },
+      {
+        "entity": "property, plant and equipment",
+        "degree": 5
+      },
+      {
+        "entity": "uncertain tax position",
+        "degree": 5
+      },
+      {
+        "entity": "$8.8 billion",
+        "degree": 5
+      },
+      {
+        "entity": "up to 12 month",
+        "degree": 5
+      },
+      {
+        "entity": "september 28, 2019",
+        "degree": 5
+      },
+      {
+        "entity": "aapl marketable debt security",
+        "degree": 5
+      },
+      {
+        "entity": "cross-currency swap",
+        "degree": 5
+      },
+      {
+        "entity": "aapl deferred gain and loss",
+        "degree": 5
+      },
+      {
+        "entity": "operating income for each segment",
+        "degree": 5
+      },
+      {
+        "entity": "aapl 401(k) plan",
+        "degree": 5
+      },
+      {
+        "entity": "2024",
+        "degree": 5
+      },
+      {
+        "entity": "china mainland",
+        "degree": 5
+      },
+      {
+        "entity": "ireland",
+        "degree": 5
+      },
+      {
+        "entity": "gaap",
+        "degree": 5
+      },
+      {
+        "entity": "aapl management",
+        "degree": 5
+      },
+      {
+        "entity": "chief executive officer",
+        "degree": 5
+      },
+      {
+        "entity": "fluctuation in foreign exchange rate",
+        "degree": 5
+      },
+      {
+        "entity": "future impact of covid-19 pandemic",
+        "degree": 5
+      },
+      {
+        "entity": "monte carlo simulation",
+        "degree": 5
+      },
+      {
+        "entity": "aapl property, plant and equipment",
+        "degree": 5
+      },
+      {
+        "entity": "annual report on form 10-k",
+        "degree": 5
+      },
+      {
+        "entity": "northern california district court",
+        "degree": 5
+      },
+      {
+        "entity": "s & p 500 index",
+        "degree": 5
+      },
+      {
+        "entity": "increase during 2021 compare to 2020",
+        "degree": 5
+      },
+      {
+        "entity": "high net sale of iphone and service",
+        "degree": 5
+      },
+      {
+        "entity": "7 %",
+        "degree": 5
+      },
+      {
+        "entity": "when product be ship",
+        "degree": 5
+      },
+      {
+        "entity": "aapl var model",
+        "degree": 5
+      },
+      {
+        "entity": "operating lease",
+        "degree": 5
+      },
+      {
+        "entity": "finance lease",
+        "degree": 5
+      },
+      {
+        "entity": "high net sale of iphone , service and mac",
+        "degree": 5
+      },
+      {
+        "entity": "$ 394,328",
+        "degree": 5
+      },
+      {
+        "entity": "12 month",
+        "degree": 5
+      },
+      {
+        "entity": "march 4 , 2022",
+        "degree": 5
+      },
+      {
+        "entity": "alex gorsky",
+        "degree": 5
+      },
+      {
+        "entity": "third-party software application",
+        "degree": 5
+      },
+      {
+        "entity": "apple inc previous repurchase program",
+        "degree": 5
+      },
+      {
+        "entity": "2 %",
+        "degree": 5
+      },
+      {
+        "entity": "2022 plan",
+        "degree": 5
+      },
+      {
+        "entity": "consumer confidence and spending",
+        "degree": 5
+      },
+      {
+        "entity": "wearable",
+        "degree": 4
+      },
+      {
+        "entity": "iphone 12 pro",
+        "degree": 4
+      },
+      {
+        "entity": "iphone 12 pro max",
+        "degree": 4
+      },
+      {
+        "entity": "iphone 12 mini",
+        "degree": 4
+      },
+      {
+        "entity": "illegitimate mean to obtain third-party digital content",
+        "degree": 4
+      },
+      {
+        "entity": "initial capacity constraint",
+        "degree": 4
+      },
+      {
+        "entity": "availability of component at acceptable price",
+        "degree": 4
+      },
+      {
+        "entity": "broad collection of intellectual property right",
+        "degree": 4
+      },
+      {
+        "entity": "macbook air",
+        "degree": 4
+      },
+      {
+        "entity": "apple watch se",
+        "degree": 4
+      },
+      {
+        "entity": "november 2020",
+        "degree": 4
+      },
+      {
+        "entity": "digital content platform",
+        "degree": 4
+      },
+      {
+        "entity": "retail store",
+        "degree": 4
+      },
+      {
+        "entity": "direct sale force",
+        "degree": 4
+      },
+      {
+        "entity": "seasonal holiday demand",
+        "degree": 4
+      },
+      {
+        "entity": "www.apple.com",
+        "degree": 4
+      },
+      {
+        "entity": "measure taken by country",
+        "degree": 4
+      },
+      {
+        "entity": "financial market volatility",
+        "degree": 4
+      },
+      {
+        "entity": "decline in income or asset value",
+        "degree": 4
+      },
+      {
+        "entity": "other economic factor",
+        "degree": 4
+      },
+      {
+        "entity": "inability to obtain credit",
+        "degree": 4
+      },
+      {
+        "entity": "new product and service",
+        "degree": 4
+      },
+      {
+        "entity": "ability to improve product and service",
+        "degree": 4
+      },
+      {
+        "entity": "highly volatile and competitive nature of industry",
+        "degree": 4
+      },
+      {
+        "entity": "custom component",
+        "degree": 4
+      },
+      {
+        "entity": "transportation and logistics management",
+        "degree": 4
+      },
+      {
+        "entity": "significant warranty expense",
+        "degree": 4
+      },
+      {
+        "entity": "litigation cost",
+        "degree": 4
+      },
+      {
+        "entity": "third-party application",
+        "degree": 4
+      },
+      {
+        "entity": "outcome of litigation or government investigation",
+        "degree": 4
+      },
+      {
+        "entity": "third-party content provider",
+        "degree": 4
+      },
+      {
+        "entity": "new technology for digital right management",
+        "degree": 4
+      },
+      {
+        "entity": "network disruption",
+        "degree": 4
+      },
+      {
+        "entity": "litigation or government investigation",
+        "degree": 4
+      },
+      {
+        "entity": "confidential information",
+        "degree": 4
+      },
+      {
+        "entity": "delay or loss of customer order",
+        "degree": 4
+      },
+      {
+        "entity": "silicon valley",
+        "degree": 4
+      },
+      {
+        "entity": "significant expenditure to resume operation",
+        "degree": 4
+      },
+      {
+        "entity": "significant sale due to business interruption",
+        "degree": 4
+      },
+      {
+        "entity": "certain type of loss",
+        "degree": 4
+      },
+      {
+        "entity": "investment portfolio",
+        "degree": 4
+      },
+      {
+        "entity": "marketable security",
+        "degree": 4
+      },
+      {
+        "entity": "vendor non-trade receivables",
+        "degree": 4
+      },
+      {
+        "entity": "facility and land for corporate functions, r&d, data centers, retail and other purpose",
+        "degree": 4
+      },
+      {
+        "entity": "gross margin",
+        "degree": 4
+      },
+      {
+        "entity": "change in the value of the u.s. dollar relative to local currency",
+        "degree": 4
+      },
+      {
+        "entity": "legal proceeding and claim",
+        "degree": 4
+      },
+      {
+        "entity": "64 million",
+        "degree": 4
+      },
+      {
+        "entity": "2019",
+        "degree": 4
+      },
+      {
+        "entity": "$14.1 billion",
+        "degree": 4
+      },
+      {
+        "entity": "$274,515 million",
+        "degree": 4
+      },
+      {
+        "entity": "strength of the japanese yen relative to the u.s. dollar",
+        "degree": 4
+      },
+      {
+        "entity": "2%",
+        "degree": 4
+      },
+      {
+        "entity": "purchase commitment cancellation fee",
+        "degree": 4
+      },
+      {
+        "entity": "foreign currency swap",
+        "degree": 4
+      },
+      {
+        "entity": "fluctuation in exchange rate",
+        "degree": 4
+      },
+      {
+        "entity": "sensitivity analysis",
+        "degree": 4
+      },
+      {
+        "entity": "aapl investment portfolio",
+        "degree": 4
+      },
+      {
+        "entity": "aapl investment policy",
+        "degree": 4
+      },
+      {
+        "entity": "$2.8 billion",
+        "degree": 4
+      },
+      {
+        "entity": "aapl cash and cash equivalent",
+        "degree": 4
+      },
+      {
+        "entity": "aapl subsidiary",
+        "degree": 4
+      },
+      {
+        "entity": "director plan",
+        "degree": 4
+      },
+      {
+        "entity": "16,976,763",
+        "degree": 4
+      },
+      {
+        "entity": "net sale for geographic segment",
+        "degree": 4
+      },
+      {
+        "entity": "2021",
+        "degree": 4
+      },
+      {
+        "entity": "2022",
+        "degree": 4
+      },
+      {
+        "entity": "2023",
+        "degree": 4
+      },
+      {
+        "entity": "virnetx",
+        "degree": 4
+      },
+      {
+        "entity": "supply of many component",
+        "degree": 4
+      },
+      {
+        "entity": "unqualified opinion",
+        "degree": 4
+      },
+      {
+        "entity": "policy and procedure",
+        "degree": 4
+      },
+      {
+        "entity": "maintenance of record",
+        "degree": 4
+      },
+      {
+        "entity": "material misstatement due to error or fraud",
+        "degree": 4
+      },
+      {
+        "entity": "fourth quarter 2020",
+        "degree": 4
+      },
+      {
+        "entity": "consolidated balance sheet",
+        "degree": 4
+      },
+      {
+        "entity": "disclosure control and procedure",
+        "degree": 4
+      },
+      {
+        "entity": "james a. bell",
+        "degree": 4
+      },
+      {
+        "entity": "al gore",
+        "degree": 4
+      },
+      {
+        "entity": "third-party product",
+        "degree": 4
+      },
+      {
+        "entity": "greater-than-expected liability and expense",
+        "degree": 4
+      },
+      {
+        "entity": "inadequate return on capital",
+        "degree": 4
+      },
+      {
+        "entity": "potential impairment of tangible and intangible asset",
+        "degree": 4
+      },
+      {
+        "entity": "significant write-off",
+        "degree": 4
+      },
+      {
+        "entity": "various legal proceeding and claim",
+        "degree": 4
+      },
+      {
+        "entity": "united state",
+        "degree": 4
+      },
+      {
+        "entity": "aapl marketable_debt_securities",
+        "degree": 4
+      },
+      {
+        "entity": "aapl term_debt_2020",
+        "degree": 4
+      },
+      {
+        "entity": "0.000 % note due 2025",
+        "degree": 4
+      },
+      {
+        "entity": "0.875 % note due 2025",
+        "degree": 4
+      },
+      {
+        "entity": "1.375 % note due 2029",
+        "degree": 4
+      },
+      {
+        "entity": "0.500 % note due 2031",
+        "degree": 4
+      },
+      {
+        "entity": "advertising service",
+        "degree": 4
+      },
+      {
+        "entity": "u.s .",
+        "degree": 4
+      },
+      {
+        "entity": "third-party developer",
+        "degree": 4
+      },
+      {
+        "entity": "litigation relate to the app store",
+        "degree": 4
+      },
+      {
+        "entity": "hardware , operate system , software application and related service",
+        "degree": 4
+      },
+      {
+        "entity": "significant fine",
+        "degree": 4
+      },
+      {
+        "entity": "license arrangement with other company",
+        "degree": 4
+      },
+      {
+        "entity": "aapl service",
+        "degree": 4
+      },
+      {
+        "entity": "over time a service be deliver",
+        "degree": 4
+      },
+      {
+        "entity": "$ 14,527",
+        "degree": 4
+      },
+      {
+        "entity": "apple inc defer revenue",
+        "degree": 4
+      },
+      {
+        "entity": "16,426,786",
+        "degree": 4
+      },
+      {
+        "entity": "aapl restrict stock unit",
+        "degree": 4
+      },
+      {
+        "entity": "senior vice president , chief financial officer",
+        "degree": 4
+      },
+      {
+        "entity": "fsb",
+        "degree": 4
+      },
+      {
+        "entity": "1.400 % note due 2028",
+        "degree": 4
+      },
+      {
+        "entity": "1.700 % note due 2031",
+        "degree": 4
+      },
+      {
+        "entity": "2.700 % note due 2051",
+        "degree": 4
+      },
+      {
+        "entity": "2.850 % note due 2061",
+        "degree": 4
+      },
+      {
+        "entity": "power of attorney",
+        "degree": 4
+      },
+      {
+        "entity": "ipados",
+        "degree": 4
+      },
+      {
+        "entity": "complex and change law and regulation",
+        "degree": 4
+      },
+      {
+        "entity": "8 %",
+        "degree": 4
+      },
+      {
+        "entity": "$ 170,782",
+        "degree": 4
+      },
+      {
+        "entity": "$ 88,531",
+        "degree": 4
+      },
+      {
+        "entity": "payment service",
+        "degree": 4
+      },
+      {
+        "entity": "board",
+        "degree": 4
+      },
+      {
+        "entity": "$ 391,035 million",
+        "degree": 4
+      },
+      {
+        "entity": "$ 391,035",
+        "degree": 4
+      },
+      {
+        "entity": "$ 383,285",
+        "degree": 4
+      },
+      {
+        "entity": "aapl right-of-use asset",
+        "degree": 4
+      },
+      {
+        "entity": "15,116,786",
+        "degree": 4
+      },
+      {
+        "entity": "cupertino, california",
+        "degree": 3
+      },
+      {
+        "entity": "principal accountant fee and service",
+        "degree": 3
+      },
+      {
+        "entity": "exhibit and financial statement schedule",
+        "degree": 3
+      },
+      {
+        "entity": "last saturday of september",
+        "degree": 3
+      },
+      {
+        "entity": "iphone se",
+        "degree": 3
+      },
+      {
+        "entity": "substantial competition in personal computer market",
+        "degree": 3
+      },
+      {
+        "entity": "substantial competition in tablet market",
+        "degree": 3
+      },
+      {
+        "entity": "design innovation",
+        "degree": 3
+      },
+      {
+        "entity": "marketing and distribution capability",
+        "degree": 3
+      },
+      {
+        "entity": "service and support",
+        "degree": 3
+      },
+      {
+        "entity": "corporate reputation",
+        "degree": 3
+      },
+      {
+        "entity": "competitor with lower-priced product",
+        "degree": 3
+      },
+      {
+        "entity": "hardware product",
+        "degree": 3
+      },
+      {
+        "entity": "research and development",
+        "degree": 3
+      },
+      {
+        "entity": "mac pro",
+        "degree": 3
+      },
+      {
+        "entity": "ipad air",
+        "degree": 3
+      },
+      {
+        "entity": "apple watch series 6",
+        "degree": 3
+      },
+      {
+        "entity": "apple card",
+        "degree": 3
+      },
+      {
+        "entity": "apple pay",
+        "degree": 3
+      },
+      {
+        "entity": "third-party cellular network carrier",
+        "degree": 3
+      },
+      {
+        "entity": "wholesaler",
+        "degree": 3
+      },
+      {
+        "entity": "retailer",
+        "degree": 3
+      },
+      {
+        "entity": "resellers",
+        "degree": 3
+      },
+      {
+        "entity": "aggressive price competition",
+        "degree": 3
+      },
+      {
+        "entity": "downward pressure on gross margin",
+        "degree": 3
+      },
+      {
+        "entity": "intellectual property right",
+        "degree": 3
+      },
+      {
+        "entity": "first quarter",
+        "degree": 3
+      },
+      {
+        "entity": "timing of product introduction",
+        "degree": 3
+      },
+      {
+        "entity": "financial performance",
+        "degree": 3
+      },
+      {
+        "entity": "annual meeting of shareholder",
+        "degree": 3
+      },
+      {
+        "entity": "investor.apple.com",
+        "degree": 3
+      },
+      {
+        "entity": "majority of total net sale",
+        "degree": 3
+      },
+      {
+        "entity": "inflation",
+        "degree": 3
+      },
+      {
+        "entity": "currency fluctuation",
+        "degree": 3
+      },
+      {
+        "entity": "negative financial news",
+        "degree": 3
+      },
+      {
+        "entity": "condition in the real estate and mortgage market",
+        "degree": 3
+      },
+      {
+        "entity": "labor and healthcare cost",
+        "degree": 3
+      },
+      {
+        "entity": "other channel partner",
+        "degree": 3
+      },
+      {
+        "entity": "failure of derivative counterparties",
+        "degree": 3
+      },
+      {
+        "entity": "frequent introduction and transition of product and service",
+        "degree": 3
+      },
+      {
+        "entity": "effective management of purchase commitment and inventory level",
+        "degree": 3
+      },
+      {
+        "entity": "program to enhance reseller sale",
+        "degree": 3
+      },
+      {
+        "entity": "it product",
+        "degree": 3
+      },
+      {
+        "entity": "unanticipated product defect liability",
+        "degree": 3
+      },
+      {
+        "entity": "natural and man-made disaster",
+        "degree": 3
+      },
+      {
+        "entity": "commercial dispute",
+        "degree": 3
+      },
+      {
+        "entity": "outsourcing partner",
+        "degree": 3
+      },
+      {
+        "entity": "complex hardware and software product",
+        "degree": 3
+      },
+      {
+        "entity": "product liability claim",
+        "degree": 3
+      },
+      {
+        "entity": "write-off of inventory",
+        "degree": 3
+      },
+      {
+        "entity": "failure to obtain necessary license",
+        "degree": 3
+      },
+      {
+        "entity": "infringement action internationally",
+        "degree": 3
+      },
+      {
+        "entity": "regulatory fine",
+        "degree": 3
+      },
+      {
+        "entity": "poor market acceptance",
+        "degree": 3
+      },
+      {
+        "entity": "support from third-party software developer",
+        "degree": 3
+      },
+      {
+        "entity": "natural disaster",
+        "degree": 3
+      },
+      {
+        "entity": "tax law",
+        "degree": 3
+      },
+      {
+        "entity": "change to law and regulation",
+        "degree": 3
+      },
+      {
+        "entity": "system and process to secure information technology system",
+        "degree": 3
+      },
+      {
+        "entity": "international trade dispute",
+        "degree": 3
+      },
+      {
+        "entity": "public health issue",
+        "degree": 3
+      },
+      {
+        "entity": "channel partner",
+        "degree": 3
+      },
+      {
+        "entity": "loss on foreign currency derivative instrument",
+        "degree": 3
+      },
+      {
+        "entity": "credit risk",
+        "degree": 3
+      },
+      {
+        "entity": "change in tax rate",
+        "degree": 3
+      },
+      {
+        "entity": "u.s. internal revenue service",
+        "degree": 3
+      },
+      {
+        "entity": "information technology system failure or network disruption",
+        "degree": 3
+      },
+      {
+        "entity": "stock price volatility",
+        "degree": 3
+      },
+      {
+        "entity": "expectation of future growth and profitability",
+        "degree": 3
+      },
+      {
+        "entity": "non\u2013u.s. dollar\u2013denominated sale",
+        "degree": 3
+      },
+      {
+        "entity": "gross margin on product in foreign country",
+        "degree": 3
+      },
+      {
+        "entity": "weakening of foreign currency relative to the u.s. dollar",
+        "degree": 3
+      },
+      {
+        "entity": "outcome of litigation",
+        "degree": 3
+      },
+      {
+        "entity": "august 28, 2020",
+        "degree": 3
+      },
+      {
+        "entity": "$6.0 billion",
+        "degree": 3
+      },
+      {
+        "entity": "$424",
+        "degree": 3
+      },
+      {
+        "entity": "$100",
+        "degree": 3
+      },
+      {
+        "entity": "$57,411",
+        "degree": 3
+      },
+      {
+        "entity": "$274,515",
+        "degree": 3
+      },
+      {
+        "entity": "business operation",
+        "degree": 3
+      },
+      {
+        "entity": "imposition of protective public safety measure",
+        "degree": 3
+      },
+      {
+        "entity": "higher net sale of service and wearables, home and accessory",
+        "degree": 3
+      },
+      {
+        "entity": "$72.5 billion",
+        "degree": 3
+      },
+      {
+        "entity": "august 24, 2020",
+        "degree": 3
+      },
+      {
+        "entity": "$104,956",
+        "degree": 3
+      },
+      {
+        "entity": "$9,680 million",
+        "degree": 3
+      },
+      {
+        "entity": "modified retrospective transition method",
+        "degree": 3
+      },
+      {
+        "entity": "$260,174",
+        "degree": 3
+      },
+      {
+        "entity": "$265,595",
+        "degree": 3
+      },
+      {
+        "entity": "$137,781",
+        "degree": 3
+      },
+      {
+        "entity": "$28,622",
+        "degree": 3
+      },
+      {
+        "entity": "$23,724",
+        "degree": 3
+      },
+      {
+        "entity": "wearables, home and accessory",
+        "degree": 3
+      },
+      {
+        "entity": "$30,620",
+        "degree": 3
+      },
+      {
+        "entity": "$53,768",
+        "degree": 3
+      },
+      {
+        "entity": "2020 compared to 2019",
+        "degree": 3
+      },
+      {
+        "entity": "higher net sale of wearables, home and accessories, service and iphone",
+        "degree": 3
+      },
+      {
+        "entity": "(2%)",
+        "degree": 3
+      },
+      {
+        "entity": "property, plant and equipment of $7.3 billion",
+        "degree": 3
+      },
+      {
+        "entity": "noncancelable obligation to acquire capital asset",
+        "degree": 3
+      },
+      {
+        "entity": "income tax",
+        "degree": 3
+      },
+      {
+        "entity": "foreign exchange risk",
+        "degree": 3
+      },
+      {
+        "entity": "foreign exchange forward and option position",
+        "degree": 3
+      },
+      {
+        "entity": "aapl investment strategy",
+        "degree": 3
+      },
+      {
+        "entity": "preservation of capital",
+        "degree": 3
+      },
+      {
+        "entity": "interest rate risk",
+        "degree": 3
+      },
+      {
+        "entity": "2020 form 10-k",
+        "degree": 3
+      },
+      {
+        "entity": "consolidated financial statement",
+        "degree": 3
+      },
+      {
+        "entity": "(584)",
+        "degree": 3
+      },
+      {
+        "entity": "u.s. generally accepted accounting principle",
+        "degree": 3
+      },
+      {
+        "entity": "lease liability",
+        "degree": 3
+      },
+      {
+        "entity": "non-cash investing activity",
+        "degree": 3
+      },
+      {
+        "entity": "$50,224 million",
+        "degree": 3
+      },
+      {
+        "entity": "investment grade",
+        "degree": 3
+      },
+      {
+        "entity": "forward contract",
+        "degree": 3
+      },
+      {
+        "entity": "cash flow hedge",
+        "degree": 3
+      },
+      {
+        "entity": "fair value hedge",
+        "degree": 3
+      },
+      {
+        "entity": "aapl cash flow hedge amount",
+        "degree": 3
+      },
+      {
+        "entity": "oi&e",
+        "degree": 3
+      },
+      {
+        "entity": "aapl option designated a cash flow hedge",
+        "degree": 3
+      },
+      {
+        "entity": "apple inc derivative asset",
+        "degree": 3
+      },
+      {
+        "entity": "apple inc derivative liability",
+        "degree": 3
+      },
+      {
+        "entity": "four year",
+        "degree": 3
+      },
+      {
+        "entity": "917,270",
+        "degree": 3
+      },
+      {
+        "entity": "1,380,819",
+        "degree": 3
+      },
+      {
+        "entity": "french competition authority decision",
+        "degree": 3
+      },
+      {
+        "entity": "location of customer",
+        "degree": 3
+      },
+      {
+        "entity": "net sale to third party",
+        "degree": 3
+      },
+      {
+        "entity": "other income and expense",
+        "degree": 3
+      },
+      {
+        "entity": "jeffrey williams",
+        "degree": 3
+      },
+      {
+        "entity": "thereafter",
+        "degree": 3
+      },
+      {
+        "entity": "october 2020",
+        "degree": 3
+      },
+      {
+        "entity": "various civil litigation matter",
+        "degree": 3
+      },
+      {
+        "entity": "aapl performance management feature",
+        "degree": 3
+      },
+      {
+        "entity": "io update 10.2.1 and 11.2",
+        "degree": 3
+      },
+      {
+        "entity": "performance management feature",
+        "degree": 3
+      },
+      {
+        "entity": "mac computer",
+        "degree": 3
+      },
+      {
+        "entity": "calculation of tax liability",
+        "degree": 3
+      },
+      {
+        "entity": "note 5 to the financial statement",
+        "degree": 3
+      },
+      {
+        "entity": "standard of the pcaob",
+        "degree": 3
+      },
+      {
+        "entity": "u.s. federal security law",
+        "degree": 3
+      },
+      {
+        "entity": "rule and regulation of the u.s. security and exchange commission",
+        "degree": 3
+      },
+      {
+        "entity": "pcaob",
+        "degree": 3
+      },
+      {
+        "entity": "pcaob standard",
+        "degree": 3
+      },
+      {
+        "entity": "overall presentation of the financial statement",
+        "degree": 3
+      },
+      {
+        "entity": "aapl earnings per share",
+        "degree": 3
+      },
+      {
+        "entity": "consolidated statement of operation",
+        "degree": 3
+      },
+      {
+        "entity": "consolidated statement of comprehensive income",
+        "degree": 3
+      },
+      {
+        "entity": "consolidated statement of cash flow",
+        "degree": 3
+      },
+      {
+        "entity": "financial reporting",
+        "degree": 3
+      },
+      {
+        "entity": "chief financial officer",
+        "degree": 3
+      },
+      {
+        "entity": "aapl internal control",
+        "degree": 3
+      },
+      {
+        "entity": "october 29, 2020",
+        "degree": 3
+      },
+      {
+        "entity": "chief executive officer and director",
+        "degree": 3
+      },
+      {
+        "entity": "1.000% note due 2022",
+        "degree": 3
+      },
+      {
+        "entity": "1.625% note due 2026",
+        "degree": 3
+      },
+      {
+        "entity": "common stock",
+        "degree": 3
+      },
+      {
+        "entity": "volatile and competitive market",
+        "degree": 3
+      },
+      {
+        "entity": "economic issue",
+        "degree": 3
+      },
+      {
+        "entity": "business issue",
+        "degree": 3
+      },
+      {
+        "entity": "labor issue",
+        "degree": 3
+      },
+      {
+        "entity": "environmental issue",
+        "degree": 3
+      },
+      {
+        "entity": "political issue",
+        "degree": 3
+      },
+      {
+        "entity": "third party",
+        "degree": 3
+      },
+      {
+        "entity": "covid-19 pandemic measure",
+        "degree": 3
+      },
+      {
+        "entity": "cost of sale and operating expense worldwide",
+        "degree": 3
+      },
+      {
+        "entity": "deferred tax asset",
+        "degree": 3
+      },
+      {
+        "entity": "aapl revenue in rest of asia pacific",
+        "degree": 3
+      },
+      {
+        "entity": "increase in fair value of underlying exposure",
+        "degree": 3
+      },
+      {
+        "entity": "52- or 53-week period",
+        "degree": 3
+      },
+      {
+        "entity": "52 week",
+        "degree": 3
+      },
+      {
+        "entity": "value and relative mixture of stock option and rsus",
+        "degree": 3
+      },
+      {
+        "entity": "coso criterion",
+        "degree": 3
+      },
+      {
+        "entity": "financial statement",
+        "degree": 3
+      },
+      {
+        "entity": "certain relationship and related transaction",
+        "degree": 3
+      },
+      {
+        "entity": "partner locate in asia",
+        "degree": 3
+      },
+      {
+        "entity": "high net sale in first quarter",
+        "degree": 3
+      },
+      {
+        "entity": "during covid-19 pandemic",
+        "degree": 3
+      },
+      {
+        "entity": "cupertino , california",
+        "degree": 3
+      },
+      {
+        "entity": "1.375 % note due 2024",
+        "degree": 3
+      },
+      {
+        "entity": "1.625 % note due 2026",
+        "degree": 3
+      },
+      {
+        "entity": "2.000 % note due 2027",
+        "degree": 3
+      },
+      {
+        "entity": "3.050 % note due 2029",
+        "degree": 3
+      },
+      {
+        "entity": "3.600 % note due 2042",
+        "degree": 3
+      },
+      {
+        "entity": "redesign macbook pro",
+        "degree": 3
+      },
+      {
+        "entity": "apple watch series 7",
+        "degree": 3
+      },
+      {
+        "entity": "digital content",
+        "degree": 3
+      },
+      {
+        "entity": "apple card\u00ae",
+        "degree": 3
+      },
+      {
+        "entity": "apple pay\u00ae",
+        "degree": 3
+      },
+      {
+        "entity": "net sale through indirect distribution channel",
+        "degree": 3
+      },
+      {
+        "entity": "poor financial condition of component supplier",
+        "degree": 3
+      },
+      {
+        "entity": "reduce demand for product and service",
+        "degree": 3
+      },
+      {
+        "entity": "lose sale",
+        "degree": 3
+      },
+      {
+        "entity": "in advance of product announcement and shipment",
+        "degree": 3
+      },
+      {
+        "entity": "increase credit and collectibility risk on trade receivables",
+        "degree": 3
+      },
+      {
+        "entity": "reduce liquidity",
+        "degree": 3
+      },
+      {
+        "entity": "change supplier and restructure business relationship",
+        "degree": 3
+      },
+      {
+        "entity": "significant investment in r & d",
+        "degree": 3
+      },
+      {
+        "entity": "component and product manufacturing and logistical service",
+        "degree": 3
+      },
+      {
+        "entity": "increase cost",
+        "degree": 3
+      },
+      {
+        "entity": "regulatory change",
+        "degree": 3
+      },
+      {
+        "entity": "increase competition",
+        "degree": 3
+      },
+      {
+        "entity": "certain fluctuation in foreign currency exchange rate",
+        "degree": 3
+      },
+      {
+        "entity": "international pricing",
+        "degree": 3
+      },
+      {
+        "entity": "fluctuation in the value of it investment portfolio",
+        "degree": 3
+      },
+      {
+        "entity": "new technology for security solution",
+        "degree": 3
+      },
+      {
+        "entity": "distinctive and inclusive culture",
+        "degree": 3
+      },
+      {
+        "entity": "ransomware and other malicious attack",
+        "degree": 3
+      },
+      {
+        "entity": "global supplier",
+        "degree": 3
+      },
+      {
+        "entity": "insurance coverage for data security risk",
+        "degree": 3
+      },
+      {
+        "entity": "infringement action in court in several u.s. jurisdiction",
+        "degree": 3
+      },
+      {
+        "entity": "prepayment relate to long-term supply agreement",
+        "degree": 3
+      },
+      {
+        "entity": "aapl vendor non-trade receivables",
+        "degree": 3
+      },
+      {
+        "entity": "adverse outcome from tax examination",
+        "degree": 3
+      },
+      {
+        "entity": "tax owe in excess of amount previously accrue",
+        "degree": 3
+      },
+      {
+        "entity": "california \u2019 s unfair competition law",
+        "degree": 3
+      },
+      {
+        "entity": "aapl accelerate share repurchase agreement",
+        "degree": 3
+      },
+      {
+        "entity": "s & p information technology index",
+        "degree": 3
+      },
+      {
+        "entity": "$ 35,190",
+        "degree": 3
+      },
+      {
+        "entity": "$ 31,862",
+        "degree": 3
+      },
+      {
+        "entity": "$ 38,367",
+        "degree": 3
+      },
+      {
+        "entity": "$ 68,425",
+        "degree": 3
+      },
+      {
+        "entity": "33 %",
+        "degree": 3
+      },
+      {
+        "entity": "aapl mac",
+        "degree": 3
+      },
+      {
+        "entity": "aapl ipad",
+        "degree": 3
+      },
+      {
+        "entity": "aapl wearables home and accessory",
+        "degree": 3
+      },
+      {
+        "entity": "aapl net sale in europe",
+        "degree": 3
+      },
+      {
+        "entity": "aapl net sale in great china",
+        "degree": 3
+      },
+      {
+        "entity": "aapl net sale in rest of asia pacific",
+        "degree": 3
+      },
+      {
+        "entity": "6 %",
+        "degree": 3
+      },
+      {
+        "entity": "product-related bundle service",
+        "degree": 3
+      },
+      {
+        "entity": "$ 108,949",
+        "degree": 3
+      },
+      {
+        "entity": "$ 95,249",
+        "degree": 3
+      },
+      {
+        "entity": "$ 57,453",
+        "degree": 3
+      },
+      {
+        "entity": "sensitivity analysis use var model",
+        "degree": 3
+      },
+      {
+        "entity": "for service not yet deliver",
+        "degree": 3
+      },
+      {
+        "entity": "$ 10.2 billion",
+        "degree": 3
+      },
+      {
+        "entity": "2 % in great than three year",
+        "degree": 3
+      },
+      {
+        "entity": "$ 1.5 billion",
+        "degree": 3
+      },
+      {
+        "entity": "right-of-use asset",
+        "degree": 3
+      },
+      {
+        "entity": "september 26 , 2020",
+        "degree": 3
+      },
+      {
+        "entity": "$ 2.8 billion",
+        "degree": 3
+      },
+      {
+        "entity": "$ 9,680",
+        "degree": 3
+      },
+      {
+        "entity": "deirdre o \u2019 brien",
+        "degree": 3
+      },
+      {
+        "entity": "aapl 401 ( k ) plan",
+        "degree": 3
+      },
+      {
+        "entity": "legal matter resolve against the company",
+        "degree": 3
+      },
+      {
+        "entity": "geographic basis",
+        "degree": 3
+      },
+      {
+        "entity": "net sale and operate income",
+        "degree": 3
+      },
+      {
+        "entity": "significant estimate make by management",
+        "degree": 3
+      },
+      {
+        "entity": "many state and foreign jurisdiction",
+        "degree": 3
+      },
+      {
+        "entity": "more likely than not to be sustain",
+        "degree": 3
+      },
+      {
+        "entity": "u.s. generally accept accounting principle ( gaap )",
+        "degree": 3
+      },
+      {
+        "entity": "the bank of new york mellon trust company , n.a .",
+        "degree": 3
+      },
+      {
+        "entity": "2.000 % note due 2020",
+        "degree": 3
+      },
+      {
+        "entity": "0.550 % note due 2025",
+        "degree": 3
+      },
+      {
+        "entity": "1.25 % note due 2030",
+        "degree": 3
+      },
+      {
+        "entity": "2.400 % note due 2050",
+        "degree": 3
+      },
+      {
+        "entity": "2.550 % note due 2060",
+        "degree": 3
+      },
+      {
+        "entity": "0.700 % note due 2026",
+        "degree": 3
+      },
+      {
+        "entity": "1.200 % note due 2028",
+        "degree": 3
+      },
+      {
+        "entity": "1.650 % note due 2031",
+        "degree": 3
+      },
+      {
+        "entity": "2.375 % note due 2041",
+        "degree": 3
+      },
+      {
+        "entity": "2.650 % note due 2051",
+        "degree": 3
+      },
+      {
+        "entity": "2.800 % note due 2061",
+        "degree": 3
+      },
+      {
+        "entity": "imac",
+        "degree": 3
+      },
+      {
+        "entity": "mac studio",
+        "degree": 3
+      },
+      {
+        "entity": "airpods",
+        "degree": 3
+      },
+      {
+        "entity": "global and regional economic condition",
+        "degree": 3
+      },
+      {
+        "entity": "long-lived asset",
+        "degree": 3
+      },
+      {
+        "entity": "apple inc product",
+        "degree": 3
+      },
+      {
+        "entity": "business model provide content for free",
+        "degree": 3
+      },
+      {
+        "entity": "thousand of application around the world",
+        "degree": 3
+      },
+      {
+        "entity": "large portfolio of issue and register intellectual property right",
+        "degree": 3
+      },
+      {
+        "entity": "aapl global supply chain",
+        "degree": 3
+      },
+      {
+        "entity": "major public health issue",
+        "degree": 3
+      },
+      {
+        "entity": "india",
+        "degree": 3
+      },
+      {
+        "entity": "south korea",
+        "degree": 3
+      },
+      {
+        "entity": "taiwan",
+        "degree": 3
+      },
+      {
+        "entity": "vietnam",
+        "degree": 3
+      },
+      {
+        "entity": "new and upgraded product and service",
+        "degree": 3
+      },
+      {
+        "entity": "production ramp-up issue",
+        "degree": 3
+      },
+      {
+        "entity": "open market and privately negotiate purchase",
+        "degree": 3
+      },
+      {
+        "entity": "fail to obtain required regulatory approval",
+        "degree": 3
+      },
+      {
+        "entity": "$ 394,328 million",
+        "degree": 3
+      },
+      {
+        "entity": "$ 78,129 million from service",
+        "degree": 3
+      },
+      {
+        "entity": "$ 26,251 million",
+        "degree": 3
+      },
+      {
+        "entity": "$ 25,094 million",
+        "degree": 3
+      },
+      {
+        "entity": "$ 22.0 billion",
+        "degree": 3
+      },
+      {
+        "entity": "u.s. generally accept accounting principle",
+        "degree": 3
+      },
+      {
+        "entity": "$ 4.1 billion",
+        "degree": 3
+      },
+      {
+        "entity": "aapl performance obligation",
+        "degree": 3
+      },
+      {
+        "entity": "$ 6.15",
+        "degree": 3
+      },
+      {
+        "entity": "$ 6.11",
+        "degree": 3
+      },
+      {
+        "entity": "consolidated balance sheet a of september 24 , 2022 and september 25 , 2021",
+        "degree": 3
+      },
+      {
+        "entity": "aapl operate income",
+        "degree": 3
+      },
+      {
+        "entity": "13 %",
+        "degree": 3
+      },
+      {
+        "entity": "three vendor",
+        "degree": 3
+      },
+      {
+        "entity": "aapl foreign provision for income tax",
+        "degree": 3
+      },
+      {
+        "entity": "15,943,425",
+        "degree": 3
+      },
+      {
+        "entity": "$ 10.8 billion",
+        "degree": 3
+      },
+      {
+        "entity": "$ 6.4 billion",
+        "degree": 3
+      },
+      {
+        "entity": "macroeconomic condition",
+        "degree": 3
+      },
+      {
+        "entity": "geopolitical tension",
+        "degree": 3
+      },
+      {
+        "entity": "conflict",
+        "degree": 3
+      },
+      {
+        "entity": "infringement action",
+        "degree": 3
+      },
+      {
+        "entity": "cybersecurity-related risk",
+        "degree": 3
+      },
+      {
+        "entity": "dma",
+        "degree": 3
+      },
+      {
+        "entity": "california district court",
+        "degree": 3
+      },
+      {
+        "entity": "$ 89,074",
+        "degree": 3
+      },
+      {
+        "entity": "$ 110 billion",
+        "degree": 3
+      },
+      {
+        "entity": "$ 20.9 billion",
+        "degree": 3
+      },
+      {
+        "entity": "may 2 , 2024",
+        "degree": 3
+      },
+      {
+        "entity": "may 2023",
+        "degree": 3
+      },
+      {
+        "entity": "3 %",
+        "degree": 3
+      },
+      {
+        "entity": "$ 57,467",
+        "degree": 3
+      },
+      {
+        "entity": "$ 29,749 million",
+        "degree": 3
+      },
+      {
+        "entity": "asu 2023-07",
+        "degree": 3
+      },
+      {
+        "entity": "$ 93,736 million",
+        "degree": 3
+      },
+      {
+        "entity": "$ 98,016",
+        "degree": 3
+      },
+      {
+        "entity": "$ 96,652",
+        "degree": 3
+      },
+      {
+        "entity": "$ 56,950",
+        "degree": 3
+      },
+      {
+        "entity": "$ 15.8 billion",
+        "degree": 3
+      },
+      {
+        "entity": "a of september 28 , 2024",
+        "degree": 3
+      },
+      {
+        "entity": "$ 66,952",
+        "degree": 3
+      },
+      {
+        "entity": "$ 27,082",
+        "degree": 3
+      },
+      {
+        "entity": "$ 12,454",
+        "degree": 3
+      },
+      {
+        "entity": "$ 13,062",
+        "degree": 3
+      },
+      {
+        "entity": "deterioration of compliance with policy or procedure",
+        "degree": 3
+      },
+      {
+        "entity": "aapl foreign pretax earnings",
+        "degree": 3
+      },
+      {
+        "entity": "66,097",
+        "degree": 3
+      },
+      {
+        "entity": "insider trading policy",
+        "degree": 3
+      },
+      {
+        "entity": "wanda austin",
+        "degree": 3
+      },
+      {
+        "entity": "deirdre o \u2019 brien trading plan",
+        "degree": 3
+      },
+      {
+        "entity": "december 31 , 2026",
+        "degree": 3
+      },
+      {
+        "entity": "cybersecurity risk",
+        "degree": 3
+      },
+      {
+        "entity": "for product-related bundle service",
+        "degree": 3
+      },
+      {
+        "entity": "aapl control system",
+        "degree": 3
+      },
+      {
+        "entity": "2.000% note due 2027",
+        "degree": 2
+      },
+      {
+        "entity": "1.375% note due 2029",
+        "degree": 2
+      },
+      {
+        "entity": "3.050% note due 2029",
+        "degree": 2
+      },
+      {
+        "entity": "0.500% note due 2031",
+        "degree": 2
+      },
+      {
+        "entity": "3.600% note due 2042",
+        "degree": 2
+      },
+      {
+        "entity": "$1,070,633,000,000",
+        "degree": 2
+      },
+      {
+        "entity": "no",
+        "degree": 2
+      },
+      {
+        "entity": "within 120 day after the end of the fiscal year",
+        "degree": 2
+      },
+      {
+        "entity": "unresolved staff comment",
+        "degree": 2
+      },
+      {
+        "entity": "legal proceeding",
+        "degree": 2
+      },
+      {
+        "entity": "quantitative and qualitative disclosure about market risk",
+        "degree": 2
+      },
+      {
+        "entity": "change in and disagreement with accountant on accounting and financial disclosure",
+        "degree": 2
+      },
+      {
+        "entity": "revise or update forward-looking statement",
+        "degree": 2
+      },
+      {
+        "entity": "smartphones",
+        "degree": 2
+      },
+      {
+        "entity": "personal computer",
+        "degree": 2
+      },
+      {
+        "entity": "tablet",
+        "degree": 2
+      },
+      {
+        "entity": "accessory",
+        "degree": 2
+      },
+      {
+        "entity": "related service",
+        "degree": 2
+      },
+      {
+        "entity": "california",
+        "degree": 2
+      },
+      {
+        "entity": "substantial competition in smartphones market",
+        "degree": 2
+      },
+      {
+        "entity": "smartphones market",
+        "degree": 2
+      },
+      {
+        "entity": "personal computer market",
+        "degree": 2
+      },
+      {
+        "entity": "tablet market",
+        "degree": 2
+      },
+      {
+        "entity": "competitor with broader product line",
+        "degree": 2
+      },
+      {
+        "entity": "competitor with larger installed base of active device",
+        "degree": 2
+      },
+      {
+        "entity": "intense competition due to price cut",
+        "degree": 2
+      },
+      {
+        "entity": "competitor providing product at little or no profit",
+        "degree": 2
+      },
+      {
+        "entity": "business model providing content for free",
+        "degree": 2
+      },
+      {
+        "entity": "a competitor imitate product feature",
+        "degree": 2
+      },
+      {
+        "entity": "partner located in asia",
+        "degree": 2
+      },
+      {
+        "entity": "new technology",
+        "degree": 2
+      },
+      {
+        "entity": "large portfolio of issued patent",
+        "degree": 2
+      },
+      {
+        "entity": "ipad pro",
+        "degree": 2
+      },
+      {
+        "entity": "airpods pro",
+        "degree": 2
+      },
+      {
+        "entity": "apple watch",
+        "degree": 2
+      },
+      {
+        "entity": "apple technical support",
+        "degree": 2
+      },
+      {
+        "entity": "directly to consumer",
+        "degree": 2
+      },
+      {
+        "entity": "online store",
+        "degree": 2
+      },
+      {
+        "entity": "frequent introduction of new product and service",
+        "degree": 2
+      },
+      {
+        "entity": "short product life cycle",
+        "degree": 2
+      },
+      {
+        "entity": "rapid adoption of technological advancement by competitor",
+        "degree": 2
+      },
+      {
+        "entity": "price sensitivity on the part of consumer and business",
+        "degree": 2
+      },
+      {
+        "entity": "entire solution for it product",
+        "degree": 2
+      },
+      {
+        "entity": "consumer anticipation of product introduction",
+        "degree": 2
+      },
+      {
+        "entity": "security and exchange commission",
+        "degree": 2
+      },
+      {
+        "entity": "recommendation and requirement of relevant authority",
+        "degree": 2
+      },
+      {
+        "entity": "aapl international operation",
+        "degree": 2
+      },
+      {
+        "entity": "slower growth or recession",
+        "degree": 2
+      },
+      {
+        "entity": "new or increased tariff",
+        "degree": 2
+      },
+      {
+        "entity": "change to fiscal and monetary policy",
+        "degree": 2
+      },
+      {
+        "entity": "tighter credit",
+        "degree": 2
+      },
+      {
+        "entity": "higher interest rate",
+        "degree": 2
+      },
+      {
+        "entity": "high unemployment",
+        "degree": 2
+      },
+      {
+        "entity": "change to fuel and other energy cost",
+        "degree": 2
+      },
+      {
+        "entity": "limitation on ability to issue new debt",
+        "degree": 2
+      },
+      {
+        "entity": "decline in fair value of financial instrument",
+        "degree": 2
+      },
+      {
+        "entity": "competition from competitor",
+        "degree": 2
+      },
+      {
+        "entity": "market with little to no growth",
+        "degree": 2
+      },
+      {
+        "entity": "intensifying competition",
+        "degree": 2
+      },
+      {
+        "entity": "company with significant resource and experience",
+        "degree": 2
+      },
+      {
+        "entity": "performance of carriers, wholesalers, retailer and other resellers",
+        "degree": 2
+      },
+      {
+        "entity": "purchase commitment cancellation risk",
+        "degree": 2
+      },
+      {
+        "entity": "long-lived asset for impairment",
+        "degree": 2
+      },
+      {
+        "entity": "product announcement and shipment",
+        "degree": 2
+      },
+      {
+        "entity": "typically for period up to 150 day",
+        "degree": 2
+      }
+    ],
+    "isolated_entities": 0,
+    "relationship_diversity": 6.54054054054054
+  },
+  "overall_quality": {
+    "graph_structure": 0.7,
+    "extraction_efficiency": 0.9124596513879923,
+    "financial_domain": 0.5635897969807392,
+    "consistency": 0.875,
+    "overall": 0.7471918519412198
+  }
+}

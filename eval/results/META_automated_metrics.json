@@ -1,0 +1,2437 @@
+{
+  "company": "META",
+  "timestamp": "2025-08-13T02:18:20.608555",
+  "data_availability": {
+    "has_triples": true,
+    "has_chunks": true,
+    "has_graph": true
+  },
+  "graph_structure": {
+    "nodes": 5760,
+    "edges": 6758,
+    "density": 0.00040745403330053444,
+    "connected_components": 65,
+    "largest_component_size": 5570,
+    "largest_component_ratio": 0.9670138888888888,
+    "avg_degree": 2.3465277777777778,
+    "max_degree": 5802,
+    "min_degree": 1,
+    "degree_std": 76.45658483459395,
+    "avg_clustering": 0.025982589702159792,
+    "diameter": 9,
+    "avg_shortest_path": 2.239066607821639
+  },
+  "extraction_efficiency": {
+    "total_triples": 6758,
+    "total_chunks": 866,
+    "triples_per_chunk": 7.803695150115473,
+    "chunks_with_triples": 435,
+    "chunk_coverage_ratio": 0.5023094688221709,
+    "avg_triples_per_active_chunk": 15.535632183908046,
+    "max_triples_per_chunk": 44,
+    "min_triples_per_chunk": 4
+  },
+  "entity_relation": {
+    "unique_entities": 5760,
+    "unique_subjects": 284,
+    "unique_objects": 5623,
+    "unique_predicates": 1453,
+    "avg_entity_frequency": 2.3465277777777778,
+    "max_entity_frequency": 5802,
+    "entities_appearing_once": 4836,
+    "entity_reuse_ratio": 0.16041666666666665,
+    "predicate_distribution": {
+      "faces_risk_from": 1357,
+      "incurred_expense": 510,
+      "subject_to_regulation": 382,
+      "has_asset": 332,
+      "reported_income": 240,
+      "has_liability": 235,
+      "reports_metric": 171,
+      "generated_revenue": 151,
+      "depends_on": 108,
+      "develops_product": 83
+    },
+    "top_entities": {
+      "meta": 5802,
+      "meta platform inc": 121,
+      "meta platform ireland": 27,
+      "mark zuckerberg": 26,
+      "meta class a common stock": 23,
+      "cost of revenue": 22,
+      "meta non-marketable equity security": 19,
+      "meta ai initiative": 18,
+      "february 1 , 2024": 17,
+      "meta advertising revenue": 16
+    }
+  },
+  "financial_domain": {
+    "financial_concept_coverage": {
+      "revenue": 778,
+      "expense": 755,
+      "asset": 664,
+      "liability": 389,
+      "risk": 1474,
+      "geography": 200,
+      "products": 571,
+      "metrics": 485
+    },
+    "total_financial_triples": 5316,
+    "financial_coverage_ratio": 0.7866232613199171,
+    "numerical_triples": 691,
+    "numerical_data_ratio": 0.10224918614974844,
+    "temporal_triples": 659,
+    "temporal_coverage_ratio": 0.09751405741343593
+  },
+  "consistency": {
+    "potential_entity_duplicates": 454371,
+    "entity_consistency_score": 0.0,
+    "predicate_variations": 1393,
+    "predicate_consistency_score": 0.04129387474191326
+  },
+  "temporal_analysis": {
+    "temporal_entities": 19,
+    "temporal_patterns": {
+      "years": 650,
+      "months": 357,
+      "quarters": 38,
+      "fiscal_years": 8
+    },
+    "time_coverage": {},
+    "temporal_consistency": 0.532258064516129,
+    "time_series_completeness": 0.0
+  },
+  "semantic_coherence": {
+    "predicate_diversity": 0.6651059555540428,
+    "semantic_clusters": 563,
+    "relationship_coherence": 1.0,
+    "entity_context_richness": 0.04461805555555556,
+    "domain_specificity": 0.02118362497734641
+  },
+  "information_density": {
+    "avg_triple_complexity": 5.010308769853009,
+    "information_per_chunk": 7.803695150115473,
+    "entity_specificity": 0.0,
+    "numerical_precision": 0.10195324060372891,
+    "contextual_completeness": 0.8040840485350695
+  },
+  "cross_reference_quality": {
+    "entity_connectivity": 1.0,
+    "cross_reference_density": 0.0003611195520055565,
+    "hub_entities": [
+      {
+        "entity": "meta",
+        "degree": 5802
+      },
+      {
+        "entity": "meta platform inc",
+        "degree": 121
+      },
+      {
+        "entity": "meta platform ireland",
+        "degree": 27
+      },
+      {
+        "entity": "mark zuckerberg",
+        "degree": 26
+      },
+      {
+        "entity": "meta class a common stock",
+        "degree": 23
+      },
+      {
+        "entity": "cost of revenue",
+        "degree": 22
+      },
+      {
+        "entity": "meta non-marketable equity security",
+        "degree": 19
+      },
+      {
+        "entity": "meta ai initiative",
+        "degree": 18
+      },
+      {
+        "entity": "february 1 , 2024",
+        "degree": 17
+      },
+      {
+        "entity": "meta advertising revenue",
+        "degree": 16
+      },
+      {
+        "entity": "non-marketable equity security in privately-held company",
+        "degree": 16
+      },
+      {
+        "entity": "trading plan",
+        "degree": 15
+      },
+      {
+        "entity": "december 31 , 2023",
+        "degree": 14
+      },
+      {
+        "entity": "january 29 , 2025",
+        "degree": 13
+      },
+      {
+        "entity": "gdpr",
+        "degree": 12
+      },
+      {
+        "entity": "u.s. district court for the northern district of california",
+        "degree": 12
+      },
+      {
+        "entity": "internal control over financial reporting",
+        "degree": 12
+      },
+      {
+        "entity": "susan li",
+        "degree": 12
+      },
+      {
+        "entity": "director",
+        "degree": 12
+      },
+      {
+        "entity": "instagram",
+        "degree": 11
+      },
+      {
+        "entity": "meta reputation",
+        "degree": 11
+      },
+      {
+        "entity": "multiple putative class action and derivative action",
+        "degree": 10
+      },
+      {
+        "entity": "reality lab revenue",
+        "degree": 10
+      },
+      {
+        "entity": "meta revenue generation",
+        "degree": 10
+      },
+      {
+        "entity": "facebook",
+        "degree": 9
+      },
+      {
+        "entity": "whatsapp",
+        "degree": 9
+      },
+      {
+        "entity": "third party",
+        "degree": 9
+      },
+      {
+        "entity": "meta infrastructure expansion",
+        "degree": 9
+      },
+      {
+        "entity": "multiple putative class action suit",
+        "degree": 9
+      },
+      {
+        "entity": "ftc administrative proceeding",
+        "degree": 9
+      },
+      {
+        "entity": "ernst & young llp",
+        "degree": 9
+      },
+      {
+        "entity": "meta lawsuit",
+        "degree": 9
+      },
+      {
+        "entity": "unfavorable outcome from law and regulation",
+        "degree": 9
+      },
+      {
+        "entity": "error , bug , vulnerability",
+        "degree": 9
+      },
+      {
+        "entity": "employee compensation",
+        "degree": 9
+      },
+      {
+        "entity": "european union",
+        "degree": 8
+      },
+      {
+        "entity": "advertising revenue",
+        "degree": 8
+      },
+      {
+        "entity": "mr. zuckerberg",
+        "degree": 8
+      },
+      {
+        "entity": "audit & risk oversight committee",
+        "degree": 8
+      },
+      {
+        "entity": "breach of fiduciary duty",
+        "degree": 8
+      },
+      {
+        "entity": "property and equipment",
+        "degree": 8
+      },
+      {
+        "entity": "meta severance liability",
+        "degree": 8
+      },
+      {
+        "entity": "messenger",
+        "degree": 7
+      },
+      {
+        "entity": "violate account",
+        "degree": 7
+      },
+      {
+        "entity": "false account",
+        "degree": 7
+      },
+      {
+        "entity": "legislative and regulatory development",
+        "degree": 7
+      },
+      {
+        "entity": "reality lab",
+        "degree": 7
+      },
+      {
+        "entity": "guy rosen",
+        "degree": 7
+      },
+      {
+        "entity": "meta share repurchase",
+        "degree": 7
+      },
+      {
+        "entity": "content cost",
+        "degree": 7
+      },
+      {
+        "entity": "other revenue",
+        "degree": 7
+      },
+      {
+        "entity": "true",
+        "degree": 7
+      },
+      {
+        "entity": "december 31 , 2024",
+        "degree": 7
+      },
+      {
+        "entity": "idpc",
+        "degree": 6
+      },
+      {
+        "entity": "california consumer privacy act",
+        "degree": 6
+      },
+      {
+        "entity": "consumer hardware product",
+        "degree": 6
+      },
+      {
+        "entity": "user engagement",
+        "degree": 6
+      },
+      {
+        "entity": "2023",
+        "degree": 6
+      },
+      {
+        "entity": "change to taxation",
+        "degree": 6
+      },
+      {
+        "entity": "meta privacy program",
+        "degree": 6
+      },
+      {
+        "entity": "meta compliance effort",
+        "degree": 6
+      },
+      {
+        "entity": "meta payment functionality",
+        "degree": 6
+      },
+      {
+        "entity": "board of director",
+        "degree": 6
+      },
+      {
+        "entity": "ftc",
+        "degree": 6
+      },
+      {
+        "entity": "unspecified damage and injunctive relief",
+        "degree": 6
+      },
+      {
+        "entity": "long-term debt",
+        "degree": 6
+      },
+      {
+        "entity": "meta cash dividend program",
+        "degree": 6
+      },
+      {
+        "entity": "december 31 , 2022",
+        "degree": 6
+      },
+      {
+        "entity": "rl inventory cost",
+        "degree": 6
+      },
+      {
+        "entity": "meta reality labs revenue",
+        "degree": 6
+      },
+      {
+        "entity": "finite-lived intangible asset",
+        "degree": 6
+      },
+      {
+        "entity": "2012 equity incentive plan",
+        "degree": 6
+      },
+      {
+        "entity": "ray-ban meta ai glass",
+        "degree": 6
+      },
+      {
+        "entity": "class a common stock",
+        "degree": 5
+      },
+      {
+        "entity": "yes",
+        "degree": 5
+      },
+      {
+        "entity": "meta family metric",
+        "degree": 5
+      },
+      {
+        "entity": "march 2024",
+        "degree": 5
+      },
+      {
+        "entity": "meta horizon world",
+        "degree": 5
+      },
+      {
+        "entity": "ray-ban meta smart glass",
+        "degree": 5
+      },
+      {
+        "entity": "united state",
+        "degree": 5
+      },
+      {
+        "entity": "dma",
+        "degree": 5
+      },
+      {
+        "entity": "covid-19 pandemic",
+        "degree": 5
+      },
+      {
+        "entity": "change to user data practice",
+        "degree": 5
+      },
+      {
+        "entity": "reel",
+        "degree": 5
+      },
+      {
+        "entity": "technical infrastructure",
+        "degree": 5
+      },
+      {
+        "entity": "breach and attack",
+        "degree": 5
+      },
+      {
+        "entity": "management",
+        "degree": 5
+      },
+      {
+        "entity": "meta revenue",
+        "degree": 5
+      },
+      {
+        "entity": "texas v. meta platform , inc .",
+        "degree": 5
+      },
+      {
+        "entity": "unspecified damage",
+        "degree": 5
+      },
+      {
+        "entity": "dz reserve v. facebook , inc .",
+        "degree": 5
+      },
+      {
+        "entity": "impairment_testing",
+        "degree": 5
+      },
+      {
+        "entity": "consolidated financial statement",
+        "degree": 5
+      },
+      {
+        "entity": "meta other revenue",
+        "degree": 5
+      },
+      {
+        "entity": "cash equivalent",
+        "degree": 5
+      },
+      {
+        "entity": "meta cash equivalent",
+        "degree": 5
+      },
+      {
+        "entity": "level 1 or level 2 of the fair value hierarchy",
+        "degree": 5
+      },
+      {
+        "entity": "leasehold improvement",
+        "degree": 5
+      },
+      {
+        "entity": "u.s. government agency security",
+        "degree": 5
+      },
+      {
+        "entity": "corporate debt security",
+        "degree": 5
+      },
+      {
+        "entity": "metaverse and wearable effort",
+        "degree": 5
+      },
+      {
+        "entity": "final decision by idpc",
+        "degree": 5
+      },
+      {
+        "entity": "meta share repurchase program",
+        "degree": 5
+      },
+      {
+        "entity": "january 2025",
+        "degree": 5
+      },
+      {
+        "entity": "meta payment product",
+        "degree": 5
+      },
+      {
+        "entity": "total impairment loss",
+        "degree": 5
+      },
+      {
+        "entity": "meta note",
+        "degree": 5
+      },
+      {
+        "entity": "menlo park , california",
+        "degree": 4
+      },
+      {
+        "entity": "delaware",
+        "degree": 4
+      },
+      {
+        "entity": "family metric",
+        "degree": 4
+      },
+      {
+        "entity": "subscription for no ad alternative",
+        "degree": 4
+      },
+      {
+        "entity": "cybersecurity threat",
+        "degree": 4
+      },
+      {
+        "entity": "improper use of ai technology by third party",
+        "degree": 4
+      },
+      {
+        "entity": "increase operating cost",
+        "degree": 4
+      },
+      {
+        "entity": "misuse of certain data by a developer",
+        "degree": 4
+      },
+      {
+        "entity": "business and financial result",
+        "degree": 4
+      },
+      {
+        "entity": "user survey data",
+        "degree": 4
+      },
+      {
+        "entity": "data center",
+        "degree": 4
+      },
+      {
+        "entity": "supplier and business partner",
+        "degree": 4
+      },
+      {
+        "entity": "effective tax rate",
+        "degree": 4
+      },
+      {
+        "entity": "november 2023",
+        "degree": 4
+      },
+      {
+        "entity": "europe",
+        "degree": 4
+      },
+      {
+        "entity": "ftc inquiry",
+        "degree": 4
+      },
+      {
+        "entity": "u.s. state privacy law",
+        "degree": 4
+      },
+      {
+        "entity": "european audiovisual medium service directive",
+        "degree": 4
+      },
+      {
+        "entity": "government inquiry and investigation",
+        "degree": 4
+      },
+      {
+        "entity": "in accordance with u.s. gaap",
+        "degree": 4
+      },
+      {
+        "entity": "february 22 , 2024",
+        "degree": 4
+      },
+      {
+        "entity": "3.19 billion",
+        "degree": 4
+      },
+      {
+        "entity": "reduce marketer spending",
+        "degree": 4
+      },
+      {
+        "entity": "limitation on ad targeting and measurement tool",
+        "degree": 4
+      },
+      {
+        "entity": "meta lawsuit settlement",
+        "degree": 4
+      },
+      {
+        "entity": "irish data protection commission",
+        "degree": 4
+      },
+      {
+        "entity": "fine and penalty",
+        "degree": 4
+      },
+      {
+        "entity": "number of ad we be able to show",
+        "degree": 4
+      },
+      {
+        "entity": "8 %",
+        "degree": 4
+      },
+      {
+        "entity": "$ 8,330",
+        "degree": 4
+      },
+      {
+        "entity": "net fee from developer use payment infrastructure",
+        "degree": 4
+      },
+      {
+        "entity": "loss contingency",
+        "degree": 4
+      },
+      {
+        "entity": "long-lived asset",
+        "degree": 4
+      },
+      {
+        "entity": "partner arrangement cost",
+        "degree": 4
+      },
+      {
+        "entity": "marketable security",
+        "degree": 4
+      },
+      {
+        "entity": "meta property and equipment",
+        "degree": 4
+      },
+      {
+        "entity": "finance lease right-of-use asset",
+        "degree": 4
+      },
+      {
+        "entity": "building",
+        "degree": 4
+      },
+      {
+        "entity": "meta marketable security",
+        "degree": 4
+      },
+      {
+        "entity": "texas lawsuit",
+        "degree": 4
+      },
+      {
+        "entity": "peggy alford",
+        "degree": 4
+      },
+      {
+        "entity": "u.s. court of appeal for the ninth circuit",
+        "degree": 4
+      },
+      {
+        "entity": "kadrey , et al . v. meta platform , inc .",
+        "degree": 4
+      },
+      {
+        "entity": "brazil",
+        "degree": 4
+      },
+      {
+        "entity": "2024",
+        "degree": 4
+      },
+      {
+        "entity": "percentage of dap consist solely of violate account",
+        "degree": 4
+      },
+      {
+        "entity": "virtual , augment , and mixed reality device",
+        "degree": 4
+      },
+      {
+        "entity": "march 2025",
+        "degree": 4
+      },
+      {
+        "entity": "effective operation with mobile operate system",
+        "degree": 4
+      },
+      {
+        "entity": "investigation by european commission",
+        "degree": 4
+      },
+      {
+        "entity": "meta free-of-charge service",
+        "degree": 4
+      },
+      {
+        "entity": "meta long-term debt",
+        "degree": 4
+      },
+      {
+        "entity": "audit",
+        "degree": 4
+      },
+      {
+        "entity": "interest expense",
+        "degree": 4
+      },
+      {
+        "entity": "foa",
+        "degree": 4
+      },
+      {
+        "entity": "john elkann",
+        "degree": 4
+      },
+      {
+        "entity": "annual report on form 10-k",
+        "degree": 3
+      },
+      {
+        "entity": "forward-looking statement",
+        "degree": 3
+      },
+      {
+        "entity": "personal computer",
+        "degree": 3
+      },
+      {
+        "entity": "dap",
+        "degree": 3
+      },
+      {
+        "entity": "calculate metric",
+        "degree": 3
+      },
+      {
+        "entity": "legal basis for behavioral advertising",
+        "degree": 3
+      },
+      {
+        "entity": "increase compliance cost",
+        "degree": 3
+      },
+      {
+        "entity": "significant penalty for non-compliance",
+        "degree": 3
+      },
+      {
+        "entity": "map",
+        "degree": 3
+      },
+      {
+        "entity": "duplicate account",
+        "degree": 3
+      },
+      {
+        "entity": "wearable",
+        "degree": 3
+      },
+      {
+        "entity": "ai",
+        "degree": 3
+      },
+      {
+        "entity": "meta ai",
+        "degree": 3
+      },
+      {
+        "entity": "advertising tool",
+        "degree": 3
+      },
+      {
+        "entity": "availability of component",
+        "degree": 3
+      },
+      {
+        "entity": "network capacity",
+        "degree": 3
+      },
+      {
+        "entity": "intellectual property",
+        "degree": 3
+      },
+      {
+        "entity": "administrative fine of eur \u20ac1.2 billion",
+        "degree": 3
+      },
+      {
+        "entity": "executive order on enhance safeguard for united state signal intelligence activity",
+        "degree": 3
+      },
+      {
+        "entity": "eu-u.s. data privacy framework",
+        "degree": 3
+      },
+      {
+        "entity": "california privacy right act",
+        "degree": 3
+      },
+      {
+        "entity": "eprivacy directive",
+        "degree": 3
+      },
+      {
+        "entity": "gdpr compliance",
+        "degree": 3
+      },
+      {
+        "entity": "end-to-end encryption",
+        "degree": 3
+      },
+      {
+        "entity": "governmental or regulatory scrutiny",
+        "degree": 3
+      },
+      {
+        "entity": "financial performance",
+        "degree": 3
+      },
+      {
+        "entity": "ability to deliver ad impression",
+        "degree": 3
+      },
+      {
+        "entity": "user data practice",
+        "degree": 3
+      },
+      {
+        "entity": "generative ai",
+        "degree": 3
+      },
+      {
+        "entity": "intellectual property infringement",
+        "degree": 3
+      },
+      {
+        "entity": "financial result",
+        "degree": 3
+      },
+      {
+        "entity": "application integrate with product",
+        "degree": 3
+      },
+      {
+        "entity": "settlement , judgment , fine , or other monetary penalty",
+        "degree": 3
+      },
+      {
+        "entity": "third-party equipment and component",
+        "degree": 3
+      },
+      {
+        "entity": "giphy",
+        "degree": 3
+      },
+      {
+        "entity": "disclosure of earnings result for the fourth quarter of 2021",
+        "degree": 3
+      },
+      {
+        "entity": "european commission investigation",
+        "degree": 3
+      },
+      {
+        "entity": "tax effect from share-based compensation",
+        "degree": 3
+      },
+      {
+        "entity": "stock price",
+        "degree": 3
+      },
+      {
+        "entity": "change of control , merger , consolidation , or sale of asset",
+        "degree": 3
+      },
+      {
+        "entity": "share repurchase program",
+        "degree": 3
+      },
+      {
+        "entity": "national security legislation in hong kong",
+        "degree": 3
+      },
+      {
+        "entity": "loss of revenue",
+        "degree": 3
+      },
+      {
+        "entity": "costly compliance effort",
+        "degree": 3
+      },
+      {
+        "entity": "substantial fine and cost",
+        "degree": 3
+      },
+      {
+        "entity": "misuse of user data",
+        "degree": 3
+      },
+      {
+        "entity": "dual class common stock structure",
+        "degree": 3
+      },
+      {
+        "entity": "information security program",
+        "degree": 3
+      },
+      {
+        "entity": "privacy and data use",
+        "degree": 3
+      },
+      {
+        "entity": "comprehensive privacy program",
+        "degree": 3
+      },
+      {
+        "entity": "cybersecurity program",
+        "degree": 3
+      },
+      {
+        "entity": "ciso",
+        "degree": 3
+      },
+      {
+        "entity": "augment , mixed and virtual reality related consumer hardware , software , and content",
+        "degree": 3
+      },
+      {
+        "entity": "$ 14.87",
+        "degree": 3
+      },
+      {
+        "entity": "$ 0.50 per share",
+        "degree": 3
+      },
+      {
+        "entity": "march 26 , 2024",
+        "degree": 3
+      },
+      {
+        "entity": "family daily active people",
+        "degree": 3
+      },
+      {
+        "entity": "family monthly active people",
+        "degree": 3
+      },
+      {
+        "entity": "litigation and government inquiry",
+        "degree": 3
+      },
+      {
+        "entity": "october 10 , 2023",
+        "degree": 3
+      },
+      {
+        "entity": "in re facebook inc. derivative litigation",
+        "degree": 3
+      },
+      {
+        "entity": "bring processing operation into compliance with chapter v gdpr",
+        "degree": 3
+      },
+      {
+        "entity": "texas deceptive trade practices-consumer protection act",
+        "degree": 3
+      },
+      {
+        "entity": "united kingdom",
+        "degree": 3
+      },
+      {
+        "entity": "klein et al. , v. meta platform , inc .",
+        "degree": 3
+      },
+      {
+        "entity": "european union competition rule",
+        "degree": 3
+      },
+      {
+        "entity": "european commission statement of objection",
+        "degree": 3
+      },
+      {
+        "entity": "security law",
+        "degree": 3
+      },
+      {
+        "entity": "litigation allege social medium addiction",
+        "degree": 3
+      },
+      {
+        "entity": "u.s. district court for the southern district of new york",
+        "degree": 3
+      },
+      {
+        "entity": "injunctive relief",
+        "degree": 3
+      },
+      {
+        "entity": "$ 34,246",
+        "degree": 3
+      },
+      {
+        "entity": "january 2017",
+        "degree": 3
+      },
+      {
+        "entity": "security act of 1933",
+        "degree": 3
+      },
+      {
+        "entity": "user growth and engagement",
+        "degree": 3
+      },
+      {
+        "entity": "russia",
+        "degree": 3
+      },
+      {
+        "entity": "whatsapp business platform",
+        "degree": 3
+      },
+      {
+        "entity": "$ 5,619",
+        "degree": 3
+      },
+      {
+        "entity": "$ 24,495",
+        "degree": 3
+      },
+      {
+        "entity": "$ 19,500",
+        "degree": 3
+      },
+      {
+        "entity": "whatsapp business platform revenue",
+        "degree": 3
+      },
+      {
+        "entity": "income tax",
+        "degree": 3
+      },
+      {
+        "entity": "meta ad",
+        "degree": 3
+      },
+      {
+        "entity": "$ 1,058 million",
+        "degree": 3
+      },
+      {
+        "entity": "$ 1,058",
+        "degree": 3
+      },
+      {
+        "entity": "92 million share",
+        "degree": 3
+      },
+      {
+        "entity": "quarterly cash dividend",
+        "degree": 3
+      },
+      {
+        "entity": "average price per ad",
+        "degree": 3
+      },
+      {
+        "entity": "energy and bandwidth cost",
+        "degree": 3
+      },
+      {
+        "entity": "traffic acquisition cost",
+        "degree": 3
+      },
+      {
+        "entity": "cost of product sell",
+        "degree": 3
+      },
+      {
+        "entity": "estimate loss on non-cancelable contractual commitment",
+        "degree": 3
+      },
+      {
+        "entity": "29 %",
+        "degree": 3
+      },
+      {
+        "entity": "$ 250 million",
+        "degree": 3
+      },
+      {
+        "entity": "meta revenue seasonality",
+        "degree": 3
+      },
+      {
+        "entity": "pcaob",
+        "degree": 3
+      },
+      {
+        "entity": "reliability of financial reporting",
+        "degree": 3
+      },
+      {
+        "entity": "estimate credit loss",
+        "degree": 3
+      },
+      {
+        "entity": "marketable debt security",
+        "degree": 3
+      },
+      {
+        "entity": "meta account receivable",
+        "degree": 3
+      },
+      {
+        "entity": "lesser of estimate useful life or remain lease term",
+        "degree": 3
+      },
+      {
+        "entity": "server and network asset",
+        "degree": 3
+      },
+      {
+        "entity": "$ 20,033",
+        "degree": 3
+      },
+      {
+        "entity": "meta quest",
+        "degree": 3
+      },
+      {
+        "entity": "equipment and other",
+        "degree": 3
+      },
+      {
+        "entity": "goodwill",
+        "degree": 3
+      },
+      {
+        "entity": "asu no . 2023-01",
+        "degree": 3
+      },
+      {
+        "entity": "asu no . 2023-07",
+        "degree": 3
+      },
+      {
+        "entity": "intangible asset",
+        "degree": 3
+      },
+      {
+        "entity": "money market fund",
+        "degree": 3
+      },
+      {
+        "entity": "time deposit",
+        "degree": 3
+      },
+      {
+        "entity": "u.s. government security",
+        "degree": 3
+      },
+      {
+        "entity": "non-marketable equity security under equity method",
+        "degree": 3
+      },
+      {
+        "entity": "structure of the ftc",
+        "degree": 3
+      },
+      {
+        "entity": "ftc proceeding",
+        "degree": 3
+      },
+      {
+        "entity": "chief financial officer",
+        "degree": 3
+      },
+      {
+        "entity": "aaron anderson",
+        "degree": 3
+      },
+      {
+        "entity": "marc l. andreessen",
+        "degree": 3
+      },
+      {
+        "entity": "andrew w. houston",
+        "degree": 3
+      },
+      {
+        "entity": "nancy killefer",
+        "degree": 3
+      },
+      {
+        "entity": "robert m. kimmitt",
+        "degree": 3
+      },
+      {
+        "entity": "tracey t. travis",
+        "degree": 3
+      },
+      {
+        "entity": "2012 equity incentive plan ( amended 2012 plan )",
+        "degree": 3
+      },
+      {
+        "entity": "operating segment",
+        "degree": 3
+      },
+      {
+        "entity": "10,968 share of class a common stock",
+        "degree": 3
+      },
+      {
+        "entity": "law restrict service to minor",
+        "degree": 3
+      },
+      {
+        "entity": "privacy shield",
+        "degree": 3
+      },
+      {
+        "entity": "reality lab strategy and investment",
+        "degree": 3
+      },
+      {
+        "entity": "national security law in hong kong",
+        "degree": 3
+      },
+      {
+        "entity": "recent legislation in australia",
+        "degree": 3
+      },
+      {
+        "entity": "unfavorable judgment",
+        "degree": 3
+      },
+      {
+        "entity": "privacy & product compliance committee",
+        "degree": 3
+      },
+      {
+        "entity": "district court",
+        "degree": 3
+      },
+      {
+        "entity": "european commission decision",
+        "degree": 3
+      },
+      {
+        "entity": "impairment test for long-lived asset",
+        "degree": 3
+      },
+      {
+        "entity": "$ 8,303",
+        "degree": 3
+      },
+      {
+        "entity": "meta total revenue",
+        "degree": 3
+      },
+      {
+        "entity": "depreciation expense",
+        "degree": 3
+      },
+      {
+        "entity": "$ 8,303 million",
+        "degree": 3
+      },
+      {
+        "entity": "public accounting firm",
+        "degree": 3
+      },
+      {
+        "entity": "$ 29,754",
+        "degree": 3
+      },
+      {
+        "entity": "interest and other income ( expense ) , net",
+        "degree": 3
+      },
+      {
+        "entity": "operate lease right-of-use asset",
+        "degree": 3
+      },
+      {
+        "entity": "cumulative translation loss , net of tax",
+        "degree": 3
+      },
+      {
+        "entity": "december 31 , 2024 , 2023 , 2022",
+        "degree": 3
+      },
+      {
+        "entity": "server and network asset depreciation expense",
+        "degree": 3
+      },
+      {
+        "entity": "meta goodwill",
+        "degree": 3
+      },
+      {
+        "entity": "meta intangible asset",
+        "degree": 3
+      },
+      {
+        "entity": "rl",
+        "degree": 3
+      },
+      {
+        "entity": "charles songhurst",
+        "degree": 3
+      },
+      {
+        "entity": "december 30 , 2024",
+        "degree": 3
+      },
+      {
+        "entity": "uncertainty and assumption",
+        "degree": 2
+      },
+      {
+        "entity": "daily active people ( dap )",
+        "degree": 2
+      },
+      {
+        "entity": "average revenue per person ( arpp )",
+        "degree": 2
+      },
+      {
+        "entity": "facebook metric",
+        "degree": 2
+      },
+      {
+        "entity": "facebook , instagram , messenger , and whatsapp",
+        "degree": 2
+      },
+      {
+        "entity": "arpp",
+        "degree": 2
+      },
+      {
+        "entity": "estimate of user base",
+        "degree": 2
+      },
+      {
+        "entity": "data limitation",
+        "degree": 2
+      },
+      {
+        "entity": "complex technique , algorithm and machine learning model",
+        "degree": 2
+      },
+      {
+        "entity": "family dap",
+        "degree": 2
+      },
+      {
+        "entity": "data signal from different product",
+        "degree": 2
+      },
+      {
+        "entity": "penalty for non-compliance with eprivacy directive",
+        "degree": 2
+      },
+      {
+        "entity": "advertising business",
+        "degree": 2
+      },
+      {
+        "entity": "eu consumer law",
+        "degree": 2
+      },
+      {
+        "entity": "compliance cost due to dma",
+        "degree": 2
+      },
+      {
+        "entity": "increase compliance cost due to dsa",
+        "degree": 2
+      },
+      {
+        "entity": "dsa",
+        "degree": 2
+      },
+      {
+        "entity": "substantial change to product",
+        "degree": 2
+      },
+      {
+        "entity": "increase cost and complexity of delivering service",
+        "degree": 2
+      },
+      {
+        "entity": "april 2020",
+        "degree": 2
+      },
+      {
+        "entity": "administrative proceeding initiate by ftc",
+        "degree": 2
+      },
+      {
+        "entity": "competitive compensation",
+        "degree": 2
+      },
+      {
+        "entity": "meta pay equity analysis",
+        "degree": 2
+      },
+      {
+        "entity": "may 2012",
+        "degree": 2
+      },
+      {
+        "entity": "nasdaq global select market",
+        "degree": 2
+      },
+      {
+        "entity": "about.fb.com/news/",
+        "degree": 2
+      },
+      {
+        "entity": "mark zuckerberg 's facebook page",
+        "degree": 2
+      },
+      {
+        "entity": "instagram account",
+        "degree": 2
+      },
+      {
+        "entity": "thread profile",
+        "degree": 2
+      },
+      {
+        "entity": "result of operation",
+        "degree": 2
+      },
+      {
+        "entity": "loss of access to data signal",
+        "degree": 2
+      },
+      {
+        "entity": "user-misclassified account",
+        "degree": 2
+      },
+      {
+        "entity": "duplicate or false account",
+        "degree": 2
+      },
+      {
+        "entity": "user 's ip address and self-disclosed location",
+        "degree": 2
+      },
+      {
+        "entity": "mobile device",
+        "degree": 2
+      },
+      {
+        "entity": "substantially all from sell advertising placement",
+        "degree": 2
+      },
+      {
+        "entity": "family of apps ( foa ) and reality lab ( rl )",
+        "degree": 2
+      },
+      {
+        "entity": "artificial intelligence ( ai )",
+        "degree": 2
+      },
+      {
+        "entity": "monetization of product and service",
+        "degree": 2
+      },
+      {
+        "entity": "software for social platform",
+        "degree": 2
+      },
+      {
+        "entity": "neural interface",
+        "degree": 2
+      },
+      {
+        "entity": "foundational technology",
+        "degree": 2
+      },
+      {
+        "entity": "generate sufficient profit from other area of business",
+        "degree": 2
+      },
+      {
+        "entity": "thread",
+        "degree": 2
+      },
+      {
+        "entity": "meta quest device",
+        "degree": 2
+      },
+      {
+        "entity": "meta quest pro",
+        "degree": 2
+      },
+      {
+        "entity": "meta quest 3",
+        "degree": 2
+      },
+      {
+        "entity": "mixed reality",
+        "degree": 2
+      },
+      {
+        "entity": "meta spark",
+        "degree": 2
+      },
+      {
+        "entity": "technology",
+        "degree": 2
+      },
+      {
+        "entity": "ai initiative",
+        "degree": 2
+      },
+      {
+        "entity": "ai-powered discovery engine",
+        "degree": 2
+      },
+      {
+        "entity": "own data center",
+        "degree": 2
+      },
+      {
+        "entity": "meta quest portfolio of product",
+        "degree": 2
+      },
+      {
+        "entity": "advertiser",
+        "degree": 2
+      },
+      {
+        "entity": "patent , trademark , copyright , trade secret",
+        "degree": 2
+      },
+      {
+        "entity": "patent and patent application from third party",
+        "degree": 2
+      },
+      {
+        "entity": "european general data protection regulation ( gdpr )",
+        "degree": 2
+      },
+      {
+        "entity": "cost and complexity of deliver product and service in europe",
+        "degree": 2
+      },
+      {
+        "entity": "adequacy decision adopt by european commission",
+        "degree": 2
+      },
+      {
+        "entity": "non-compliance with gdpr notification obligation",
+        "degree": 2
+      },
+      {
+        "entity": "other european privacy regulator",
+        "degree": 2
+      },
+      {
+        "entity": "data protection regulation in brazil",
+        "degree": 2
+      },
+      {
+        "entity": "data protection regulation in the united kingdom",
+        "degree": 2
+      },
+      {
+        "entity": "switzerland",
+        "degree": 2
+      },
+      {
+        "entity": "war in ukraine",
+        "degree": 2
+      },
+      {
+        "entity": "third-party mobile operate system",
+        "degree": 2
+      },
+      {
+        "entity": "ccpa",
+        "degree": 2
+      },
+      {
+        "entity": "cpra",
+        "degree": 2
+      },
+      {
+        "entity": "user opt to control ad target in europe",
+        "degree": 2
+      },
+      {
+        "entity": "behavioral advertising on facebook and instagram",
+        "degree": 2
+      },
+      {
+        "entity": "apple",
+        "degree": 2
+      },
+      {
+        "entity": "data use policy",
+        "degree": 2
+      },
+      {
+        "entity": "google",
+        "degree": 2
+      },
+      {
+        "entity": "change to ios operating system",
+        "degree": 2
+      },
+      {
+        "entity": "eprivacy directive compliance",
+        "degree": 2
+      },
+      {
+        "entity": "size of advertise budget from marketer",
+        "degree": 2
+      },
+      {
+        "entity": "interoperability with popular mobile operate system",
+        "degree": 2
+      },
+      {
+        "entity": "handset manufacturer",
+        "degree": 2
+      },
+      {
+        "entity": "mobile carrier",
+        "degree": 2
+      },
+      {
+        "entity": "browser developer",
+        "degree": 2
+      },
+      {
+        "entity": "virtual and augmented reality and other technology",
+        "degree": 2
+      },
+      {
+        "entity": "new ai feature",
+        "degree": 2
+      },
+      {
+        "entity": "messaging product",
+        "degree": 2
+      },
+      {
+        "entity": "loss of marketer",
+        "degree": 2
+      },
+      {
+        "entity": "unfavorable medium coverage",
+        "degree": 2
+      },
+      {
+        "entity": "government restriction on access to product",
+        "degree": 2
+      },
+      {
+        "entity": "government investigation and enforcement action",
+        "degree": 2
+      },
+      {
+        "entity": "government investigation",
+        "degree": 2
+      },
+      {
+        "entity": "enforcement action",
+        "degree": 2
+      },
+      {
+        "entity": "settlement",
+        "degree": 2
+      },
+      {
+        "entity": "consent order with the federal trade commission ( ftc )",
+        "degree": 2
+      },
+      {
+        "entity": "cyber incident",
+        "degree": 2
+      },
+      {
+        "entity": "user engagement with product",
+        "degree": 2
+      },
+      {
+        "entity": "add , retain , and engage active user",
+        "degree": 2
+      },
+      {
+        "entity": "restricted access to facebook and instagram in russia",
+        "degree": 2
+      },
+      {
+        "entity": "erosion of active user base",
+        "degree": 2
+      },
+      {
+        "entity": "decline in engagement level",
+        "degree": 2
+      },
+      {
+        "entity": "failure to maintain or grow usage of application",
+        "degree": 2
+      },
+      {
+        "entity": "change mandate by legislation or regulatory authority",
+        "degree": 2
+      },
+      {
+        "entity": "negative publicity",
+        "degree": 2
+      },
+      {
+        "entity": "business , financial condition , and result of operation",
+        "degree": 2
+      },
+      {
+        "entity": "substantially all revenue from advertising",
+        "degree": 2
+      },
+      {
+        "entity": "reduction in spending by marketer",
+        "degree": 2
+      },
+      {
+        "entity": "marketer advertise on facebook and instagram",
+        "degree": 2
+      },
+      {
+        "entity": "reduce ability to effectively target ad",
+        "degree": 2
+      },
+      {
+        "entity": "meta advertising business",
+        "degree": 2
+      },
+      {
+        "entity": "enhance advertising tool",
+        "degree": 2
+      },
+      {
+        "entity": "develop new product",
+        "degree": 2
+      },
+      {
+        "entity": "harmful or illegal content",
+        "degree": 2
+      },
+      {
+        "entity": "accuracy issue",
+        "degree": 2
+      },
+      {
+        "entity": "misinformation",
+        "degree": 2
+      },
+      {
+        "entity": "data privacy issue",
+        "degree": 2
+      },
+      {
+        "entity": "sanction and export control",
+        "degree": 2
+      },
+      {
+        "entity": "product and investment decision that may not prioritize short-term financial result",
+        "degree": 2
+      },
+      {
+        "entity": "effectively target ad",
+        "degree": 2
+      },
+      {
+        "entity": "new feature or change to exist product",
+        "degree": 2
+      },
+      {
+        "entity": "user , marketer , developer , and other third party",
+        "degree": 2
+      },
+      {
+        "entity": "september 2021",
+        "degree": 2
+      },
+      {
+        "entity": "developer",
+        "degree": 2
+      },
+      {
+        "entity": "platform application",
+        "degree": 2
+      },
+      {
+        "entity": "competitive threat",
+        "degree": 2
+      },
+      {
+        "entity": "ability to maintain and grow user base",
+        "degree": 2
+      },
+      {
+        "entity": "ability to attract and retain marketer",
+        "degree": 2
+      },
+      {
+        "entity": "ability to recognize revenue from marketer",
+        "degree": 2
+      },
+      {
+        "entity": "fluctuation in spending by marketer",
+        "degree": 2
+      },
+      {
+        "entity": "frequency and quality of ad show to user",
+        "degree": 2
+      },
+      {
+        "entity": "success of technology design to block ad",
+        "degree": 2
+      },
+      {
+        "entity": "gross margin and operating margin",
+        "degree": 2
+      },
+      {
+        "entity": "valuation of non-marketable equity security",
+        "degree": 2
+      },
+      {
+        "entity": "high degree of medium coverage around the world",
+        "degree": 2
+      },
+      {
+        "entity": "unfavorable publicity regard privacy practice",
+        "degree": 2
+      },
+      {
+        "entity": "unfavorable publicity regard advertising policy",
+        "degree": 2
+      },
+      {
+        "entity": "unfavorable publicity regard product decision",
+        "degree": 2
+      },
+      {
+        "entity": "unfavorable publicity regard product quality",
+        "degree": 2
+      },
+      {
+        "entity": "unfavorable publicity regard litigation or regulatory activity",
+        "degree": 2
+      },
+      {
+        "entity": "unfavorable publicity regard government surveillance",
+        "degree": 2
+      },
+      {
+        "entity": "unfavorable publicity regard action of advertiser",
+        "degree": 2
+      },
+      {
+        "entity": "unfavorable publicity regard action of developer",
+        "degree": 2
+      },
+      {
+        "entity": "unfavorable publicity regard use of product for illicit end",
+        "degree": 2
+      },
+      {
+        "entity": "statistical variance and uncertainty",
+        "degree": 2
+      },
+      {
+        "entity": "limit data signal for some product",
+        "degree": 2
+      },
+      {
+        "entity": "nigeria",
+        "degree": 2
+      },
+      {
+        "entity": "affect by data factor",
+        "degree": 2
+      },
+      {
+        "entity": "metric and estimate for ad effectiveness",
+        "degree": 2
+      },
+      {
+        "entity": "more than 100 different language",
+        "degree": 2
+      },
+      {
+        "entity": "approximately 40 different country",
+        "degree": 2
+      },
+      {
+        "entity": "handling of misinformation",
+        "degree": 2
+      },
+      {
+        "entity": "decrease revenue due to negative publicity",
+        "degree": 2
+      },
+      {
+        "entity": "volatility in demand for advertising service",
+        "degree": 2
+      },
+      {
+        "entity": "operate margin and profitability",
+        "degree": 2
+      },
+      {
+        "entity": "privacy , safety , security , and content review",
+        "degree": 2
+      },
+      {
+        "entity": "ability to maintain and scale technical infrastructure",
+        "degree": 2
+      },
+      {
+        "entity": "compute power",
+        "degree": 2
+      },
+      {
+        "entity": "performance delay or outage",
+        "degree": 2
+      },
+      {
+        "entity": "global climate change",
+        "degree": 2
+      },
+      {
+        "entity": "third party for technical infrastructure",
+        "degree": 2
+      },
+      {
+        "entity": "to adapt to evolve landscape",
+        "degree": 2
+      },
+      {
+        "entity": "unfavorable change to exist product or service",
+        "degree": 2
+      },
+      {
+        "entity": "delay in introduction of future product or service",
+        "degree": 2
+      },
+      {
+        "entity": "multiple location around the world",
+        "degree": 2
+      },
+      {
+        "entity": "political challenge",
+        "degree": 2
+      },
+      {
+        "entity": "increase cost",
+        "degree": 2
+      },
+      {
+        "entity": "compliance with statutory equity requirement",
+        "degree": 2
+      },
+      {
+        "entity": "defective consumer hardware product",
+        "degree": 2
+      },
+      {
+        "entity": "failure to meet customer expectation",
+        "degree": 2
+      },
+      {
+        "entity": "law and company policy",
+        "degree": 2
+      },
+      {
+        "entity": "change in consumer demand",
+        "degree": 2
+      },
+      {
+        "entity": "change in consumer spending pattern",
+        "degree": 2
+      },
+      {
+        "entity": "change in consumer taste",
+        "degree": 2
+      },
+      {
+        "entity": "significant lead-time and prepayment for inventory",
+        "degree": 2
+      },
+      {
+        "entity": "financial condition or result of operation",
+        "degree": 2
+      },
+      {
+        "entity": "increase fix obligation and increased interest expense",
+        "degree": 2
+      },
+      {
+        "entity": "accuracy and completeness of statement from acquire company",
+        "degree": 2
+      },
+      {
+        "entity": "significant additional expense from acquisition",
+        "degree": 2
+      },
+      {
+        "entity": "significant cost to integrate and support acquire company",
+        "degree": 2
+      },
+      {
+        "entity": "disclosure of earnings result for the second quarter of 2018",
+        "degree": 2
+      },
+      {
+        "entity": "acquisition of instagram and whatsapp",
+        "degree": 2
+      },
+      {
+        "entity": "allegation of social medium addiction",
+        "degree": 2
+      },
+      {
+        "entity": "great than anticipated tax liability",
+        "degree": 2
+      },
+      {
+        "entity": "regular review and audit by u.s. federal , state , and foreign tax authority",
+        "degree": 2
+      },
+      {
+        "entity": "corporate operating structure and intercompany arrangement",
+        "degree": 2
+      },
+      {
+        "entity": "non-income tax impose on business",
+        "degree": 2
+      },
+      {
+        "entity": "2017 tax cut and job act",
+        "degree": 2
+      },
+      {
+        "entity": "change to exist tax law",
+        "degree": 2
+      },
+      {
+        "entity": "ireland",
+        "degree": 2
+      },
+      {
+        "entity": "meta 's tax rate",
+        "degree": 2
+      },
+      {
+        "entity": "impairment of goodwill or intangible asset",
+        "degree": 2
+      },
+      {
+        "entity": "majority of combined vote power of outstanding capital stock",
+        "degree": 2
+      },
+      {
+        "entity": "cash dividend",
+        "degree": 2
+      },
+      {
+        "entity": "significant fine base on global revenue",
+        "degree": 2
+      },
+      {
+        "entity": "challenge by irish data protection commission ( idpc )",
+        "degree": 2
+      },
+      {
+        "entity": "idpc final decision",
+        "degree": 2
+      },
+      {
+        "entity": "european union and united state",
+        "degree": 2
+      },
+      {
+        "entity": "european economic area",
+        "degree": 2
+      },
+      {
+        "entity": "corrective order follow engagement with the idpc",
+        "degree": 2
+      },
+      {
+        "entity": "subscription for no ad",
+        "degree": 2
+      },
+      {
+        "entity": "product or business practice",
+        "degree": 2
+      },
+      {
+        "entity": "diversion of management time and attention",
+        "degree": 2
+      },
+      {
+        "entity": "negative publicity and reputational harm",
+        "degree": 2
+      },
+      {
+        "entity": "competition authority in the united state",
+        "degree": 2
+      },
+      {
+        "entity": "competition authority in europe",
+        "degree": 2
+      },
+      {
+        "entity": "competition authority in other jurisdiction",
+        "degree": 2
+      },
+      {
+        "entity": "antitrust inquiry and investigation by the ftc",
+        "degree": 2
+      },
+      {
+        "entity": "antitrust inquiry and investigation by the u.s. department of justice",
+        "degree": 2
+      },
+      {
+        "entity": "permanent injunction against alleged violation of antitrust law",
+        "degree": 2
+      },
+      {
+        "entity": "divestiture or reconstruction of instagram and whatsapp",
+        "degree": 2
+      },
+      {
+        "entity": "ftc consent order",
+        "degree": 2
+      },
+      {
+        "entity": "stringent operational requirement",
+        "degree": 2
+      },
+      {
+        "entity": "reporting obligation",
+        "degree": 2
+      },
+      {
+        "entity": "other business initiative",
+        "degree": 2
+      },
+      {
+        "entity": "limitation on ability to modify and launch new product",
+        "degree": 2
+      },
+      {
+        "entity": "penalty",
+        "degree": 2
+      },
+      {
+        "entity": "european copyright directive in april 2019",
+        "degree": 2
+      },
+      {
+        "entity": "european copyright directive",
+        "degree": 2
+      },
+      {
+        "entity": "u.s. supreme court",
+        "degree": 2
+      },
+      {
+        "entity": "substantial investment in compliance process",
+        "degree": 2
+      },
+      {
+        "entity": "payment functionality",
+        "degree": 2
+      },
+      {
+        "entity": "additional payment initiative",
+        "degree": 2
+      },
+      {
+        "entity": "geopolitical event",
+        "degree": 2
+      },
+      {
+        "entity": "undesirable activity on platform",
+        "degree": 2
+      },
+      {
+        "entity": "interruption to service",
+        "degree": 2
+      },
+      {
+        "entity": "additional litigation and regulatory inquiry",
+        "degree": 2
+      },
+      {
+        "entity": "monetary penalty and damage",
+        "degree": 2
+      },
+      {
+        "entity": "reputation and brand",
+        "degree": 2
+      },
+      {
+        "entity": "meta product and internal system",
+        "degree": 2
+      },
+      {
+        "entity": "software and hardware",
+        "degree": 2
+      },
+      {
+        "entity": "technical limitation",
+        "degree": 2
+      },
+      {
+        "entity": "damage to reputation",
+        "degree": 2
+      },
+      {
+        "entity": "loss of user",
+        "degree": 2
+      },
+      {
+        "entity": "litigation",
+        "degree": 2
+      },
+      {
+        "entity": "confidentiality , assignment , and license agreement",
+        "degree": 2
+      },
+      {
+        "entity": "trademark , copyright , patent , trade secret , and domain name protection law",
+        "degree": 2
+      },
+      {
+        "entity": "intellectual property claim",
+        "degree": 2
+      },
+      {
+        "entity": "action of security analyst",
+        "degree": 2
+      },
+      {
+        "entity": "risk assessment",
+        "degree": 2
+      },
+      {
+        "entity": "inform risk-based decision-making",
+        "degree": 2
+      },
+      {
+        "entity": "annual cybersecurity and privacy training for employee",
+        "degree": 2
+      },
+      {
+        "entity": "third-party security risk",
+        "degree": 2
+      },
+      {
+        "entity": "privacy committee",
+        "degree": 2
+      },
+      {
+        "entity": "cybersecurity team",
+        "degree": 2
+      },
+      {
+        "entity": "21 data center location globally",
+        "degree": 2
+      },
+      {
+        "entity": "order or consent decree impose by government or regulatory authority",
+        "degree": 2
+      },
+      {
+        "entity": "revenue on a constant currency basis",
+        "degree": 2
+      },
+      {
+        "entity": "free cash flow",
+        "degree": 2
+      },
+      {
+        "entity": "meta income from operation",
+        "degree": 2
+      },
+      {
+        "entity": "family of apps",
+        "degree": 2
+      },
+      {
+        "entity": "$ 28.10 billion",
+        "degree": 2
+      },
+      {
+        "entity": "$ 2.00 per share",
+        "degree": 2
+      },
+      {
+        "entity": "$ 133,006",
+        "degree": 2
+      },
+      {
+        "entity": "$ 62,871",
+        "degree": 2
+      },
+      {
+        "entity": "47 %",
+        "degree": 2
+      },
+      {
+        "entity": "$ 4.10 billion",
+        "degree": 2
+      },
+      {
+        "entity": "$ 515 million",
+        "degree": 2
+      },
+      {
+        "entity": "3.98 billion",
+        "degree": 2
+      },
+      {
+        "entity": "increase of 6 % year-over-year",
+        "degree": 2
+      },
+      {
+        "entity": "change to the regulatory environment",
+        "degree": 2
+      },
+      {
+        "entity": "general data protection regulation",
+        "degree": 2
+      },
+      {
+        "entity": "european digital service act",
+        "degree": 2
+      },
+      {
+        "entity": "potential exposure to substantial damage award and fine",
+        "degree": 2
+      },
+      {
+        "entity": "allegation of fraud and violation of consumer protection",
+        "degree": 2
+      },
+      {
+        "entity": "$ 725 million",
+        "degree": 2
+      }
+    ],
+    "isolated_entities": 0,
+    "relationship_diversity": 6.352112676056338
+  },
+  "overall_quality": {
+    "graph_structure": 0.7,
+    "extraction_efficiency": 0.8009237875288684,
+    "financial_domain": 0.37457827759692214,
+    "consistency": 0.02064693737095663,
+    "overall": 0.49173381763548507
+  }
+}
